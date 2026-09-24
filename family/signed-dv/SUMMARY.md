@@ -1,5 +1,23 @@
 # signed-dv family: signed de Broglie–de Vries roots and the κ = 3/8 correction
 
+## Publication status (2026-09-24): journal submission paused
+
+Journal submission of this manuscript is paused. Agent-assisted submissions
+are rising fast, and journal editors and referees are a scarce resource; we
+keep their time for results that clearly need it. The manuscript stays
+available here, and the critic verdicts below record its readiness, not a plan
+to submit.
+
+Context: in *We Must Pace the Frontier* (12 September 2026,
+<https://darioamodei.com/post/we-must-pace-the-frontier>), Dario Amodei argues
+for giving institutions time to absorb AI: "society must have a say in how
+this technology is used, and more time for the necessary public deliberations
+— which pacing the frontier would bring us — is surely a good thing." Peer
+review is one of those institutions, and holding back agent output of modest
+importance is our small share of that pacing. The essay itself does not
+discuss journals; the application to them is ours.
+
+
 Curated on 2026-09-23 for physres5 from two sibling projects. Both projects
 read the negative roots of the physres5 secular equation x² + Jx − J = 0 at
 J = 3/4 and J = 2 as Higgs-sector mass slots. They also test a proposed

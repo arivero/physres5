@@ -1,5 +1,23 @@
 # Submission checklist — fused manuscript (cycle 22)
 
+## Publication status (2026-09-24): journal submission paused
+
+Journal submission of this manuscript is paused. Agent-assisted submissions
+are rising fast, and journal editors and referees are a scarce resource; we
+keep their time for results that clearly need it. The manuscript stays
+available here, and the critic verdicts below record its readiness, not a plan
+to submit.
+
+Context: in *We Must Pace the Frontier* (12 September 2026,
+<https://darioamodei.com/post/we-must-pace-the-frontier>), Dario Amodei argues
+for giving institutions time to absorb AI: "society must have a say in how
+this technology is used, and more time for the necessary public deliberations
+— which pacing the frontier would bring us — is surely a good thing." Peer
+review is one of those institutions, and holding back agent output of modest
+importance is our small share of that pacing. The essay itself does not
+discuss journals; the application to them is ours.
+
+
 **Status: EPJ Plus-submission-ready** pending the items below.
 
 The canonical artifact is `draft/fused_manuscript.tex` (16 pages, 690 LaTeX

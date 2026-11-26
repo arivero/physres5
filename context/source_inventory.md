@@ -418,3 +418,41 @@ formula used in the manuscript is rederived in the note.
   \(\gamma z s^2+(z+\gamma-1)s+1=0\).  Use: identification of the \(e_0\)
   spectral measure of \(T_\gamma\) with the ratio-\(\gamma\) law, including the
   atom at zero for \(\gamma>1\).
+
+## Electroweak scale-tie sources -- added 2026-11-26 for issue #4
+
+These entries support Sec. III (`sec:pole-absolute-normalization`), Sec. IX
+(`sec:status-scale-tie`) and `calculations/ew_scale_tie.py`.  No PDF is stored
+in `references/pdfs/`.
+
+- HEPfit source code, github.com/silvest/HEPfit, master commit
+  `3136a21ceb108835a6c4c14decf6dd73efa7be3e` (read 2026-11-26).
+  `StandardModel/src/StandardModel.h` (blob `f7caec4`), Doxygen block of
+  `DeltaRbar_SM` near lines 1496--1515: complex-pole/fixed-width convention
+  \(\bar s_W^2\bar M_W^2=\pi\alpha(1+\Delta\bar r)/(\sqrt2G_\mu)\), citing
+  Bardin et al. 1988.  `StandardModel/src/StandardModel.cpp`: `Mw_tree`,
+  `Mzbar` (tree-level Z width, \(\bar M_Z=M_Z-\Gamma_Z^2/2M_Z\)),
+  `MwbarFromMw` (SM W width with \(\alpha_s(M_W)\)), `DeltaRbar`.
+  `StandardModel/src/EWSMApproximateFormulae.cpp` (blob `6f2c258`),
+  `Mw()`: Awramik--Czakon--Freitas--Weiglein coefficients for
+  \(100\le M_H\le1000\) GeV.  HEPfit itself is not installed; the
+  APPROXIMATEFORMULA chain is ported to Python.
+- de Blas et al., HEPfit, Eur. Phys. J. C 80, 456 (2020), arXiv:1910.14012 —
+  code reference and methods.
+- de Blas, Pierini, Reina and Silvestrini, arXiv:2204.04204 (PRL 129, 271801
+  (2022)), Table II (read from the arXiv PDF, 2026-11-26): inputs
+  \(\alpha_s(M_Z)=0.1177(10)\), \(\Delta\alpha^{(5)}_{\rm had}=0.02766(10)\),
+  \(M_Z=91.1875(21)\), \(m_t=171.79(38)\), \(m_H=125.21(12)\); SM indirect
+  \(M_W=80.3499(56)\) and full prediction \(80.3496(57)\) GeV; theory error
+  \(\delta_{\rm th}M_W=4\) MeV (their Eq. 1).  Use: cross-check of the ported
+  formula (80.3497 GeV) and source of \(\alpha_s\), \(\Delta\alpha_{\rm had}\).
+- Awramik, Czakon, Freitas and Weiglein, Phys. Rev. D 69, 053006 (2004),
+  hep-ph/0311148v2 — W-mass parametrization (coefficients as implemented in
+  HEPfit).
+- Bardin, Leike, Riemann and Sachwitz, Phys. Lett. B 206, 539 (1988) —
+  fixed-width/complex-pole mass definition cited by HEPfit.
+- Steinhauser, Phys. Lett. B 429, 158 (1998) — three-loop
+  \(\Delta\alpha_{\rm lept}(M_Z^2)=0.031497687\).
+- Archived physres6 claims ledger, `family/physres6/context/claims_ledger.md`,
+  rows 9 and 12 — provenance of the scale tie \(v=\sqrt2M_-(2)\) and
+  \(1/\alpha=135.29\); `m_t`, `M_H`, `G_F` and \(\alpha(0)\) reference values.

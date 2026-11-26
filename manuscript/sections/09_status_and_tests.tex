@@ -169,3 +169,78 @@ electroweak assignment, ray admissibility, the pole-matching theorem, and the
 controlled scalar interpretation of the negative branch.  Global-form and
 representation checks then constrain any compact completion.  Appendix~\ref{app:theorem-targets}
 collects these requirements in source-condition form.
+
+\subsection{Electroweak input map for the scale tie}
+\label{sec:status-scale-tie}
+% Status: derived/cited comparison; the absolute matching condition is open.
+% Provenance: archived physres6 claims ledger, family/physres6/context/claims_ledger.md.
+
+The archived physres6 Letter adds the scale tie \(v=\sqrt2\,M_-(2)\), that is
+\(\zeta=1\) in Eq.~\eqref{eq:pole-tree-matching}, and reads
+\(1/\alpha=4\pi/[a(b-a)]=135.29\) as a prediction (claims-ledger rows 9 and 12
+of \texttt{family/physres6/context/claims\_ledger.md}).  The measurable inputs
+separate the angular relation from the scale tie:
+\begin{center}
+\footnotesize
+\begin{tabular}{p{0.24\linewidth}p{0.30\linewidth}p{0.34\linewidth}}
+\toprule
+Input & Combination & Constrains\\
+\midrule
+\(\bar M_W/\bar M_Z\) & \(a/b\) & angular relation; \(\zeta\)-independent\\
+\(\alpha(0)\) & \(\zeta_e\) & \(\zeta\) after an electromagnetic threshold \(\delta_e\)\\
+\(G_F\), \(\bar M_Z\) & \(\zeta_\mu\) & \(\zeta\) after a muon-decay threshold \(\delta_\mu\)\\
+\(G_F,\alpha(0),\bar M_Z\) with \(a/b\) & \(\zeta_\mu/\zeta_e=1+\Delta\bar r_{\rm req}\) & angular relation plus radiative correction; \(\zeta\)-independent\\
+held-out \(M_W\) & \(\Delta\bar r\) from data & discriminates the two \(\Delta\bar r\) values\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Held-out W comparison.}  The Standard Model prediction uses no W-mass
+measurement.  The de Vries value uses only \(M_Z\), \(\Gamma_Z\) and \(a/b\).
+The shared inputs are \(M_Z\) and \(\Gamma_Z\) in both, and \(G_F\) and
+\(\alpha(0)\) in both \(\Delta\bar r\) values; the differences below treat
+them as fully correlated.  In running-width form,
+\begin{equation}
+  \begin{gathered}
+  M_W^{\rm dV}=80.3719\pm0.0018,\qquad
+  M_W^{\rm SM}=80.3549\pm0.0054,\\
+  M_W^{\rm exp}=80.3692\pm0.0133\ {\rm GeV},
+  \end{gathered}
+  \label{eq:status-mw-heldout}
+\end{equation}
+with \(M_W^{\rm dV}\) obtained from \(\bar M_W=80.3446\) GeV by the SM W width.
+Equivalently,
+\(\Delta\bar r_{\rm req}-\Delta\bar r_{\rm SM}=-0.00109\pm0.00031\), and
+\(M_W^{\rm dV}-M_W^{\rm SM}=17.0\pm4.9\) MeV.  The de Vries ratio with
+Standard Model radiative corrections is therefore in \(3.5\sigma\) tension with
+the Standard Model's own prediction of the ratio, while the PDG W mass lies
+\(0.2\sigma\) below \(M_W^{\rm dV}\) and \(1.0\sigma\) above \(M_W^{\rm SM}\).
+The present W-mass error leaves the two \(\Delta\bar r\) values
+indistinguishable.  The CMS 2026 measurement \cite{CMSWmass2026} enters this
+comparison only after the combination rule of Sec.~\ref{sec:current-wz-input}.
+A source theory that keeps the ratio must supply its own
+\(\Delta\bar r\), and the comparison tests that calculation.
+
+\emph{Absolute matching condition.}  At \(\zeta=1\) the tree values are
+\(\alpha_{\rm tree}/\alpha(0)=1.012917\) and \(G_{F,\rm tree}/G_F=0.977504\).
+Define the source-theory thresholds by
+\(\alpha(0)=\alpha_{\rm tree}/(1+\delta_e)\) and
+\(G_F=G_{F,\rm tree}(1+\delta_\mu)\).  Then
+\begin{equation}
+  \zeta=\zeta_e(1+\delta_e)=\frac{\zeta_\mu}{1+\delta_\mu},
+  \qquad
+  (1+\delta_e)(1+\delta_\mu)=1+\Delta\bar r_{\rm req}.
+  \label{eq:status-scale-tie-matching}
+\end{equation}
+The ratio measurement fixes only the product.  The scale tie \(\zeta=1\) requires
+\(\delta_e=0.012917\) and \(\delta_\mu=0.023013\) separately, and those values
+need the source model's matching scale \(Q_\alpha\), its normalized photon
+generator and charge lattice, and its threshold map at that scale.  The
+control \(\zeta\in\{0.9,1,1.1\}\) rescales both tree predictions and leaves
+\(\zeta_\mu/\zeta_e\) unchanged to nine digits.  With the source thresholds
+free, the split \(\delta_e/\delta_\mu\), equivalently \(\zeta\), is a free
+parameter, and the physical scale prediction \(1/\alpha=135.29\) remains open.
+The W/Z ratio and a held-out W mass constrain the angular relation; \(\alpha(0)\)
+or \(G_F\) alone constrains the scale tie once the source thresholds are
+computed.
+

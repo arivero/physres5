@@ -37,6 +37,8 @@ For the two positive Casimir samples, the [finite-chain pole and residue calcula
 
 The same note derives a one-parameter Marchenko–Pastur/SSH family of positive chains (status: derived for the free chain; new as a construction in this repository; the selector is open). The de Vries square-root onset is its equal-hopping point $\gamma=1$. The measured pole ratio with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$, and the physical symmetry or onset observable that would select equal hoppings is still missing ([issue #3](https://github.com/arivero/physres5/issues/3)).
 
+Sec. III and Sec. IX of the manuscript separate the archived physres6 scale tie from the angular relation (status: derived tree-level map plus a cited Standard Model reference, ported from HEPfit's approximate-formula chain and checked against its published W-mass prediction). The W/Z ratio and a held-out W mass test the angle; $\alpha(0)$ or $G_F$ alone tests the scale tie once source thresholds exist, and these are still missing ([issue #4](https://github.com/arivero/physres5/issues/4), script `calculations/ew_scale_tie.py`).
+
 ## Repository layout
 
 - `AGENTS.md` — durable Codex instructions. Keep this concise; task-specific detail lives elsewhere.

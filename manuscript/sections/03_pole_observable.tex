@@ -162,6 +162,93 @@ The Standard Model parameter literature distinguishes several vacuum and renorma
 
 Loop effects are therefore a conceptual discriminator.  Pole, effective, and running definitions are related by scheme-dependent self-energies and threshold terms.  They ask what object the radical belongs to and at what scale it is to be read.  A high-scale reading would make the DeVries value analogous to a GUT boundary datum.  The pole-data reading makes it a low-energy spectral datum and transfers the burden to string/Kaluza--Klein dynamics.
 
+\subsection{Absolute normalization and the HEPfit input scheme}
+\label{sec:pole-absolute-normalization}
+% Status: derived (tree-level algebra, convention map); cited (HEPfit convention,
+% SM reference); the source-theory matching is open.
+
+Write \(a=x_+(3/4)\), \(b=x_+(2)\) and retain the proposed ratio
+\(\bar M_W^2/\bar M_Z^2=a/b\), where barred masses are complex-pole masses.
+The overall coupling is a separate datum, \(g^2=\zeta ab\).  The archived
+physres6 scale tie \(v=\sqrt2\,M_-(2)\) is the statement \(\zeta=1\).  Tree-level
+matching with \(e=g\bar s_W\), \(\bar s_W^2=1-a/b\), \(M_W=gv/2\) and
+\(G_F=1/(\sqrt2v^2)\) gives
+\begin{equation}
+  \alpha_{\rm tree}=\frac{\zeta\,a(b-a)}{4\pi},
+  \qquad
+  G_{F,\rm tree}=\frac{\zeta\,b^2}{4\sqrt2\,\bar M_Z^2}.
+  \label{eq:pole-tree-matching}
+\end{equation}
+The electromagnetic and muon-decay inputs therefore give two separate
+estimates of the same coupling,
+\begin{equation}
+  \zeta_e=\frac{4\pi\alpha(0)}{a(b-a)},
+  \qquad
+  \zeta_\mu=\frac{4\sqrt2\,G_F\bar M_Z^2}{b^2}.
+  \label{eq:pole-zeta-e-mu}
+\end{equation}
+
+HEPfit defines the complex-pole (fixed-width) masses by
+\(\bar M_V=M_V-\Gamma_V^2/(2M_V)\) and the correction \(\Delta\bar r\) by
+\begin{equation}
+  \bar s_W^2\bar M_W^2=\frac{\pi\alpha(0)}{\sqrt2\,G_F}\,(1+\Delta\bar r)
+  \label{eq:pole-hepfit-drbar}
+\end{equation}
+\cite{HEPfit2020,Bardin1988}.  The first-order mass map agrees with
+Eq.~\eqref{eq:bw-pole-mass-width} to \(2\times10^{-5}\) GeV for the Z.
+Inserting \(\bar M_W^2=\bar M_Z^2a/b\) into Eq.~\eqref{eq:pole-hepfit-drbar}
+gives the correction \emph{required} by the proposed ratio,
+\begin{equation}
+  1+\Delta\bar r_{\rm req}=\frac{\zeta_\mu}{\zeta_e}
+  =\frac{\sqrt2\,G_F\bar M_Z^2\,a(b-a)}{\pi\alpha(0)\,b^2}.
+  \label{eq:pole-drbar-required}
+\end{equation}
+The coupling \(\zeta\) cancels from Eq.~\eqref{eq:pole-drbar-required}.  With
+\(G_F=1.1663787(6)\times10^{-5}\,{\rm GeV}^{-2}\),
+\(\alpha(0)^{-1}=137.035999177(21)\) and the Z input of
+Sec.~\ref{sec:current-wz-input},
+\begin{equation}
+  \begin{gathered}
+  \zeta_e=0.9872479,\qquad
+  \zeta_\mu=1.023014(45),\\
+  \Delta\bar r_{\rm req}=0.036228(46),
+  \end{gathered}
+  \label{eq:pole-zeta-values}
+\end{equation}
+where the errors come from \(M_Z\) and \(\Gamma_Z\) and \(\zeta_e\) has
+relative error \(1.5\times10^{-10}\).  The frozen inputs
+\(M_Z=91.1876\), \(\Gamma_Z=2.4952\) GeV and
+\(\alpha(0)^{-1}=137.035999\) reproduce \(\bar M_Z=91.15348\) GeV,
+\(\zeta_e=0.987248\), \(\zeta_\mu=1.023007\) and
+\(\Delta\bar r_{\rm req}=0.036221\).
+
+Equation~\eqref{eq:pole-drbar-required} is a required correction.  A
+calculated correction comes from a theory.  The Standard Model reference is the
+HEPfit approximate-formula chain: the two-loop-complete W-mass parametrization
+of Awramik, Czakon, Freitas and Weiglein \cite{AwramikCzakonFreitasWeiglein2004}
+in the input scheme \(\{G_F,\alpha(0),M_Z,\Delta\alpha^{(5)}_{\rm had}(M_Z^2),
+\alpha_s(M_Z),m_t,M_H\}\), followed by HEPfit's running-width to pole
+conversion with the SM W width.  HEPfit is not installed in this workspace.
+The chain was ported from HEPfit master commit \texttt{3136a21}
+(\texttt{StandardModel.cpp}, \texttt{EWSMApproximateFormulae.cpp}) to
+\texttt{calculations/ew\_scale\_tie.py}.  With the HEPfit 2022 inputs the port
+gives \(M_W=80.3497\) GeV, against the published HEPfit full-fit prediction
+\(80.3496\pm0.0057\) GeV \cite{deBlas2022Mw}.  With
+\(m_t=172.57(29)\) GeV, \(M_H=125.20(11)\) GeV, \(M_Z=91.1879(20)\) GeV and the
+HEPfit 2022 values \(\alpha_s(M_Z)=0.1177(10)\),
+\(\Delta\alpha^{(5)}_{\rm had}=0.02766(10)\), and with
+\(\Delta\alpha_{\rm lept}=0.031497687\) \cite{Steinhauser1998},
+\begin{equation}
+  \Delta\bar r_{\rm SM}=0.037319\pm0.000166_{\rm par}\pm0.000258_{\rm th},
+  \label{eq:pole-drbar-sm}
+\end{equation}
+evaluated with the same measured-width \(\bar M_Z\).  HEPfit's internal
+\(\bar M_Z\), which uses a tree-level Z width, gives \(0.037223\).  The
+theory error uses HEPfit's \(\delta_{\rm th}M_W=4\) MeV and the 0.5 MeV
+accuracy of the parametrization.  Section~\ref{sec:status-scale-tie} compares
+Eqs.~\eqref{eq:pole-drbar-required} and~\eqref{eq:pole-drbar-sm} with a
+held-out W mass.
+
 \subsection{Limited claim}
 
 The formal claim of this section is limited:

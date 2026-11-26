@@ -16,3 +16,11 @@ there as theorem targets: ordered electroweak assignment, source-kernel
 derivation, pole matching, scalar or auxiliary branch identification,
 electromagnetic endpoint normalization, Regge survival, brane-scaling
 admissibility, and Hodge/superconnection reduction.
+- **Absolute scale tie (GitHub #4).** The W/Z ratio and a held-out W mass
+  test the angular relation through \(\Delta\bar r\); with Standard Model
+  loops the de Vries ratio sits 17.0(4.9) MeV above the SM W-mass prediction.
+  The physres6 scale tie \(\zeta=1\) needs the source model's matching scale,
+  photon-generator normalization and the separate thresholds
+  \(\delta_e=0.012917\), \(\delta_\mu=0.023013\).  Until they are computed,
+  \(\zeta\) is a free parameter.  Sec. IX, `sec:status-scale-tie`.
+

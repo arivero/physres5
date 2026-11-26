@@ -33,7 +33,7 @@ The manuscript must explain the observable target as a pole-spectrum statement,
 
 then identify which claims are derived, which claims are numerical coincidences, which claims are conjectural, and which analytical calculations remain.
 
-For the two positive Casimir samples, the [finite-chain pole and residue calculation](notes/positive_finite_chain.md) gives a one-sided angle correction and an independent boundary-weight test in a specified quadratic source model.
+The [positive finite-chain note](notes/positive_finite_chain.md) gives a positive quadratic action whose light pole converges uniformly to $\mu^2x_+(J)$ while the added poles decouple and the zero-mode residue tends to one (status: derived for the free chain; the gauge generator, current map, coefficient ratio and electroweak assignment are hypotheses; [issue #2](https://github.com/arivero/physres5/issues/2)). It also derives the boundary spectral moments and limit orders, the half-line kinetic correction $0.117422\,\varepsilon$ to the angle and, for the two positive Casimir samples, a one-sided angle bound with an independent boundary-weight test.
 
 The same note derives a one-parameter Marchenko–Pastur/SSH family of positive chains (status: derived for the free chain; new as a construction in this repository; the selector is open). The de Vries square-root onset is its equal-hopping point $\gamma=1$. The measured pole ratio with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$, and the physical symmetry or onset observable that would select equal hoppings is still missing ([issue #3](https://github.com/arivero/physres5/issues/3)).
 

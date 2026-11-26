@@ -84,6 +84,69 @@ The corresponding route is
 \end{equation}
 This table names the calculation required of an endpoint or boundary source.
 
+\subsection{Positive finite-chain realization of the positive branch}
+\label{sec:toy-positive-chain}
+% Status: derived for the free quadratic chain; the electroweak assignment, gauge
+% generator, current map and coefficient selection are hypotheses.
+
+The positive branch alone has a realization by a positive action with physical
+poles.  Take a boundary field \(q=u_0\) with unit kinetic term, \(N\) interior
+fields \(u_1,\ldots,u_N\) with kinetic coefficient \(\varepsilon>0\), and the
+potential
+\begin{equation}
+  V_N=\mu^2\Big[\sum_{n=1}^N\|u_n-u_{n-1}\|^2+\sum_{n=1}^N\langle u_n,Cu_n\rangle\Big],
+  \label{eq:toy-chain-potential}
+\end{equation}
+with \(C\ge0\), \(C=J\) on an eigenspace, and a free far end.  With
+\(f=x_+\) and \(r=1-f\), the interior minimization gives the boundary stiffness
+\begin{equation}
+  \begin{gathered}
+  F_N(t)=f(t)\,\frac{1-r(t)^{2N}}{1+r(t)^{2N+1}},\\
+  0\le f-F_N\le\frac1{N+1},
+  \qquad
+  0<F_N'\le N .
+  \end{gathered}
+  \label{eq:toy-chain-static}
+\end{equation}
+Eliminating the interior at momentum \(s=\mu^2z\) shifts the interior argument
+to \(t=J-\varepsilon z\).  The light pole and its boundary residue are
+\begin{equation}
+  \begin{gathered}
+  z=F_N(J-\varepsilon z),\qquad
+  Z=\big[1+\varepsilon F_N'(J-\varepsilon z)\big]^{-1},\\
+  0\le f(J)-z\le\frac1{N+1}+N\varepsilon,\qquad
+  \frac{1}{1+N\varepsilon}\le Z\le1,
+  \end{gathered}
+  \label{eq:toy-chain-pole}
+\end{equation}
+uniformly in \(J\ge0\).  Cauchy interlacing with the interior Laplacian puts the
+\(N\) added poles above \(4\mu^2\sin^2(\pi/(4N+2))/\varepsilon\).  At \(J=0\) the
+constant profile is a massless mode with residue \(1/(1+N\varepsilon)\).  In the
+joint limit \(N\to\infty\), \(N^2\varepsilon_N\to0\) (for example
+\(\varepsilon_N=N^{-3}\)) the light pole converges uniformly to \(\mu^2x_+(J)\),
+the added poles decouple, and the zero-mode residue tends to one.  At fixed
+\(\varepsilon\) the zero-mode residue \(1/(1+N\varepsilon)\) tends to zero, so the two limit
+orders differ.  The half-line pole solves
+\((1-\varepsilon)z^2+(J+\varepsilon)z-J=0\), and the kinetic contribution to
+the pole-ratio remainder at \((J_W,J_Z)=(3/4,2)\) is
+\(\Delta_{\rm chain}=0.117422\,\varepsilon+O(\varepsilon^2)\).  The negative
+algebraic root is the growing transfer solution, excluded by the half-line
+boundary condition.  The density of the representation
+\(f(J)=\int_0^4J(J+t)^{-1}\rho(t)\,dt\), \(\rho=\sqrt{(4-t)/t}/(2\pi)\), makes
+\(f\) a complete Bernstein function \cite{SchillingSongVondracek2012,KwasnickiMucha2018}.
+
+The normalized boundary spectral measure \(\nu\) of this chain has moments
+\(\int\lambda\,d\nu=1\) and \(\int\lambda^2d\nu=1+\varepsilon^{-1}\) at every
+\(N\).  In the joint limit it converges weakly to \(\delta_{x_+(J)}\), with
+\(W_1\to1-x_+(J)\) and \(W_2^2=\varepsilon^{-1}+(1-x_+)^2\to\infty\).  Spacelike
+resolvents at fixed momentum converge uniformly, and in the layer
+\(J=\alpha^2/N^2\) the light pole obeys \(z/x_+\to\tanh\alpha\).  Low-energy pole
+data therefore decouple from the heavy sector, while ultraviolet sum rules
+retain it.  The derivations and checks are in
+\texttt{notes/positive\_finite\_chain.md} and
+\texttt{calculations/positive\_chain.py}; Appendix~\ref{app:target-positive-chain}
+lists the independent source data.
+
 \subsection{Aspect-ratio family and the equal-hopping criterion}
 \label{sec:toy-aspect-ratio}
 % Status: derived (operator identities, regimes, kinetic scan); conditional on the
@@ -120,9 +183,8 @@ presents \(f_\gamma\) as the static boundary stiffness of the positive chain
   +J\sum_{n\ge1}|u_n|^2 .
   \label{eq:toy-mp-chain}
 \end{equation}
-At \(\gamma=1\) this is the positive finite-chain construction of
-Appendix~\ref{app:target-positive-chain} in its half-line limit, and
-\(f_1=x_+\).
+At \(\gamma=1\) this is the half-line limit of
+Eq.~\eqref{eq:toy-chain-potential}, and \(f_1=x_+\).
 
 The three regimes are
 \begin{center}
@@ -149,7 +211,9 @@ ratio of Eq.~\eqref{eq:spole-current-input}, the two assigned Casimirs fix
   \gamma_{\rm fit}=0.99936\pm0.00222 ,
   \label{eq:toy-gamma-fit}
 \end{equation}
-a one-parameter fit of the aspect ratio.  An independent onset test requires a
+a one-parameter fit of the aspect ratio.  With an interior kinetic
+coefficient the half-line pole depends on \(\gamma-\varepsilon\) only, so the
+fit fixes \(\gamma-\varepsilon\), and the residue separates the two.  An independent onset test requires a
 continuous variable at fixed \(J\).  An interior kinetic coefficient
 \(\varepsilon\) supplies it: the light pole obeys \(z=f_\gamma(J-\varepsilon z)\),
 so a scan in \(\varepsilon\) traces \(f_\gamma\) on \((0,J]\), and the boundary

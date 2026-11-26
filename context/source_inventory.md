@@ -456,3 +456,20 @@ in `references/pdfs/`.
 - Archived physres6 claims ledger, `family/physres6/context/claims_ledger.md`,
   rows 9 and 12 — provenance of the scale tie \(v=\sqrt2M_-(2)\) and
   \(1/\alpha=135.29\); `m_t`, `M_H`, `G_F` and \(\alpha(0)\) reference values.
+
+## Complete Bernstein representation -- added 2026-11-26 for issue #2
+
+These support the integral representation of \(x_+(J)\) in Sec. VI E
+(`sec:toy-positive-chain`) and §6 of `notes/positive_finite_chain.md`.  No PDF
+is stored in `references/pdfs/`; the identity itself is rederived in the note.
+
+- Schilling, Song and Vondraček, *Bernstein Functions: Theory and
+  Applications*, 2nd ed., De Gruyter Studies in Mathematics 37 (2012) —
+  definition of complete Bernstein functions as
+  \(\int\lambda(\lambda+t)^{-1}\sigma(dt)\) plus linear terms.  Use:
+  terminology for \(f(J)=\int_0^4J(J+t)^{-1}\rho(t)\,dt\).
+- Kwaśnicki and Mucha, J. Evol. Equ. 18, 1341--1379 (2018),
+  arXiv:1707.02475 — extension technique realizing complete Bernstein
+  functions of an operator as boundary (Dirichlet-to-Neumann) responses.  Use:
+  general setting for the boundary realization of \(f(C)\); the discrete chain
+  and all finite-size and pole bounds are derived independently in the note.

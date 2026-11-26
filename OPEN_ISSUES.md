@@ -23,4 +23,10 @@ admissibility, and Hodge/superconnection reduction.
   photon-generator normalization and the separate thresholds
   \(\delta_e=0.012917\), \(\delta_\mu=0.023013\).  Until they are computed,
   \(\zeta\) is a free parameter.  Sec. IX, `sec:status-scale-tie`.
+- **Positive-chain source data (GitHub #2).** The free chain of
+  `notes/positive_finite_chain.md` is a proven benchmark for pole positions,
+  weights and both limit orders.  It still needs the link/coefficient ratio,
+  the photon generator, the current normalization onto the boundary field and
+  the electroweak assignment from a source theory.  Appendix D,
+  `app:target-positive-chain`.
 

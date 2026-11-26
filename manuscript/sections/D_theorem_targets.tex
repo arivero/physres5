@@ -103,8 +103,40 @@ constraints.  In either case, trace and determinant statements stay inside the
 reduced source matrix until a common operator identifies the relevant vector
 spaces.
 
-\subsection{Positive chain and equal-hopping selector}
+\subsection{Positive finite-chain pole target}
 \label{app:target-positive-chain}
+% Status: derived for the free quadratic chain; hypotheses listed below.
+
+The chain of Eq.~\eqref{eq:toy-chain-potential} is one analytical construction
+that covers pole positions, weights and both limit orders.  The proven
+statements are:
+\begin{enumerate}
+\item \emph{Pole position.} \(0\le x_+(J)-z_{N,\varepsilon}(J)\le
+1/(N+1)+N\varepsilon\) uniformly in \(J\ge0\), Eq.~\eqref{eq:toy-chain-pole}.
+\item \emph{Weights.} \(1/(1+N\varepsilon)\le Z\le1\); the boundary measure has
+moments \(1\) and \(1+\varepsilon^{-1}\) at every \(N\).
+\item \emph{Heavy poles.} \(m^2_{{\rm added}}\ge
+4\mu^2\sin^2(\pi/(4N+2))/\varepsilon\) at fixed \(\mu>0\).
+\item \emph{Limit orders.} With \(N^2\varepsilon_N\to0\) the light pole
+converges, the added poles decouple and \(Z(0)\to1\); with \(\varepsilon\)
+fixed, \(Z(0)=1/(1+N\varepsilon)\to0\).  Relative accuracy fails in the layer
+\(J\sim N^{-2}\), where \(z/x_+\to\tanh(N\sqrt J)\).
+\item \emph{Half-line kinetic correction.} \(z_\varepsilon(J)=2J/[J+\varepsilon
++\sqrt{(J-\varepsilon)^2+4J}]\) and, for the assigned \((3/4,2)\),
+\(\Delta_{\rm chain}=0.117422\,\varepsilon+O(\varepsilon^2)\), an entry of
+\(\Delta_{\rm match}\) in Eq.~\eqref{eq:appendix-pole-remainder}.
+\item \emph{Branch.} \(x_-(J)=1-r_-\) belongs to the excluded growing transfer
+solution.
+\end{enumerate}
+The independent data beside the result are the link/coefficient ratio
+\(b/a=1\) (with the absent boundary \(C\) term and the kinetic hierarchy), the
+photon gauge generator and charge lattice that identify the \(J=0\) mode, the
+current normalization mapping physical currents to the boundary field \(q\),
+and the electroweak assignment \((J_W,J_Z)=(3/4,2)\) with the vacuum ray.  With
+these supplied, the theorem is a free boundary-field benchmark for
+Eqs.~\eqref{eq:appendix-pole-target}--\eqref{eq:appendix-pole-remainder}.
+
+\subsection{Equal-hopping selector}
 \label{app:target-equal-hopping}
 % Status: derived for the free chain family; open for the physical selector.
 

@@ -1,4 +1,164 @@
-# The pole-angle bound and normalized residue of a finite positive chain
+# A positive finite-chain realization of the de Vries positive branch
+
+Status: derived. The construction is a free quadratic source benchmark: a positive action whose light pole converges uniformly to $\mu^2x_+(J)$, whose added poles decouple, and whose zero-mode residue tends to one in a stated joint limit. The electroweak assignment, gauge completion, current normalization and coefficient selection are hypotheses listed in §10. Sources: [issue #2](https://github.com/arivero/physres5/issues/2) with its [boundary-measure comment](https://github.com/arivero/physres5/issues/2#issuecomment-7055111721) and [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) (§§1–8), and [issue #3](https://github.com/arivero/physres5/issues/3) (§9). Numerical checks: `calculations/positive_chain.py` and `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy), with tests in `calculations/tests/`. Manuscript summary: Sec. VI E (`sec:toy-positive-chain`, `sec:toy-aspect-ratio`) and Appendix D (`app:target-positive-chain`).
+
+Throughout, $f(J)=x_+(J)=(\sqrt{J^2+4J}-J)/2$ and $r(J)=1-f(J)=(J+2-\sqrt{J^2+4J})/2$. For $J>0$, $0<r(J)<1$, $f^2+Jf-J=0$ and $r+r^{-1}=J+2$.
+
+## 1. Positive action and declared normalization
+
+Let $C\ge0$ be a dimensionless self-adjoint internal operator; on an eigenspace $C=J$. Take a boundary field $q=u_0$ and $N$ auxiliary-site fields $u_1,\ldots,u_N$, with Minkowski Lagrangian
+$$
+\mathcal L_{N,\varepsilon}=\frac12\|\partial_\mu q\|^2+\frac{\varepsilon}{2}\sum_{n=1}^{N}\|\partial_\mu u_n\|^2
+-\frac{\mu^2}{2}\Big[\sum_{n=1}^{N}\|u_n-u_{n-1}\|^2+\sum_{n=1}^{N}\langle u_n,Cu_n\rangle\Big],\qquad\varepsilon>0 .
+$$
+The last site has a free endpoint and there is no boundary term $\langle q,Cq\rangle$. Every kinetic coefficient is positive and the potential is a sum of nonnegative quadratic forms. The source choices are: unit links, the same $C$ at every interior site, a free far endpoint, boundary kinetic coefficient one, and common interior kinetic coefficient $\varepsilon$. Write $A_N(J)$ for the dimensionless potential matrix on $(u_0,\ldots,u_N)$, $K_N=\mathrm{diag}(1,\varepsilon,\ldots,\varepsilon)$, and $H=K_N^{-1/2}A_NK_N^{-1/2}$; the physical mass squares are $\mu^2\lambda_k$ with $\lambda_k$ the eigenvalues of $H$.
+
+## 2. Exact static boundary response
+
+Fix $q$ and minimize the potential over the interior at internal eigenvalue $t\ge0$. Stationarity at $1\le n\le N-1$ gives $(u_n-u_{n-1})-(u_{n+1}-u_n)+tu_n=0$, and at $n=N$ it gives $(1+t)u_N-u_{N-1}=0$. Both are
+$$
+(2+t)u_n-u_{n-1}-u_{n+1}=0,\qquad u_0=q,\qquad u_{N+1}=u_N .
+$$
+The characteristic roots are $r(t)$ and $r(t)^{-1}$. Writing $u_n=\alpha r^n+\beta r^{-n}$, the far condition gives $\beta r^{-N-1}(1-r)=\alpha r^N(1-r)$, so $\beta=\alpha r^{2N+1}$ and
+$$
+\frac{u_n}{q}=\frac{r^n+r^{2N+1-n}}{1+r^{2N+1}} .
+$$
+Summation by parts with the stationarity equations reduces the minimized energy to the boundary term $q(u_0-u_1)$. The boundary stiffness is therefore
+$$
+F_N(t)=1-\frac{u_1}{q}=\frac{(1-r)(1-r^{2N})}{1+r^{2N+1}}=f(t)\,\frac{1-r(t)^{2N}}{1+r(t)^{2N+1}} .
+$$
+Equivalently $F_N(t)=1-e_1^T(B_N+t)^{-1}e_1$, with $B_N$ the interior link Laplacian (diagonal $2,\ldots,2,1$, off-diagonal $-1$) with Dirichlet condition at the boundary and a free far end. At $t=0$ the profile is constant and $F_N(0)=0$. For $N=1$, $F_1(t)=t/(1+t)$.
+
+**Static error.**
+$$
+f(t)-F_N(t)=\frac{(1-r^2)\,r^{2N}}{1+r^{2N+1}}\in\Big[0,\frac1{N+1}\Big].
+$$
+With $y=r^2\in[0,1]$, $(1-y)y^N$ is maximal at $y=N/(N+1)$, where it equals $N^N/(N+1)^{N+1}\le1/(N+1)$. At fixed $t>0$ the error is exponentially small in $N$.
+
+**Envelope derivative.** Differentiating the minimized energy at fixed minimizer,
+$$
+F_N'(t)=\sum_{n=1}^N\Big|\frac{u_n(t)}{q}\Big|^2,\qquad 0<F_N'(t)\le N,\qquad F_N'(0)=N,
+$$
+because $0<u_n/q\le1$. Also $F_N''(t)=-2e_1^T(B_N+t)^{-3}e_1<0$.
+
+## 3. Pole equation, residue and uniform error bound
+
+At four-momentum squared $s=\mu^2z$ the interior equations are the static ones with $t=J-\varepsilon z$, because the interior kinetic term adds $-\varepsilon z$ to the interior diagonal. Eliminating the interior gives the boundary inverse propagator, up to overall sign,
+$$
+\Gamma_q(s)=\mu^2\big[F_N(J-\varepsilon z)-z\big],\qquad z_{N,\varepsilon}(J)=F_N\big(J-\varepsilon z_{N,\varepsilon}(J)\big).
+$$
+For $J>0$, $h(z)=F_N(J-\varepsilon z)-z$ has $h'(z)=-1-\varepsilon F_N'<0$ on $[0,J/\varepsilon]$, $h(0)=F_N(J)>0$ and $h(J/\varepsilon)=-J/\varepsilon<0$: exactly one root lies there, and it is below one since $F_N<f<1$. The full mass form is positive, so there are no negative poles, and every $z$ below the root has $t\ge0$; this root is the lowest pole. At $J=0$ the lowest pole is zero.
+
+**Uniform bound.** Since $z\le F_N(J)\le f(J)$, and $F_N(J)-z=F_N(J)-F_N(J-\varepsilon z)\le N\varepsilon z\le N\varepsilon$,
+$$
+0\le f(J)-z_{N,\varepsilon}(J)\le\frac{(1-r(J)^2)r(J)^{2N}}{1+r(J)^{2N+1}}+N\varepsilon\le\delta_N:=\frac1{N+1}+N\varepsilon,\qquad J\ge0 .
+$$
+The estimate is uniform over the spectrum of $C$, so functional calculus gives the corresponding operator-norm bound for the light-pole function.
+
+**Residue.** Near the root, $d h/dz=-(1+\varepsilon F_N'(t))$, so the residue of the canonically normalized boundary propagator is
+$$
+Z_{N,\varepsilon}(J)=\big[1+\varepsilon F_N'(J-\varepsilon z_{N,\varepsilon})\big]^{-1},\qquad \frac1{1+N\varepsilon}\le Z_{N,\varepsilon}(J)\le1 .
+$$
+The script compares the root, the lowest eigenvalue of $H$ and the boundary weight $|\langle e_0,v_0\rangle|^2$ for $N=4,16,64$ over $0\le J\le10^3$; the largest observed $f-z_0$ is $7.3\times10^{-2}$, $1.7\times10^{-2}$, $4.3\times10^{-3}$ against $\delta_N=0.40$, $0.063$, $0.016$.
+
+## 4. Heavy modes, the zero mode and the two limit orders
+
+The interior principal block of $H$ is $B_N(J)/\varepsilon$ with $B_N(J)=JI_N+B_N$. Substituting $u_n=\sin(kn)$ into $B_Nu=\lambda u$ gives $\lambda=4\sin^2(k/2)$, and $u_{N+1}=u_N$ gives $2\cos(k(2N+1)/2)\sin(k/2)=0$, so $k=(2m+1)\pi/(2N+1)$, $m=0,\ldots,N-1$, and
+$$
+\lambda_{\min}(B_N)=4\sin^2\frac{\pi}{4N+2}\ \ge\ \frac{4}{(2N+1)^2}
+$$
+(using $\sin x\ge2x/\pi$ on $[0,\pi/2]$; the script confirms the formula at $N=4,7$ to $10^{-12}$). Cauchy interlacing for the $(N+1)$-dimensional $H$ and its $N$-dimensional interior block puts every eigenvalue above the lowest at
+$$
+\lambda_k\ \ge\ \frac{J+\lambda_{\min}(B_N)}{\varepsilon}\ \ge\ M_N:=\frac{4}{\varepsilon(2N+1)^2},\qquad k=1,\ldots,N,\ J\ge0 .
+$$
+**Zero mode.** At $J=0$ the vector $(q,q,\ldots,q)$ is massless, with kinetic norm $(1+N\varepsilon)|q|^2$ and boundary residue $Z_{N,\varepsilon}(0)=1/(1+N\varepsilon)$, in agreement with $F_N'(0)=N$.
+
+**Joint limit.** If $N\to\infty$ with $N^2\varepsilon_N\to0$, then $\delta_N\to0$, $M_N\to\infty$ and $Z(0)\to1$: the light mass-squared function converges uniformly to $\mu^2x_+(J)$, all $N$ added poles go to infinite mass uniformly in $J\ge0$ at fixed $\mu>0$, and the massless $J=0$ mode keeps a boundary residue tending to one. The choice $\varepsilon_N=N^{-3}$ satisfies all three. At $N=10,100,1000$ it gives $Z(0)=0.990099$, $0.999900$, $0.999999$ and lowest heavy levels $22.5$, $244$, $2465$.
+
+**Fixed $\varepsilon$.** With $\varepsilon=0.01$ the same $N$ give $Z(0)=0.909$, $0.500$, $0.091$ and lowest heavy levels $2.42$, $0.041$, $8.2\times10^{-4}$: the zero-mode residue tends to zero and the heavy levels fall onto the light pole. The order of limits matters, and the joint limit controls this failure. The decoupling statement concerns the added site modes; a tower of distinct Casimir labels $J$ remains if the internal Hilbert space contains one.
+
+## 5. Half-line pole formula and the kinetic correction
+
+At fixed $J>0$ and $\varepsilon>0$, the $N\to\infty$ pole solves $z=f(J-\varepsilon z)$, with normalizable interior profile $u_n=(1-z)^nq$. Substituting $t=J-\varepsilon z$ into $f^2+tf-t=0$ gives
+$$
+(1-\varepsilon)z^2+(J+\varepsilon)z-J=0,\qquad
+z_\varepsilon(J)=\frac{2J}{J+\varepsilon+\sqrt{(J-\varepsilon)^2+4J}},\qquad 0<z_\varepsilon(J)<\min(1,J/\varepsilon),
+$$
+using $(J+\varepsilon)^2+4(1-\varepsilon)J=(J-\varepsilon)^2+4J$. The root extends continuously to $\varepsilon=0$. Checks: $z_0(J)=x_+(J)$ and $z_1(J)=2J/(2J+2)=J/(J+1)$. Comparing this formula with the lowest pole of a 400-site chain at $\varepsilon=0.1,0.5$ gives agreement to $10^{-12}$.
+
+Implicit differentiation of $f^2+Jf-J=0$ gives $f'=(1-f)/(J+2f)$, and $\partial_\varepsilon z_\varepsilon|_{0}=-ff'$. With the assignment $J_W=3/4$, $J_Z=2$ supplied, the free-chain contribution to the pole-ratio remainder is
+$$
+\Delta_{\rm chain}=\Big[1-\frac{z_\varepsilon(J_W)}{z_\varepsilon(J_Z)}\Big]-\Big[1-\frac{f(J_W)}{f(J_Z)}\Big]
+=\varepsilon\,\frac{f(J_W)}{f(J_Z)}\big[f'(J_W)-f'(J_Z)\big]+O(\varepsilon^2)=0.117422\,\varepsilon+O(\varepsilon^2),
+$$
+with $f'(3/4)=0.228493$, $f'(2)=0.077350$. The coefficient is positive because $f''<0$. The exact half-line values at $\varepsilon=10^{-2},10^{-3}$ are $1.17674\times10^{-3}$ and $1.17448\times10^{-4}$.
+
+**Kinetic–aspect identity.** The half-line pole equation of the aspect-ratio family of §9 at ratio $\gamma$ is $(\gamma-\varepsilon)z^2+(J+1-\gamma+\varepsilon)z-J=0$, which depends on $\gamma$ and $\varepsilon$ only through $\gamma-\varepsilon$. Hence the half-line light pole at kinetic coefficient $\varepsilon$ equals the static response $f_{1-\varepsilon}(J)$ of the ratio $1-\varepsilon$ chain (checked to $10^{-14}$), and $0.117422$ is $-R'(1)$ of §9. Pole positions alone measure $\gamma-\varepsilon$; the residue $Z$ separates the two.
+
+**Finite $N$.** At $\varepsilon=0$ the static angle $1-F_N(3/4)/F_N(2)$ is $0.256148$, $0.229875$, $0.224405$, $0.223147$, $0.223103$ for $N=2,3,4,6,8$, approaching $0.223101$ from above (§8 proves the one-sided bound). Along $\varepsilon=N^{-3}$ the pole angle is $0.226290$, $0.223332$, $0.223130$, $0.223105$, $0.2231018$ for $N=4,8,16,32,64$.
+
+## 6. The second root and a positive spectral representation
+
+At $\varepsilon=0$ the half-line transfer equation $r+r^{-1}=J+2$ with $x=1-r$ is $x^2+Jx-J=0$. The two transfer roots are reciprocal,
+$$
+r_+=1-x_+(J)\in(0,1),\qquad r_-=r_+^{-1}>1,\qquad 1-r_-=-\frac{x_+}{1-x_+}=x_-(J),
+$$
+where the last equality is $x_++x_-=-J=x_+x_-$. The negative algebraic root belongs to the growing transfer solution $r_-^n$, which has infinite quadratic energy for $J>0$ and is excluded by the half-line boundary condition. On a finite chain it enters only through the reflected term $r^{2N+1-n}$ of the profile. The branch is fixed within this model, and it supplies no scalar-mass or Higgs identification.
+
+An independent identity gives
+$$
+f(J)=\int_0^4\frac{J}{J+t}\,\rho(t)\,dt,\qquad \rho(t)=\frac1{2\pi}\sqrt{\frac{4-t}{t}},\qquad\int_0^4\rho=1 .
+$$
+With $t=2-2\cos\theta$, $\rho\,dt=(1+\cos\theta)\,d\theta/\pi$. Put $D=J+2-2\cos\theta$, so $1+\cos\theta=(J+4-D)/2$, and use $\int_0^\pi D^{-1}d\theta=\pi/\sqrt{J(J+4)}$:
+$$
+\frac J\pi\int_0^\pi\frac{J+4-D}{2D}\,d\theta=\frac J2\Big[\sqrt{\tfrac{J+4}{J}}-1\Big]=\frac{\sqrt{J^2+4J}-J}{2}.
+$$
+This is a complete Bernstein representation of $f$, giving the positive resolvent realization $f(C)=\int_0^4C(C+t)^{-1}\rho(t)\,dt$ [Schilling–Song–Vondraček 2012; Kwaśnicki–Mucha 2018]. The density is the unit-ratio Marchenko–Pastur law (§9). The parameter $t$ belongs to the internal-operator representation; a Lorentzian spectral-density reading would require a separate source map.
+
+## 7. Boundary spectral measure
+
+Let $Hv_k=\lambda_kv_k$, $w_k=|\langle e_0,v_k\rangle|^2$ and $\nu^J_{N,\varepsilon}=\sum_kw_k\delta_{\lambda_k}$, the spectral measure of the canonically normalized boundary field; $\sum_kw_k=1$, $z_0=\lambda_0$, $Z_0=w_0$.
+
+**Exact moments.** The column $He_0$ has entries $H_{00}=1$, $H_{10}=-\varepsilon^{-1/2}$ and zeros elsewhere, because $A_{00}=1$, $A_{01}=-1$, $K_{00}=1$. Hence, for every $N\ge1$, $J\ge0$, $\varepsilon>0$,
+$$
+\int\lambda\,d\nu=\langle e_0,He_0\rangle=1,\qquad \int\lambda^2\,d\nu=\|He_0\|^2=1+\varepsilon^{-1}.
+$$
+These are boundary-field spectral weights; physical current residues need the current map of §10.
+
+**Weak convergence.** For bounded Lipschitz $g$,
+$$
+\Big|\int g\,d\nu-g(f(J))\Big|\le w_0|g(\lambda_0)-g(f)|+(1-w_0)\,2\|g\|_\infty\le{\rm Lip}(g)\,\delta_N+2\|g\|_\infty\frac{N\varepsilon}{1+N\varepsilon},
+$$
+so $\nu^J_{N,\varepsilon_N}\Rightarrow\delta_{f(J)}$ uniformly in $J\ge0$ in the joint limit, while both moments above stay away from those of $\delta_{f(J)}$.
+
+**Transport distances.** Against a single atom, $W_2^2(\nu,\delta_c)=\int(\lambda-c)^2d\nu=1+\varepsilon^{-1}-2c+c^2$, so
+$$
+W_2^2(\nu^J_{N,\varepsilon},\delta_{f(J)})=\varepsilon^{-1}+(1-f(J))^2
+$$
+exactly, and $W_2\to\infty$ in the joint limit. Once $M_N>1\ge f(J)$ (true for large $N$ in the joint limit), all heavy levels lie above the atom and $z_0\le f$, so the first-moment sum rule gives
+$$
+W_1(\nu^J_{N,\varepsilon},\delta_{f(J)})=1-f(J)+2Z_0\,(f(J)-z_0),\qquad 0\le W_1-[1-f(J)]\le2\delta_N .
+$$
+At $J=0$, $W_1=1$ at every $N$. With $\varepsilon=N^{-3}$ the script reproduces $\sum w=1$, $\sum w\lambda=1$ and $\sum w\lambda^2=1+N^3$ to rounding for $N=8,\ldots,64$; at $J=3/4$, $N=64$: $z_0=0.56872881$ against $f=0.56872930$, and $W_1=0.43127169$ against the limit $0.43127070$.
+
+**Fixed spacelike momentum.** At $z=-\sigma$, $\sigma>0$, the Schur complement of $H+\sigma$ on $e_0$ is $1+\sigma-\langle e_1,(B_N(J)+\varepsilon\sigma)^{-1}e_1\rangle$, so
+$$
+G_{N,\varepsilon}(-\sigma;J)=\langle e_0,(H+\sigma)^{-1}e_0\rangle=\frac{1}{\sigma+F_N(J+\varepsilon\sigma)},\qquad
+\Big|G_{N,\varepsilon}(-\sigma;J)-\frac1{\sigma+f(J)}\Big|\le\frac{1/(N+1)+N\varepsilon\sigma}{\sigma^2},
+$$
+using $|f(J)-F_N(J+\varepsilon\sigma)|\le[f-F_N](J)+[F_N(J+\varepsilon\sigma)-F_N(J)]$. The bound is uniform in $J\ge0$ for $\sigma\ge\sigma_0>0$; at $\sigma=0$, $J=0$ the zero mode produces the expected pole.
+
+**Infrared layer.** Put $J_N=\alpha^2/N^2$ with $N^2\varepsilon_N\to0$. Then $Nf(J_N)\to\alpha$, $r(J_N)^{2N}\to e^{-2\alpha}$ and $F_N/f\to(1-e^{-2\alpha})/(1+e^{-2\alpha})$, so
+$$
+Nz_0(J_N)\to\alpha\tanh\alpha,\qquad z_0(J_N)/f(J_N)\to\tanh\alpha .
+$$
+The kinetic shift is negligible: $f(J)\le\sqrt J$ (from $f^2=J(1-f)$) gives $0\le F_N(J_N)-z_0\le N\varepsilon_Nz_0\le\alpha\varepsilon_N$, and $N\alpha\varepsilon_N\to0$. At $N=10^4$, $\varepsilon=N^{-3}$, the script finds $Nz_0=0.039475$, $0.761565$, $1.927869$, $3.996518$ for $\alpha=0.2,1,2,4$, against $\alpha\tanh\alpha=0.039475$, $0.761594$, $1.928055$, $3.997317$. Uniform absolute convergence therefore coexists with nonuniform relative convergence near $\ker C$: at finite $N$, $F_N(J)\sim NJ$ while $f(J)\sim\sqrt J$, and the crossover variable is $N\sqrt J$.
+
+**Which observables decouple.** Low-energy quantities (the light pole, its residue, bounded-Lipschitz test functions, spacelike resolvents at fixed $\sigma>0$, and $W_1$ up to the fixed offset $1-f$) converge in the joint limit. Ultraviolet-sensitive sum rules (the second moment, $W_2$) diverge, and relative accuracy fails in the layer $J\lesssim N^{-2}$. A spectral-action, contact-subtraction or current-sum-rule use of this measure needs its observable and regulator stated first.
+
+## 8. Pole-angle bound and boundary residue response
+
+Status: derived (commit ff365f2). Source: the [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255).
 
 Fix the dimensionless Casimir $J>0$, the number of interior sites $N\ge1$ and the common mass unit $\mu$. The boundary coordinate is $q=u_0$. The kinetic matrix is $K=\operatorname{diag}(1,\varepsilon,\ldots,\varepsilon)$ with $\varepsilon>0$. The potential quadratic form in units of $\mu^2$ is
 $$
@@ -6,7 +166,7 @@ $$
 $$
 Write $z_J$ for the lowest mass squared in units of $\mu^2$ and $Z_J$ for the residue of its pole in the propagator of the canonically normalized boundary field. Varying $\varepsilon$ tests the source theory at fixed electroweak vacuum.
 
-## The light pole and its kinetic weight
+### The light pole and its kinetic weight
 
 At fixed $q$, eliminate the interior at parameter $t\ge0$. The resulting unit-boundary stiffness is
 $$
@@ -21,7 +181,7 @@ $$
 $$
 The last identity follows by implicit differentiation at fixed $J$. Independently, in a simple generalized eigenstate $Av=zKv$ with $v^\dagger Kv=1$, $\varepsilon\,\partial_\varepsilon\log z=-\varepsilon\sum_{n\ge1}|v_n|^2=|v_0|^2-1$. The boundary residue is precisely $|v_0|^2$.
 
-## Ordered samples and endpoint limits
+### Ordered samples and endpoint limits
 
 For the supplied assignment $J_W=3/4<J_Z=2$, $t$ increases with $J$. Strict concavity gives $Z_W<Z_Z$ and therefore
 $$
@@ -38,9 +198,9 @@ $$
 $$
 For one site $F_1(t)=t/(1+t)$ directly checks the static reduction and the signs. In the static half-line limit followed by a small positive kinetic deformation at fixed $J_W,J_Z$, the first-order angle change is $\frac{f(J_W)}{f(J_Z)}(Z_Z-Z_W)+O(\varepsilon^2)$, using $z=f(J-\varepsilon z)$ on the half-line.
 
-This gives two related observables in a free quadratic model. The electroweak assignment, the coupling of the physical currents to the boundary field and interacting pole matching require additional source data. [Derivation and discussion](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) · [Manuscript targets](../manuscript/sections/D_theorem_targets.tex)
+This gives two related observables in a free quadratic model. The electroweak assignment, the coupling of the physical currents to the boundary field and interacting pole matching require additional source data. [Manuscript targets](../manuscript/sections/D_theorem_targets.tex)
 
-## Aspect-ratio family: a Marchenko–Pastur test of the square-root onset
+## 9. Aspect-ratio family: a Marchenko–Pastur test of the square-root onset
 
 Status: derived (operator identities, regimes, kinetic scan, symmetry analysis); numerical checks in `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy) and `calculations/tests/test_ssh_aspect_ratio.py`; the physical selector of the aspect ratio is open. Source question: [issue #3](https://github.com/arivero/physres5/issues/3).
 
@@ -103,7 +263,7 @@ with $D_\gamma^\dagger D_\gamma$ the uniform Jacobi matrix (diagonal $1+\gamma$,
 $$
  E_\gamma[u]=|u_0-u_1|^2+\sum_{n\ge1}|u_{n+1}-\sqrt\gamma\,u_n|^2+J\sum_{n\ge1}|u_n|^2 ,
 $$
-because $|u_0-u_1|^2$ supplies the entries $1,-1$ at the boundary and the bulk links supply diagonal $\gamma$ at site 1, $1+\gamma$ beyond it, and off-diagonal $-\sqrt\gamma$. So $f_\gamma(J)$ is the static boundary stiffness of a chain with a unit boundary link and bulk links twisted by $\sqrt\gamma$. At $\gamma=1$, $E_1$ is the half-line potential of the finite positive chain above, $f_1=x_+$, and $\rho_1(t)=\sqrt{(4-t)/t}/(2\pi)$ is the density of the de Vries integral representation in [issue #2, §6](https://github.com/arivero/physres5/issues/2). The resolvent response, the chain stiffness and the integral representation coincide there.
+because $|u_0-u_1|^2$ supplies the entries $1,-1$ at the boundary and the bulk links supply diagonal $\gamma$ at site 1, $1+\gamma$ beyond it, and off-diagonal $-\sqrt\gamma$. So $f_\gamma(J)$ is the static boundary stiffness of a chain with a unit boundary link and bulk links twisted by $\sqrt\gamma$. At $\gamma=1$, $E_1$ is the half-line potential of the chain of §1, $f_1=x_+$, and $\rho_1(t)=\sqrt{(4-t)/t}/(2\pi)$ is the density of the de Vries integral representation in §6. The resolvent response, the chain stiffness and the integral representation coincide there.
 
 At $J=0$ the zero-energy profile is $u_1=u_0$, $u_{n+1}=\sqrt\gamma\,u_n$. It is square summable for $\gamma<1$, constant (marginal) at $\gamma=1$, and growing for $\gamma>1$, where the half-line infimum is $f_\gamma(0)=1-1/\gamma$. The atom of $T_\gamma$ and the nonzero $J=0$ stiffness of $E_\gamma$ are the same quantity.
 
@@ -115,11 +275,11 @@ $$
  F_{\gamma,N}'(0)=\sum_{n=1}^{N+1}|u_n/u_0|^2=\sum_{k=0}^{N}\gamma^k
  =\langle e_0,T_{\gamma,N}^{-1}e_0\rangle=\|D_N^{-1}e_0\|^2 ,
 $$
-using $D_N^{-1}e_0=\sum_{k=0}^N(-\sqrt\gamma)^ke_k$. Every finite chain has a linear onset. The regimes separate only as $N\to\infty$: the slope tends to $1/(1-\gamma)$ for $\gamma<1$; it equals $N+1$ at $\gamma=1$, where the crossover to $\sqrt J$ occurs at $N\sqrt J\sim1$ (the $\alpha\tanh\alpha$ layer above); and it grows like $\gamma^N$ for $\gamma>1$, where the response rises to $1-1/\gamma$ within $J\lesssim\gamma^{-N}$. In that case $T_{\gamma,N}$ has an exponentially small eigenvalue ($\det D_N=1$, so it stays positive) that becomes the atom. A finite-chain onset test at $\gamma=1$ therefore needs $J\gg N^{-2}$.
+using $D_N^{-1}e_0=\sum_{k=0}^N(-\sqrt\gamma)^ke_k$. Every finite chain has a linear onset. The regimes separate only as $N\to\infty$: the slope tends to $1/(1-\gamma)$ for $\gamma<1$; it equals $N+1$ at $\gamma=1$, where the crossover to $\sqrt J$ occurs at $N\sqrt J\sim1$ (the $\alpha\tanh\alpha$ layer of §7); and it grows like $\gamma^N$ for $\gamma>1$, where the response rises to $1-1/\gamma$ within $J\lesssim\gamma^{-N}$. In that case $T_{\gamma,N}$ has an exponentially small eigenvalue ($\det D_N=1$, so it stays positive) that becomes the atom. A finite-chain onset test at $\gamma=1$ therefore needs $J\gg N^{-2}$.
 
 ### A continuous source: the kinetic scan
 
-The $SU(2)$ Casimirs are $J=s(s+1)\in\{0,3/4,2,15/4,\ldots\}$, so the region $0<J<3/4$ that distinguishes $\sqrt J$ from $J/(1-\gamma)$ is absent from the spectrum of $C$. The interior kinetic coefficient $\varepsilon$ supplies a continuous variable at fixed $J$. With the action above and the links of $E_\gamma$, the inverse boundary propagator is proportional to $f_\gamma(J-\varepsilon z)-z$, because the interior momentum term shifts the interior diagonal by $-\varepsilon z$. With $t=J-\varepsilon z$ the light pole and residue are
+The $SU(2)$ Casimirs are $J=s(s+1)\in\{0,3/4,2,15/4,\ldots\}$, so the region $0<J<3/4$ that distinguishes $\sqrt J$ from $J/(1-\gamma)$ is absent from the spectrum of $C$. The interior kinetic coefficient $\varepsilon$ supplies a continuous variable at fixed $J$. With the kinetic terms of §1 and the links of $E_\gamma$, the inverse boundary propagator is proportional to $f_\gamma(J-\varepsilon z)-z$, because the interior momentum term shifts the interior diagonal by $-\varepsilon z$. With $t=J-\varepsilon z$ the light pole and residue are
 $$
  z=f_\gamma(t),\qquad (\gamma-\varepsilon)z^2+(J+1-\gamma+\varepsilon)z-J=0,\qquad
  Z=\frac{1}{1+\varepsilon f_\gamma'(t)},\qquad \frac{\partial\log z}{\partial\log\varepsilon}=Z-1 .
@@ -134,7 +294,7 @@ $$
  \varepsilon<\varepsilon_c=\frac{J+(\sqrt\gamma-1)^2}{1-1/\sqrt\gamma},
  \qquad \varepsilon_c(\gamma=2,J=3/4)=3.146447 .
 $$
-Above $\varepsilon_c$ no isolated level lies below the band; at $\varepsilon=2\varepsilon_c$ the script finds the largest boundary weight on a level above the band. The script compares the half-line formulas with 40000-site kinetic chains at $J=3/4$: poles agree to $10^{-10}$, $\varepsilon Z/(1-\gamma)=1.0025$ at $\gamma=1/2$ and $\varepsilon^2Z/(2J)=1.0011$ at $\gamma=1$ for $\varepsilon=1000$, and the $\gamma=2$ light level disappears between $0.99\varepsilon_c$ and $1.01\varepsilon_c$. The far free end of a $\gamma>1$ chain carries a second localized mode with zero boundary weight. In the $J=0$ sector the half-line has a massless pole with residue $Z(0)=(1-\gamma)/(1-\gamma+\varepsilon)$ for $\gamma<1$, residue zero at $\gamma=1$ (the finite-chain value $1/(1+N\varepsilon)$ requires the joint limit above), and no massless pole for $\gamma>1$.
+Above $\varepsilon_c$ no isolated level lies below the band; at $\varepsilon=2\varepsilon_c$ the script finds the largest boundary weight on a level above the band. The script compares the half-line formulas with 40000-site kinetic chains at $J=3/4$: poles agree to $10^{-10}$, $\varepsilon Z/(1-\gamma)=1.0025$ at $\gamma=1/2$ and $\varepsilon^2Z/(2J)=1.0011$ at $\gamma=1$ for $\varepsilon=1000$, and the $\gamma=2$ light level disappears between $0.99\varepsilon_c$ and $1.01\varepsilon_c$. The far free end of a $\gamma>1$ chain carries a second localized mode with zero boundary weight. In the $J=0$ sector the half-line has a massless pole with residue $Z(0)=(1-\gamma)/(1-\gamma+\varepsilon)$ for $\gamma<1$, residue zero at $\gamma=1$ (the finite-chain value $1/(1+N\varepsilon)$ requires the joint limit of §4), and no massless pole for $\gamma>1$.
 
 ### What the two discrete Casimirs test
 
@@ -142,7 +302,7 @@ At $\varepsilon=0$ the family predicts $R(\gamma)=1-f_\gamma(3/4)/f_\gamma(2)$. 
 $$
  \gamma_{\rm fit}=0.99936\pm0.00222 .
 $$
-Given the Casimir assignment, the measured angle fixes the aspect ratio at the equal-hopping point within 0.2%. This is a one-parameter fit, and the angle supplies no second check of the onset. The $J=0$ sample imposes the inequality $\gamma\le1$ (vanishing photon response). A test of the onset needs a second datum: the residues $Z_W,Z_Z$ after a current normalization, the residue exponent under a kinetic scan, or the static second moment $\|T_\gamma e_0\|^2=1+\gamma$. The boundary measure of the kinetic chain has moments $1$ and $1+1/\varepsilon$ for every $\gamma$, since only the unit boundary link touches $e_0$; its third moment $1+2/\varepsilon+(1+\gamma+J)/\varepsilon^2$ is the first one that depends on $\gamma$.
+Given the Casimir assignment, the measured angle fixes the aspect ratio at the equal-hopping point within 0.2%. With an interior kinetic coefficient the half-line pole depends on $\gamma-\varepsilon$ only (§5), so the fit determines $\gamma-\varepsilon=0.99936\pm0.00222$; the residue separates the two parameters. This is a one-parameter fit, and the angle supplies no second check of the onset. The $J=0$ sample imposes the inequality $\gamma\le1$ (vanishing photon response). A test of the onset needs a second datum: the residues $Z_W,Z_Z$ after a current normalization, the residue exponent under a kinetic scan, or the static second moment $\|T_\gamma e_0\|^2=1+\gamma$. The boundary measure of the kinetic chain has moments $1$ and $1+1/\varepsilon$ for every $\gamma$, since only the unit boundary link touches $e_0$; its third moment $1+2/\varepsilon+(1+\gamma+J)/\varepsilon^2$ is the first one that depends on $\gamma$.
 
 ### Exchange symmetry of the terminated system
 
@@ -153,3 +313,18 @@ Given the Casimir assignment, the measured angle fixes the aspect ratio at the e
 ### Verdict on the selector
 
 In the Marchenko–Pastur/SSH family, $\gamma<1$ is gapped with a linear onset, $\gamma=1$ is gapless with the de Vries square-root onset, and $\gamma>1$ carries an edge mode whose atom makes the $J\downarrow0$ response nonzero. The square-root onset selects $\gamma=1$ uniquely in this family; vanishing response at $J=0$ selects only $\gamma\le1$; the measured angle with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$. No symmetry of the half-line terminated action with fixed boundary field selects $\gamma=1$. The two selectors identified here are (i) a reflection of a finite interval with two identical boundary ends, and (ii) an onset observable such as the residue exponent under a kinetic scan or the second boundary moment. The gauge or boundary construction of the manuscript supplies neither at present, so the physical selection of equal hoppings remains open. References: Su, Schrieffer and Heeger, Phys. Rev. Lett. 42, 1698 (1979); Asbóth, Oroszlány and Pályi, [arXiv:1509.02295](https://arxiv.org/abs/1509.02295), ch. 1; Marchenko and Pastur, Math. USSR Sb. 1, 457 (1967); Bai and Silverstein, *Spectral Analysis of Large Dimensional Random Matrices* (Springer, 2010).
+
+## 10. Scope and the independent source data
+
+The result is a positive quadratic realization of the positive mass branch through a controlled sequence of finite dynamical systems: pole positions (§§3, 5), weights and residues (§§3, 4, 7, 8), and both limit orders (§4, §7) come from one action. Its definite use is a free boundary-field benchmark. The following data are independent of the theorem and remain open:
+
+1. **Link/coefficient ratio.** With link coefficient $a>0$ and interior coefficient $bC$ the static response is $a\,f((b/a)J)$. The overall factor is absorbed into $\mu^2$; the shape parameter $b/a=1$ gives the de Vries function. The source must also explain the absent boundary $C$ term and the kinetic hierarchy $N^2\varepsilon_N\to0$. The bulk link twist $\sqrt\gamma$ of §9 is a second shape parameter, fixed at $\gamma=1$.
+2. **Gauge generator.** A zero eigenvalue of $C$ supplies a normalized massless quadratic mode. Its identification with the photon requires a $U(1)_{\rm em}$ generator, the charge lattice and vector gauge invariance.
+3. **Current normalization.** The residues $Z_J$ and the measure $\nu^J$ are boundary-field quantities. Comparison with W/Z data requires the map from the physical currents to $q$, after generator normalization, and separate radiative and complex-pole matching; the free theory has zero widths.
+4. **Electroweak assignment.** The samples $J_W=3/4$, $J_Z=2$, the Higgs mechanism and the vacuum ray are supplied data. A common scale $\mu^2(v)\propto v^2$ keeps a single radial deformation at the quadratic level; the heavy-mode bound is stated at fixed $\mu>0$ and is not uniform through $\mu=0$.
+5. **Two-channel target.** The signed $Q(J)$ lies outside this model's positive mass spectrum; its quadratic reappears as the boundary transfer equation (§6). The positive-Schur obstruction in `family/IDEAS.md` §§2–3 concerns the full signed mass-matrix target with its stated hypotheses.
+6. **Interactions and towers.** Radiative stability of $\varepsilon_N$, interaction strengths after canonical normalization, and the surviving Casimir representations need a completed theory. The Gaussian construction makes no ultraviolet-completion claim.
+
+**Relation to the static constructions.** The relative-gain Hessian and the indefinite single-portal Schur completion of `family/IDEAS.md` §2 reproduce $Q(J)$ as a static matrix. The half-cylinder Dirichlet-to-Neumann map of `family/kkorchestra/notes/Product_Collar_DtN_Normalization_Test.md` supplies $\sqrt C$. The flat-chain countertest of `family/marathon/SUMMARY.md` concerns the operator with diagonal $(0,-J,-J,\ldots)$ and hopping $\sqrt J$, and its conclusion holds for that operator. The present chain differs in two respects: its boundary stiffness is $f(C)$ itself, and its pole equation $z=F_N(J-\varepsilon z)$ carries the momentum dependence of the eliminated sector, so the light pole, its residue and the heavy poles are physical poles of one positive action.
+
+References: R. L. Schilling, R. Song and Z. Vondraček, *Bernstein Functions: Theory and Applications*, 2nd ed. (de Gruyter, 2012); M. Kwaśnicki and J. Mucha, J. Evol. Equ. 18, 1341 (2018), [arXiv:1707.02475](https://arxiv.org/abs/1707.02475).

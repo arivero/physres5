@@ -103,7 +103,7 @@ At $\varepsilon=0$ the half-line transfer equation $r+r^{-1}=J+2$ with $x=1-r$ i
 $$
 r_+=1-x_+(J)\in(0,1),\qquad r_-=r_+^{-1}>1,\qquad 1-r_-=-\frac{x_+}{1-x_+}=x_-(J),
 $$
-where the last equality is $x_++x_-=-J=x_+x_-$. The negative algebraic root belongs to the growing transfer solution $r_-^n$, which has infinite quadratic energy for $J>0$ and is excluded by the half-line boundary condition. On a finite chain it enters only through the reflected term $r^{2N+1-n}$ of the profile. The branch is fixed within this model, and it supplies no scalar-mass or Higgs identification.
+where the last equality is $x_++x_-=-J=x_+x_-$. The inversion $r\mapsto r^{-1}$ of transfer roots therefore acts on $x=1-r$ as the involution $x\mapsto -x/(1-x)$, which exchanges $x_+(J)$ and $x_-(J)$ at every $J$ and is consistent with $x_+x_-=-J$. In this model the branch involution of the archived `KKFixingImport`/`BranchInvolutionTarget` notes (`notes/lean/ParentDirectoryLoop34.lean`) is the exchange of decaying and growing transfer solutions. The negative algebraic root belongs to the growing transfer solution $r_-^n$, which has infinite quadratic energy for $J>0$ and is excluded by the half-line boundary condition. On a finite chain it enters only through the reflected term $r^{2N+1-n}$ of the profile. The branch is fixed within this model, and it supplies no scalar-mass or Higgs identification.
 
 An independent identity gives
 $$

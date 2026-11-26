@@ -412,6 +412,14 @@ formula used in the manuscript is rederived in the note.
   arXiv:1509.02295, ch. 1 — SSH chiral symmetry, bulk gap closing at \(v=w\),
   and the sublattice-polarized edge state for \(w>v\).  Use: the zero atom
   \(1-1/\gamma\) is that edge state's boundary weight (rederived in the note).
+  Recall check (2026-11-26, arXiv PDF): Eq. (1.1) fixes intracell \(v\) on
+  \(|m,B\rangle\langle m,A|\) and intercell \(w\) on
+  \(|m+1,A\rangle\langle m,B|\), with the chain starting on site \(|1,A\rangle\);
+  §1.3.1, Eq. (1.21), places the zero-energy edge state on \(|1,A\rangle\) in the
+  topological limit \(v=0,w=1\); §1.5 gives winding number 1 for \(v<w\) and
+  0 for \(v>w\), and §1.1 treats \(v=w\) as the undimerized (gapless) chain.
+  These match the note's conventions \(v=1\), \(w=\sqrt\gamma\), edge mode for
+  \(\gamma>1\).
 - Marchenko and Pastur, Math. USSR Sb. 1, 457 (1967); Bai and Silverstein,
   *Spectral Analysis of Large Dimensional Random Matrices* (2010), ch. 3 —
   the Marchenko–Pastur density and its Stieltjes equation
@@ -446,6 +454,14 @@ in `references/pdfs/`.
   \(M_W=80.3499(56)\) and full prediction \(80.3496(57)\) GeV; theory error
   \(\delta_{\rm th}M_W=4\) MeV (their Eq. 1).  Use: cross-check of the ported
   formula (80.3497 GeV) and source of \(\alpha_s\), \(\Delta\alpha_{\rm had}\).
+- de Blas, Ciuchini, Franco, Goncalves, Mishima, Pierini, Reina and
+  Silvestrini, arXiv:2112.07274, Table I (read from the arXiv PDF,
+  2026-11-26): standard-scenario inputs \(m_t=172.58(45)\),
+  \(m_H=125.21(12)\), \(M_Z=91.1875(21)\), same \(\alpha_s\) and
+  \(\Delta\alpha_{\rm had}\) as above; SM prediction \(M_W=80.3545(57)\) GeV.
+  The paper states that HEPfit uses semi-analytical approximations to the full
+  calculations and cites Awramik et al. among the \(M_W\) sources.  Use:
+  second cross-check of the ported formula (80.3544 GeV).
 - Awramik, Czakon, Freitas and Weiglein, Phys. Rev. D 69, 053006 (2004),
   hep-ph/0311148v2 — W-mass parametrization (coefficients as implemented in
   HEPfit).

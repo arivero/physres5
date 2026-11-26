@@ -3,6 +3,7 @@ from math import isclose
 
 from calculations.ew_scale_tie import (
     FROZEN,
+    HEPFIT2021,
     HEPFIT2022,
     PDG2025_MT,
     Inputs,
@@ -42,6 +43,7 @@ def test_zeta_cancels_from_ratio():
 def test_amw_port_matches_published_hepfit_prediction():
     mw = sm_reference(HEPFIT2022)[0]
     assert abs(mw - 80.3496) < 0.0010  # arXiv:2204.04204, full prediction 80.3496 +- 0.0057
+    assert abs(sm_reference(HEPFIT2021)[0] - 80.3545) < 0.0010  # arXiv:2112.07274, Table I
 
 
 def test_devries_versus_sm_sign():

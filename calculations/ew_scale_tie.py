@@ -52,6 +52,7 @@ class Inputs:
 FROZEN = Inputs(GF=1.1663787e-5, alpha_inv=137.035999, MZ=91.1876, GZ=2.4952)
 HEPFIT2022 = Inputs(MZ=91.1875, MZ_err=0.0021)
 PDG2025_MT = Inputs(mt=172.57, mt_err=0.29, mH=125.20, mH_err=0.11)
+HEPFIT2021 = Inputs(mt=172.58, mt_err=0.45, mH=125.21, mH_err=0.12, MZ=91.1875, MZ_err=0.0021)
 
 
 def pole_from_running(M: float, G: float) -> float:
@@ -172,6 +173,8 @@ def main() -> None:
     mw, mwbar, mzb, drs = sm_reference(HEPFIT2022)
     print(f"   HEPfit-2022 inputs: M_W(SM) = {mw:.4f} GeV; published HEPfit full prediction 80.3496 +- 0.0057,"
           f" indirect 80.3499 +- 0.0056 (arXiv:2204.04204 Table II)")
+    print(f"   HEPfit-2021 inputs: M_W(SM) = {sm_reference(HEPFIT2021)[0]:.4f} GeV; published prediction"
+          f" 80.3545 +- 0.0057 (arXiv:2112.07274 Table I)")
     names = ["mt", "mH", "alphas", "dalpha_had", "MZ"]
     for label, q in (("HEPfit-2022 inputs, M_Z=91.1875", HEPFIT2022),
                      ("same, M_Z=91.1879 (PDG 2025)", Inputs()),

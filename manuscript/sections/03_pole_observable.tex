@@ -233,7 +233,12 @@ The chain was ported from HEPfit master commit \texttt{3136a21}
 (\texttt{StandardModel.cpp}, \texttt{EWSMApproximateFormulae.cpp}) to
 \texttt{calculations/ew\_scale\_tie.py}.  With the HEPfit 2022 inputs the port
 gives \(M_W=80.3497\) GeV, against the published HEPfit full-fit prediction
-\(80.3496\pm0.0057\) GeV \cite{deBlas2022Mw}.  With
+\(80.3496\pm0.0057\) GeV \cite{deBlas2022Mw}; with the inputs of the
+2021 HEPfit analysis (\(m_t=172.58\), \(M_H=125.21\), \(M_Z=91.1875\) GeV) it gives
+\(80.3544\) GeV, against the published prediction \(80.3545\pm0.0057\) GeV
+\cite{deBlas2021EW}.  The published fits use HEPfit's own semi-analytical
+implementation of the electroweak observables; the approximate-formula option
+ported here agrees with both published predictions to \(0.1\) MeV.  With
 \(m_t=172.57(29)\) GeV, \(M_H=125.20(11)\) GeV, \(M_Z=91.1879(20)\) GeV and the
 HEPfit 2022 values \(\alpha_s(M_Z)=0.1177(10)\),
 \(\Delta\alpha^{(5)}_{\rm had}=0.02766(10)\), and with

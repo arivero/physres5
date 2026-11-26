@@ -33,6 +33,8 @@ The manuscript must explain the observable target as a pole-spectrum statement,
 
 then identify which claims are derived, which claims are numerical coincidences, which claims are conjectural, and which analytical calculations remain.
 
+For the two positive Casimir samples, the [finite-chain pole and residue calculation](notes/positive_finite_chain.md) gives a one-sided angle correction and an independent boundary-weight test in a specified quadratic source model.
+
 ## Repository layout
 
 - `AGENTS.md` — durable Codex instructions. Keep this concise; task-specific detail lives elsewhere.

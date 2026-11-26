@@ -103,6 +103,38 @@ constraints.  In either case, trace and determinant statements stay inside the
 reduced source matrix until a common operator identifies the relevant vector
 spaces.
 
+\subsection{Positive chain and equal-hopping selector}
+\label{app:target-positive-chain}
+\label{app:target-equal-hopping}
+% Status: derived for the free chain family; open for the physical selector.
+
+The positive branch \(x_+(J)\) is the boundary stiffness of the positive
+quadratic chain \(E_1\) of Eq.~\eqref{eq:toy-mp-chain}.  The one-parameter
+family \(E_\gamma\) has response \(f_\gamma\) of
+Eq.~\eqref{eq:toy-mp-quadratic}, with the Marchenko--Pastur boundary measure of
+ratio \(\gamma\).  The equal-hopping selection criterion is
+\begin{equation}
+  f_\gamma(J)\sim\sqrt J\quad (J\downarrow0)
+  \iff \gamma=1 ,
+  \label{eq:appendix-equal-hopping}
+\end{equation}
+while vanishing response at \(J=0\) gives only \(\gamma\le1\).  A source theory
+that uses this chain must supply one of the following:
+\begin{enumerate}
+\item a boundary symmetry of the terminated action, with the measured boundary
+field held fixed, that forces \(v=w\); the symmetries identified so far
+(chirality, reality, positivity, bulk translation, boundary normalization) hold
+for every \(\gamma\);
+\item a two-ended interval with identical boundary sectors, whose reflection
+forces \(v=w\), together with the physical meaning of the far-end sector;
+\item an onset observable at fixed Casimir, such as the boundary residue
+exponent \(d\log Z/d\log\varepsilon\to-2\) under an interior kinetic scan, or the
+second static boundary moment \(\|T_\gamma e_0\|^2=1+\gamma=2\).
+\end{enumerate}
+With only the two assigned Casimirs the measured angle fixes \(\gamma\) through
+Eq.~\eqref{eq:toy-gamma-fit}; this fit supplies no independent check of the
+onset.
+
 \subsection{Partner branch and scalar data}
 \label{app:target-negative-branch}
 \label{app:target-alpha-endpoint}

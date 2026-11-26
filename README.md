@@ -35,6 +35,8 @@ then identify which claims are derived, which claims are numerical coincidences,
 
 For the two positive Casimir samples, the [finite-chain pole and residue calculation](notes/positive_finite_chain.md) gives a one-sided angle correction and an independent boundary-weight test in a specified quadratic source model.
 
+The same note derives a one-parameter Marchenko–Pastur/SSH family of positive chains (status: derived for the free chain; new as a construction in this repository; the selector is open). The de Vries square-root onset is its equal-hopping point $\gamma=1$. The measured pole ratio with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$, and the physical symmetry or onset observable that would select equal hoppings is still missing ([issue #3](https://github.com/arivero/physres5/issues/3)).
+
 ## Repository layout
 
 - `AGENTS.md` — durable Codex instructions. Keep this concise; task-specific detail lives elsewhere.

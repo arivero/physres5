@@ -84,6 +84,91 @@ The corresponding route is
 \end{equation}
 This table names the calculation required of an endpoint or boundary source.
 
+\subsection{Aspect-ratio family and the equal-hopping criterion}
+\label{sec:toy-aspect-ratio}
+% Status: derived (operator identities, regimes, kinetic scan); conditional on the
+% Casimir assignment for the fitted ratio; open for the physical selector.
+
+The positive branch has a deterministic chain realization with one free shape
+parameter.  On the half-line let \(Se_n=e_{n+1}\),
+\(D_\gamma=I+\sqrt\gamma\,S\) and \(T_\gamma=D_\gamma D_\gamma^\dagger\).
+The operator \(T_\gamma\) is the Jacobi matrix with diagonal
+\((1,1+\gamma,1+\gamma,\ldots)\) and off-diagonal \(\sqrt\gamma\); it is the
+\(A\)-sublattice block of the square of a Su--Schrieffer--Heeger hopping
+Hamiltonian with intracell bond \(v=1\), intercell bond \(w=\sqrt\gamma\), and
+termination at the site \(A_0\) \cite{SSH1979,AsbothOroszlanyPalyi2016}.  Two
+tail Schur complements give the boundary response
+\begin{equation}
+  \begin{gathered}
+  f_\gamma(J)=J\langle e_0,(T_\gamma+J)^{-1}e_0\rangle,\\
+  \gamma f_\gamma^2+(J+1-\gamma)f_\gamma-J=0,
+  \end{gathered}
+  \label{eq:toy-mp-quadratic}
+\end{equation}
+with the root \(f_\gamma\to1\) as \(J\to\infty\).  The \(e_0\) spectral measure
+is the Marchenko--Pastur law of ratio \(\gamma\), including the atom
+\(\max(0,1-1/\gamma)\) at zero \cite{MarchenkoPastur1967,BaiSilverstein2010}.
+The atom is the SSH edge mode \(a_n\propto(-1/\sqrt\gamma)^n\), normalizable for
+\(\gamma>1\).  The identity
+\begin{equation}
+  f_\gamma(J)=1-\langle e_0,(D_\gamma^\dagger D_\gamma+J)^{-1}e_0\rangle
+  \label{eq:toy-mp-dtn}
+\end{equation}
+presents \(f_\gamma\) as the static boundary stiffness of the positive chain
+\begin{equation}
+  E_\gamma[u]=|u_0-u_1|^2+\sum_{n\ge1}|u_{n+1}-\sqrt\gamma\,u_n|^2
+  +J\sum_{n\ge1}|u_n|^2 .
+  \label{eq:toy-mp-chain}
+\end{equation}
+At \(\gamma=1\) this is the positive finite-chain construction of
+Appendix~\ref{app:target-positive-chain} in its half-line limit, and
+\(f_1=x_+\).
+
+The three regimes are
+\begin{center}
+\small
+\begin{tabular}{p{0.13\linewidth}p{0.30\linewidth}p{0.20\linewidth}p{0.17\linewidth}}
+\toprule
+\(\gamma\) & Spectrum near zero & \(f_\gamma\), \(J\downarrow0\) & angle at \((\tfrac34,2)\)\\
+\midrule
+\(1/2\) & gap \((1-\sqrt\gamma)^2\) & \(J/(1-\gamma)\) & 0.287305\\
+\(1\) & gapless band \([0,4]\) & \(\sqrt J\) & 0.223101\\
+\(2\) & edge atom \(1-1/\gamma\) & \(1-1/\gamma\) & 0.131565\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last column is \(1-f_\gamma(3/4)/f_\gamma(2)\).  A vanishing \(J\downarrow0\) response allows every \(\gamma\le1\).  The
+square-root onset selects \(\gamma=1\) uniquely in this family.  Every finite
+truncation has a linear onset with slope \(\sum_{k=0}^N\gamma^k\); the regimes
+separate only in the half-line limit, and at \(\gamma=1\) the crossover occurs
+at \(N\sqrt J\sim1\).
+
+The SU(2) Casimirs give no access to \(0<J<3/4\).  With the measured pole
+ratio of Eq.~\eqref{eq:spole-current-input}, the two assigned Casimirs fix
+\begin{equation}
+  \gamma_{\rm fit}=0.99936\pm0.00222 ,
+  \label{eq:toy-gamma-fit}
+\end{equation}
+a one-parameter fit of the aspect ratio.  An independent onset test requires a
+continuous variable at fixed \(J\).  An interior kinetic coefficient
+\(\varepsilon\) supplies it: the light pole obeys \(z=f_\gamma(J-\varepsilon z)\),
+so a scan in \(\varepsilon\) traces \(f_\gamma\) on \((0,J]\), and the boundary
+residue falls as \(Z\simeq(1-\gamma)/\varepsilon\) for \(\gamma<1\) and as
+\(Z\simeq2J/\varepsilon^2\) at \(\gamma=1\).
+
+The exchange of the two bulk bonds is a symmetry of the bulk for every
+\(\gamma\).  On the terminated chain it changes the boundary coupling and maps
+the normalized response \(f_\gamma\) to \(f_{1/\gamma}\).  With the measured
+boundary field and its unit link held fixed, chirality, reality, positivity,
+bulk translation and the boundary normalization hold for every \(\gamma\).  A
+finite interval with two identical \(A\)-type ends is reflection symmetric only
+at \(\gamma=1\); its reflection exchanges the measured boundary with the far
+end.  The equal-hopping criterion therefore requires either a two-ended
+boundary symmetry derived from the source theory, or a measured onset
+observable such as the residue exponent.  The derivation and numerical checks
+are recorded in \texttt{notes/positive\_finite\_chain.md} and
+\texttt{calculations/ssh\_aspect\_ratio.py}.
+
 \subsection{Electroweak matching}
 
 The toy operator must match the electroweak projective data.  Boundary data

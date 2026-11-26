@@ -396,3 +396,25 @@ are in `context/source_fragments/4[7-9]_*/` and
     The current manuscript may use the local RCP25 source as finite
     superconnection vocabulary, while scalar-product and curvature
     normalizations stay in the source-upgrade queue.
+
+## Positive-chain spectral sources -- added 2026-11-26 for issue #3
+
+These entries support the aspect-ratio family in Sec. VI E
+(`sec:toy-aspect-ratio`), Appendix D (`app:target-equal-hopping`) and
+`notes/positive_finite_chain.md`.  No PDF is stored in `references/pdfs/`;
+the bibliographic data were entered from the publishers' records, and every
+formula used in the manuscript is rederived in the note.
+
+- Su, Schrieffer and Heeger, Phys. Rev. Lett. 42, 1698 (1979) — the
+  alternating-bond hopping chain.  Use: name of the terminated operator
+  \(H_\gamma\) with bonds \(v=1\), \(w=\sqrt\gamma\).
+- Asbóth, Oroszlány and Pályi, Lecture Notes in Physics 919 (2016),
+  arXiv:1509.02295, ch. 1 — SSH chiral symmetry, bulk gap closing at \(v=w\),
+  and the sublattice-polarized edge state for \(w>v\).  Use: the zero atom
+  \(1-1/\gamma\) is that edge state's boundary weight (rederived in the note).
+- Marchenko and Pastur, Math. USSR Sb. 1, 457 (1967); Bai and Silverstein,
+  *Spectral Analysis of Large Dimensional Random Matrices* (2010), ch. 3 —
+  the Marchenko–Pastur density and its Stieltjes equation
+  \(\gamma z s^2+(z+\gamma-1)s+1=0\).  Use: identification of the \(e_0\)
+  spectral measure of \(T_\gamma\) with the ratio-\(\gamma\) law, including the
+  atom at zero for \(\gamma>1\).

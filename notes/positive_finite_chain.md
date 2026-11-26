@@ -1,6 +1,6 @@
 # A positive finite-chain realization of the de Vries positive branch
 
-Status: derived. The construction is a free quadratic source benchmark: a positive action whose light pole converges uniformly to $\mu^2x_+(J)$, whose added poles decouple, and whose zero-mode residue tends to one in a stated joint limit. The electroweak assignment, gauge completion, current normalization and coefficient selection are hypotheses listed in §10. Sources: [issue #2](https://github.com/arivero/physres5/issues/2) with its [boundary-measure comment](https://github.com/arivero/physres5/issues/2#issuecomment-7055111721) and [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) (§§1–8), and [issue #3](https://github.com/arivero/physres5/issues/3) (§9). Numerical checks: `calculations/positive_chain.py` and `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy), with tests in `calculations/tests/`. Manuscript summary: Sec. VI E (`sec:toy-positive-chain`, `sec:toy-aspect-ratio`) and Appendix D (`app:target-positive-chain`).
+Status: derived. The construction is a free quadratic model with a positive action: in a stated joint limit its light pole converges uniformly to $\mu^2x_+(J)$, its added poles decouple, and its zero-mode residue tends to one. The electroweak assignment, gauge completion, current normalization and coefficient selection are hypotheses listed in §10. Sources: [issue #2](https://github.com/arivero/physres5/issues/2) with its [boundary-measure comment](https://github.com/arivero/physres5/issues/2#issuecomment-7055111721) and [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) (§§1–8), and [issue #3](https://github.com/arivero/physres5/issues/3) (§9). Numerical checks: `calculations/positive_chain.py` and `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy), with tests in `calculations/tests/`. Manuscript summary: Sec. VI E (`sec:toy-positive-chain`, `sec:toy-aspect-ratio`) and Appendix D (`app:target-positive-chain`).
 
 Throughout, $f(J)=x_+(J)=(\sqrt{J^2+4J}-J)/2$ and $r(J)=1-f(J)=(J+2-\sqrt{J^2+4J})/2$. For $J>0$, $0<r(J)<1$, $f^2+Jf-J=0$ and $r+r^{-1}=J+2$.
 
@@ -11,7 +11,7 @@ $$
 \mathcal L_{N,\varepsilon}=\frac12\|\partial_\mu q\|^2+\frac{\varepsilon}{2}\sum_{n=1}^{N}\|\partial_\mu u_n\|^2
 -\frac{\mu^2}{2}\Big[\sum_{n=1}^{N}\|u_n-u_{n-1}\|^2+\sum_{n=1}^{N}\langle u_n,Cu_n\rangle\Big],\qquad\varepsilon>0 .
 $$
-The last site has a free endpoint and there is no boundary term $\langle q,Cq\rangle$. Every kinetic coefficient is positive and the potential is a sum of nonnegative quadratic forms. The source choices are: unit links, the same $C$ at every interior site, a free far endpoint, boundary kinetic coefficient one, and common interior kinetic coefficient $\varepsilon$. Write $A_N(J)$ for the dimensionless potential matrix on $(u_0,\ldots,u_N)$, $K_N=\mathrm{diag}(1,\varepsilon,\ldots,\varepsilon)$, and $H=K_N^{-1/2}A_NK_N^{-1/2}$; the physical mass squares are $\mu^2\lambda_k$ with $\lambda_k$ the eigenvalues of $H$.
+The last site has a free endpoint and there is no boundary term $\langle q,Cq\rangle$. Every kinetic coefficient is positive and the potential is a sum of nonnegative quadratic forms. The source choices are: unit links, the same $C$ at every interior site, a free far endpoint, boundary kinetic coefficient one, and common interior kinetic coefficient $\varepsilon$. Write $A_N(J)$ for the dimensionless potential matrix on $(u_0,\ldots,u_N)$, $K_N=\mathrm{diag}(1,\varepsilon,\ldots,\varepsilon)$, and $H=K_N^{-1/2}A_NK_N^{-1/2}$; the mass squares are $m_k^2=\mu^2\lambda_k$, with $\lambda_k$ the eigenvalues of $H$ (the generalized eigenvalues of $A_Nv=\lambda K_Nv$).
 
 ## 2. Exact static boundary response
 
@@ -93,7 +93,7 @@ $$
 $$
 with $f'(3/4)=0.228493$, $f'(2)=0.077350$. The coefficient is positive because $f''<0$. The exact half-line values at $\varepsilon=10^{-2},10^{-3}$ are $1.17674\times10^{-3}$ and $1.17448\times10^{-4}$.
 
-**Kinetic–aspect identity.** The half-line pole equation of the aspect-ratio family of §9 at ratio $\gamma$ is $(\gamma-\varepsilon)z^2+(J+1-\gamma+\varepsilon)z-J=0$, which depends on $\gamma$ and $\varepsilon$ only through $\gamma-\varepsilon$. Hence the half-line light pole at kinetic coefficient $\varepsilon$ equals the static response $f_{1-\varepsilon}(J)$ of the ratio $1-\varepsilon$ chain (checked to $10^{-14}$), and $0.117422$ is $-R'(1)$ of §9. Pole positions alone measure $\gamma-\varepsilon$; the residue $Z$ separates the two.
+**Kinetic–aspect identity.** The half-line pole equation of the aspect-ratio family of §9 at ratio $\gamma$ is $(\gamma-\varepsilon)z^2+(J+1-\gamma+\varepsilon)z-J=0$, which depends on $\gamma$ and $\varepsilon$ only through $\gamma-\varepsilon$. Hence the half-line light pole at kinetic coefficient $\varepsilon$ equals the static response $f_{1-\varepsilon}(J)$ of the ratio $1-\varepsilon$ chain (checked to $10^{-14}$), and $0.117422$ is $-R'(1)$ of §9. Pole positions determine $\gamma-\varepsilon$, and the residue $Z$ supplies the second parameter.
 
 **Finite $N$.** At $\varepsilon=0$ the static angle $1-F_N(3/4)/F_N(2)$ is $0.256148$, $0.229875$, $0.224405$, $0.223147$, $0.223103$ for $N=2,3,4,6,8$, approaching $0.223101$ from above (§8 proves the one-sided bound). Along $\varepsilon=N^{-3}$ the pole angle is $0.226290$, $0.223332$, $0.223130$, $0.223105$, $0.2231018$ for $N=4,8,16,32,64$.
 
@@ -105,7 +105,7 @@ r_+=1-x_+(J)\in(0,1),\qquad r_-=r_+^{-1}>1,\qquad 1-r_-=-\frac{x_+}{1-x_+}=x_-(J
 $$
 where the last equality is $x_++x_-=-J=x_+x_-$. The inversion $r\mapsto r^{-1}$ of transfer roots therefore acts on $x=1-r$ as the involution $x\mapsto -x/(1-x)$, which exchanges $x_+(J)$ and $x_-(J)$ at every $J$ and is consistent with $x_+x_-=-J$. In this model the branch involution of the archived `KKFixingImport`/`BranchInvolutionTarget` notes (`notes/lean/ParentDirectoryLoop34.lean`) is the exchange of decaying and growing transfer solutions. The negative algebraic root belongs to the growing transfer solution $r_-^n$, which has infinite quadratic energy for $J>0$ and is excluded by the half-line boundary condition. On a finite chain it enters only through the reflected term $r^{2N+1-n}$ of the profile. The branch is fixed within this model, and it supplies no scalar-mass or Higgs identification.
 
-An independent identity gives
+The response also has the integral representation
 $$
 f(J)=\int_0^4\frac{J}{J+t}\,\rho(t)\,dt,\qquad \rho(t)=\frac1{2\pi}\sqrt{\frac{4-t}{t}},\qquad\int_0^4\rho=1 .
 $$
@@ -129,7 +129,7 @@ These are boundary-field spectral weights; physical current residues need the cu
 $$
 \Big|\int g\,d\nu-g(f(J))\Big|\le w_0|g(\lambda_0)-g(f)|+(1-w_0)\,2\|g\|_\infty\le{\rm Lip}(g)\,\delta_N+2\|g\|_\infty\frac{N\varepsilon}{1+N\varepsilon},
 $$
-so $\nu^J_{N,\varepsilon_N}\Rightarrow\delta_{f(J)}$ uniformly in $J\ge0$ in the joint limit, while both moments above stay away from those of $\delta_{f(J)}$.
+so $\nu^J_{N,\varepsilon_N}\Rightarrow\delta_{f(J)}$ uniformly in $J\ge0$ in the joint limit. The first two moments remain separated from those of $\delta_{f(J)}$.
 
 **Transport distances.** Against a single atom, $W_2^2(\nu,\delta_c)=\int(\lambda-c)^2d\nu=1+\varepsilon^{-1}-2c+c^2$, so
 $$
@@ -152,9 +152,9 @@ using $|f(J)-F_N(J+\varepsilon\sigma)|\le[f-F_N](J)+[F_N(J+\varepsilon\sigma)-F_
 $$
 Nz_0(J_N)\to\alpha\tanh\alpha,\qquad z_0(J_N)/f(J_N)\to\tanh\alpha .
 $$
-The kinetic shift is negligible: $f(J)\le\sqrt J$ (from $f^2=J(1-f)$) gives $0\le F_N(J_N)-z_0\le N\varepsilon_Nz_0\le\alpha\varepsilon_N$, and $N\alpha\varepsilon_N\to0$. At $N=10^4$, $\varepsilon=N^{-3}$, the script finds $Nz_0=0.039475$, $0.761565$, $1.927869$, $3.996518$ for $\alpha=0.2,1,2,4$, against $\alpha\tanh\alpha=0.039475$, $0.761594$, $1.928055$, $3.997317$. Uniform absolute convergence therefore coexists with nonuniform relative convergence near $\ker C$: at finite $N$, $F_N(J)\sim NJ$ while $f(J)\sim\sqrt J$, and the crossover variable is $N\sqrt J$.
+The kinetic shift is negligible: $f(J)\le\sqrt J$ (from $f^2=J(1-f)$) gives $0\le F_N(J_N)-z_0\le N\varepsilon_Nz_0\le\alpha\varepsilon_N$, and $N\alpha\varepsilon_N\to0$. At $N=10^4$, $\varepsilon=N^{-3}$, the script finds $Nz_0=0.039475$, $0.761565$, $1.927869$, $3.996518$ for $\alpha=0.2,1,2,4$, against $\alpha\tanh\alpha=0.039475$, $0.761594$, $1.928055$, $3.997317$. Uniform absolute convergence therefore coexists with nonuniform relative convergence near $\ker C$: at finite $N$, $F_N(J)\sim NJ$ and $f(J)\sim\sqrt J$, and the crossover variable is $N\sqrt J$.
 
-**Which observables decouple.** Low-energy quantities (the light pole, its residue, bounded-Lipschitz test functions, spacelike resolvents at fixed $\sigma>0$, and $W_1$ up to the fixed offset $1-f$) converge in the joint limit. Ultraviolet-sensitive sum rules (the second moment, $W_2$) diverge, and relative accuracy fails in the layer $J\lesssim N^{-2}$. A spectral-action, contact-subtraction or current-sum-rule use of this measure needs its observable and regulator stated first.
+**Decoupling of observables.** Low-energy quantities (the light pole, its residue, bounded-Lipschitz test functions, spacelike resolvents at fixed $\sigma>0$, and $W_1$ up to the fixed offset $1-f$) converge in the joint limit. Ultraviolet-sensitive sum rules (the second moment, $W_2$) diverge, and relative accuracy fails in the layer $J\lesssim N^{-2}$. A spectral-action, contact-subtraction or current-sum-rule use of this measure needs its observable and regulator stated first.
 
 ## 8. Pole-angle bound and boundary residue response
 
@@ -202,7 +202,7 @@ This gives two related observables in a free quadratic model. The electroweak as
 
 ## 9. Aspect-ratio family: a Marchenko–Pastur test of the square-root onset
 
-Status: derived (operator identities, regimes, kinetic scan, symmetry analysis); numerical checks in `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy) and `calculations/tests/test_ssh_aspect_ratio.py`; the physical selector of the aspect ratio is open. Source question: [issue #3](https://github.com/arivero/physres5/issues/3).
+Status: derived (operator identities, regimes, kinetic scan, symmetry analysis); numerical checks in `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy) and `calculations/tests/test_ssh_aspect_ratio.py`; the source-theory selector of the aspect ratio is open. Source question: [issue #3](https://github.com/arivero/physres5/issues/3).
 
 ### Terminated operator, boundary vector and SSH reading
 
@@ -284,7 +284,7 @@ $$
  z=f_\gamma(t),\qquad (\gamma-\varepsilon)z^2+(J+1-\gamma+\varepsilon)z-J=0,\qquad
  Z=\frac{1}{1+\varepsilon f_\gamma'(t)},\qquad \frac{\partial\log z}{\partial\log\varepsilon}=Z-1 .
 $$
-The quadratic follows by substituting $t=J-\varepsilon z$ into the quadratic for $f_\gamma$; at $\gamma=1$ it is the half-line pole equation $(1-\varepsilon)z^2+(J+\varepsilon)z-J=0$. For $\gamma\le1$ the map $\varepsilon\mapsto t$ decreases continuously from $J$ to $0$, so measured pairs $(\varepsilon,z)$ trace the response curve as $(t,f_\gamma(t))=(J-\varepsilon z,z)$ on $(0,J]$. At large $\varepsilon$, $z=J/\varepsilon+O(\varepsilon^{-2})$ in both cases, while
+The quadratic follows by substituting $t=J-\varepsilon z$ into the quadratic for $f_\gamma$; at $\gamma=1$ it is the half-line pole equation $(1-\varepsilon)z^2+(J+\varepsilon)z-J=0$. For $\gamma\le1$ the map $\varepsilon\mapsto t$ decreases continuously from $J$ to $0$, so measured pairs $(\varepsilon,z)$ trace the response curve as $(t,f_\gamma(t))=(J-\varepsilon z,z)$ on $(0,J]$. At large $\varepsilon$, $z=J/\varepsilon+O(\varepsilon^{-2})$ in both regimes, with
 $$
  \gamma<1:\ t\simeq\frac{(1-\gamma)J}{\varepsilon},\quad Z\simeq\frac{1-\gamma}{\varepsilon};\qquad
  \gamma=1:\ t\simeq\frac{J^2}{\varepsilon^2},\quad Z\simeq\frac{2J}{\varepsilon^2}.
@@ -296,9 +296,9 @@ $$
 $$
 Above $\varepsilon_c$ no isolated level lies below the band; at $\varepsilon=2\varepsilon_c$ the script finds the largest boundary weight on a level above the band. The script compares the half-line formulas with 40000-site kinetic chains at $J=3/4$: poles agree to $10^{-10}$, $\varepsilon Z/(1-\gamma)=1.0025$ at $\gamma=1/2$ and $\varepsilon^2Z/(2J)=1.0011$ at $\gamma=1$ for $\varepsilon=1000$, and the $\gamma=2$ light level disappears between $0.99\varepsilon_c$ and $1.01\varepsilon_c$. The far free end of a $\gamma>1$ chain carries a second localized mode with zero boundary weight. In the $J=0$ sector the half-line has a massless pole with residue $Z(0)=(1-\gamma)/(1-\gamma+\varepsilon)$ for $\gamma<1$, residue zero at $\gamma=1$ (the finite-chain value $1/(1+N\varepsilon)$ requires the joint limit of §4), and no massless pole for $\gamma>1$.
 
-### What the two discrete Casimirs test
+### Constraints from the two assigned Casimirs
 
-At $\varepsilon=0$ the family predicts $R(\gamma)=1-f_\gamma(3/4)/f_\gamma(2)$. A scan finds $R$ strictly decreasing on $0.05\le\gamma\le5$, with $R'(1)=-0.117422$. The descriptive pole input $s^2_{\rm pole}=0.2231768\pm0.0002608$ (Sec. III) then gives
+At $\varepsilon=0$ the family predicts $R(\gamma)=1-f_\gamma(3/4)/f_\gamma(2)$. A scan finds $R$ strictly decreasing on $0.05\le\gamma\le5$, with $R'(1)=-0.117422$. The pole input $s^2_{\rm pole}=0.2231768\pm0.0002608$ (Sec. III) then gives
 $$
  \gamma_{\rm fit}=0.99936\pm0.00222 .
 $$
@@ -310,13 +310,13 @@ Given the Casimir assignment, the measured angle fixes the aspect ratio at the e
 2. **Symmetries at fixed boundary field.** Reality of the hoppings, the chiral symmetry $\Gamma$, positivity $T_\gamma=D_\gamma D_\gamma^\dagger\ge0$, phase rotation of the fields, unit-cell translation of the bulk, unit norm of $e_0$ and the unit boundary link $\langle e_0,T_\gamma e_0\rangle=1$ hold for every $\gamma>0$. The unequal-hopping models $\gamma\ne1$ satisfy every symmetry imposed on the terminated action with the measured boundary field held fixed.
 3. **Finite reflection.** A chain $A_0,B_0,\ldots,A_N$ of $2N+1$ sites has bond sequence $(v,w,\ldots,v,w)$; reflection reverses it, so this interval is reflection symmetric iff $v=w$. A chain $A_0,\ldots,B_N$ of $2N+2$ sites has $(v,w,\ldots,w,v)$ and is reflection symmetric for every $\gamma$. The odd interval carries a chiral zero mode with weight $(1-1/\gamma)/(1-\gamma^{-(N+1)})$ at $e_0$, equal to $1/(N+1)$ at $\gamma=1$. Reflection therefore selects equal hoppings only for an interval with two identical $A$-type ends, and it exchanges the measured boundary site with the far end.
 
-### Verdict on the selector
+### Selector conclusion
 
-In the Marchenko–Pastur/SSH family, $\gamma<1$ is gapped with a linear onset, $\gamma=1$ is gapless with the de Vries square-root onset, and $\gamma>1$ carries an edge mode whose atom makes the $J\downarrow0$ response nonzero. The square-root onset selects $\gamma=1$ uniquely in this family; vanishing response at $J=0$ selects only $\gamma\le1$; the measured angle with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$. No symmetry of the half-line terminated action with fixed boundary field selects $\gamma=1$. The two selectors identified here are (i) a reflection of a finite interval with two identical boundary ends, and (ii) an onset observable such as the residue exponent under a kinetic scan or the second boundary moment. The gauge or boundary construction of the manuscript supplies neither at present, so the physical selection of equal hoppings remains open. References: Su, Schrieffer and Heeger, Phys. Rev. Lett. 42, 1698 (1979); Asbóth, Oroszlány and Pályi, [arXiv:1509.02295](https://arxiv.org/abs/1509.02295), ch. 1; Marchenko and Pastur, Math. USSR Sb. 1, 457 (1967); Bai and Silverstein, *Spectral Analysis of Large Dimensional Random Matrices* (Springer, 2010).
+In the Marchenko–Pastur/SSH family, $\gamma<1$ is gapped with a linear onset, $\gamma=1$ is gapless with the de Vries square-root onset, and $\gamma>1$ carries an edge mode whose atom makes the $J\downarrow0$ response nonzero. The square-root onset selects $\gamma=1$ uniquely in this family; vanishing response at $J=0$ selects only $\gamma\le1$; the measured angle with the assigned Casimirs fixes $\gamma=0.9994\pm0.0022$. No symmetry of the half-line terminated action with fixed boundary field selects $\gamma=1$. The two selectors identified here are (i) a reflection of a finite interval with two identical boundary ends, and (ii) an onset observable such as the residue exponent under a kinetic scan or the second boundary moment. The gauge or boundary construction of the manuscript supplies neither at present, so the source-theory selection of equal hoppings remains open. References: Su, Schrieffer and Heeger, Phys. Rev. Lett. 42, 1698 (1979); Asbóth, Oroszlány and Pályi, [arXiv:1509.02295](https://arxiv.org/abs/1509.02295), ch. 1; Marchenko and Pastur, Math. USSR Sb. 1, 457 (1967); Bai and Silverstein, *Spectral Analysis of Large Dimensional Random Matrices* (Springer, 2010).
 
 ## 10. Scope and the independent source data
 
-The result is a positive quadratic realization of the positive mass branch through a controlled sequence of finite dynamical systems: pole positions (§§3, 5), weights and residues (§§3, 4, 7, 8), and both limit orders (§4, §7) come from one action. Its definite use is a free boundary-field benchmark. The following data are independent of the theorem and remain open:
+Sections 3–8 give pole positions (§§3, 5), weights and residues (§§3, 4, 7, 8) and both limit orders (§4, §7) for a sequence of finite positive chains, all from one action. The result serves as a free boundary-field benchmark. The following data lie outside the theorem and remain open:
 
 1. **Link/coefficient ratio.** With link coefficient $a>0$ and interior coefficient $bC$ the static response is $a\,f((b/a)J)$. The overall factor is absorbed into $\mu^2$; the shape parameter $b/a=1$ gives the de Vries function. The source must also explain the absent boundary $C$ term and the kinetic hierarchy $N^2\varepsilon_N\to0$. The bulk link twist $\sqrt\gamma$ of §9 is a second shape parameter, fixed at $\gamma=1$.
 2. **Gauge generator.** A zero eigenvalue of $C$ supplies a normalized massless quadratic mode. Its identification with the photon requires a $U(1)_{\rm em}$ generator, the charge lattice and vector gauge invariance.
@@ -325,6 +325,6 @@ The result is a positive quadratic realization of the positive mass branch throu
 5. **Two-channel target.** The signed $Q(J)$ lies outside this model's positive mass spectrum; its quadratic reappears as the boundary transfer equation (§6). The positive-Schur obstruction in `family/IDEAS.md` §§2–3 concerns the full signed mass-matrix target with its stated hypotheses.
 6. **Interactions and towers.** Radiative stability of $\varepsilon_N$, interaction strengths after canonical normalization, and the surviving Casimir representations need a completed theory. The Gaussian construction makes no ultraviolet-completion claim.
 
-**Relation to the static constructions.** The relative-gain Hessian and the indefinite single-portal Schur completion of `family/IDEAS.md` §2 reproduce $Q(J)$ as a static matrix. The half-cylinder Dirichlet-to-Neumann map of `family/kkorchestra/notes/Product_Collar_DtN_Normalization_Test.md` supplies $\sqrt C$. The flat-chain countertest of `family/marathon/SUMMARY.md` concerns the operator with diagonal $(0,-J,-J,\ldots)$ and hopping $\sqrt J$, and its conclusion holds for that operator. The present chain differs in two respects: its boundary stiffness is $f(C)$ itself, and its pole equation $z=F_N(J-\varepsilon z)$ carries the momentum dependence of the eliminated sector, so the light pole, its residue and the heavy poles are physical poles of one positive action.
+**Relation to the static constructions.** The relative-gain Hessian and the indefinite single-portal Schur completion of `family/IDEAS.md` §2 reproduce $Q(J)$ as a static matrix. The half-cylinder Dirichlet-to-Neumann map of `family/kkorchestra/notes/Product_Collar_DtN_Normalization_Test.md` supplies $\sqrt C$. The flat-chain countertest of `family/marathon/SUMMARY.md` concerns the operator with diagonal $(0,-J,-J,\ldots)$ and hopping $\sqrt J$, and its conclusion holds for that operator. For the present chain, the boundary stiffness is $f(C)$ itself, and the pole equation $z=F_N(J-\varepsilon z)$ retains the momentum dependence of the eliminated sector, so the light pole, its residue and the heavy poles are poles of the same positive action.
 
 References: R. L. Schilling, R. Song and Z. Vondraček, *Bernstein Functions: Theory and Applications*, 2nd ed. (de Gruyter, 2012); M. Kwaśnicki and J. Mucha, J. Evol. Equ. 18, 1341 (2018), [arXiv:1707.02475](https://arxiv.org/abs/1707.02475).

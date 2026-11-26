@@ -443,8 +443,9 @@ in `references/pdfs/`.
   `MwbarFromMw` (SM W width with \(\alpha_s(M_W)\)), `DeltaRbar`.
   `StandardModel/src/EWSMApproximateFormulae.cpp` (blob `6f2c258`),
   `Mw()`: Awramik--Czakon--Freitas--Weiglein coefficients for
-  \(100\le M_H\le1000\) GeV.  HEPfit itself is not installed; the
-  APPROXIMATEFORMULA chain is ported to Python.
+  \(100\le M_H\le1000\) GeV.  The Python implementation in
+  `calculations/ew_scale_tie.py` follows the APPROXIMATEFORMULA chain of this
+  source; the HEPfit program itself was not installed or run.
 - de Blas et al., HEPfit, Eur. Phys. J. C 80, 456 (2020), arXiv:1910.14012 —
   code reference and methods.
 - de Blas, Pierini, Reina and Silvestrini, arXiv:2204.04204 (PRL 129, 271801

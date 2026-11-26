@@ -89,8 +89,8 @@ This table names the calculation required of an endpoint or boundary source.
 % Status: derived for the free quadratic chain; the electroweak assignment, gauge
 % generator, current map and coefficient selection are hypotheses.
 
-The positive branch alone has a realization by a positive action with physical
-poles.  Take a boundary field \(q=u_0\) with unit kinetic term, \(N\) interior
+The following positive action realizes the positive branch, with pole
+positions and residues given by Eq.~\eqref{eq:toy-chain-pole}.  Take a boundary field \(q=u_0\) with unit kinetic term, \(N\) interior
 fields \(u_1,\ldots,u_N\) with kinetic coefficient \(\varepsilon>0\), and the
 potential
 \begin{equation}
@@ -140,20 +140,17 @@ The normalized boundary spectral measure \(\nu\) of this chain has moments
 \(N\).  In the joint limit it converges weakly to \(\delta_{x_+(J)}\), with
 \(W_1\to1-x_+(J)\) and \(W_2^2=\varepsilon^{-1}+(1-x_+)^2\to\infty\).  Spacelike
 resolvents at fixed momentum converge uniformly, and in the layer
-\(J=\alpha^2/N^2\) the light pole obeys \(z/x_+\to\tanh\alpha\).  Low-energy pole
-data therefore decouple from the heavy sector, while ultraviolet sum rules
-retain it.  The derivations and checks are in
-\texttt{notes/positive\_finite\_chain.md} and
-\texttt{calculations/positive\_chain.py}; Appendix~\ref{app:target-positive-chain}
-lists the independent source data.
+\(J=\alpha^2/N^2\) the light pole obeys \(z/x_+\to\tanh\alpha\).  The joint limit
+therefore decouples the heavy sector from the low-energy pole data and retains
+it in the ultraviolet sum rules.  Appendix~\ref{app:target-positive-chain}
+lists the additional source data.
 
 \subsection{Aspect-ratio family and the equal-hopping criterion}
 \label{sec:toy-aspect-ratio}
 % Status: derived (operator identities, regimes, kinetic scan); conditional on the
 % Casimir assignment for the fitted ratio; open for the physical selector.
 
-The positive branch has a deterministic chain realization with one free shape
-parameter.  On the half-line let \(Se_n=e_{n+1}\),
+A one-parameter family of positive chains contains the positive branch.  On the half-line let \(Se_n=e_{n+1}\),
 \(D_\gamma=I+\sqrt\gamma\,S\) and \(T_\gamma=D_\gamma D_\gamma^\dagger\).
 The operator \(T_\gamma\) is the Jacobi matrix with diagonal
 \((1,1+\gamma,1+\gamma,\ldots)\) and off-diagonal \(\sqrt\gamma\); it is the

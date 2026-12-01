@@ -151,7 +151,7 @@ ratio \(\gamma\).  The equal-hopping selection criterion is
   \label{eq:appendix-equal-hopping}
 \end{equation}
 and the condition \(\lim_{J\downarrow0}f_\gamma(J)=0\) holds for \(\gamma\le1\).  A source theory
-that uses this chain must supply one of the following:
+can test the hopping ratio using any of the following:
 \begin{enumerate}
 \item a boundary symmetry of the terminated action, with the measured boundary
 field held fixed, that forces \(v=w\); the symmetries identified so far
@@ -161,11 +161,160 @@ for every \(\gamma\);
 forces \(v=w\), together with the physical meaning of the far-end sector;
 \item an onset observable at fixed Casimir, such as the boundary residue
 exponent \(d\log Z/d\log\varepsilon\to-2\) under an interior kinetic scan, or the
-second static boundary moment \(\|T_\gamma e_0\|^2=1+\gamma=2\).
+second static boundary moment \(\|T_\gamma e_0\|^2=1+\gamma=2\);
+\item the two-current relation of Appendix~\ref{app:target-gauge-chain},
+with a known source metric and independent bounds on the endpoint couplings.
 \end{enumerate}
 The two assigned Casimirs and the measured angle fix \(\gamma\) (in general
 \(\gamma-\varepsilon\)) through Eq.~\eqref{eq:toy-gamma-fit}; a test of the onset requires a second
 observable from this list.
+
+\subsection{A two-current gauge realization}
+\label{app:target-gauge-chain}
+% Status: derived at tree level with diagonal kinetics and a fixed homogeneous twist.
+
+Take sites \(i=0,\ldots,N+1\) and an electromagnetic connection \(h_i A_i\)
+acting on the same unit charge at each site. Write \(K_i>0\) for the diagonal
+kinetic coefficients in the chain coordinates \(A_i\). A link with opposite
+unit charges produces the mass form
+\(v_i^2|h_{i+1}A_{i+1}-h_i A_i|^2\). Its coefficients reproduce
+Eq.~\eqref{eq:toy-mp-chain} at \(J=0\) when
+\(h_0=h_1\), \(h_i/h_{i+1}=\sqrt\gamma\) for \(1\le i\le N\), and
+\(v_i h_{i+1}=\mu\). This gives a gauge action for every \(\gamma>0\).
+
+The photon profile has \(p_0=p_1=1\) and \(p_{i+1}=\gamma^{i/2}\).
+Setting \(D=\sum_i K_ip_i^2\), each unit probe sees the same photon coupling
+\(e_N=h_i p_i/\sqrt D\). This diagonal current and its inverse-coupling sum
+rule are familiar from product gauge groups
+\cite{CraigGarciaGarciaSutherland2017}. Let \(S_i\) be the sum of the
+tree vector residues in the transverse exchange of the local unit current
+projected on its electromagnetic direction. It equals the coefficient
+of \(1/P^2\) at large Euclidean \(P^2\) for finite \(N\).
+Completeness and the normalized photon profile give
+\begin{equation}
+ \begin{gathered}
+ S_i=h_i^2/K_i,\qquad e_N^{-2}=\sum_i S_i^{-1},\\
+ w_i=\frac{e_N^2}{S_i}=\frac{K_i p_i^2}{D},\qquad
+ \frac{K_1 S_1}{K_{N+1}S_{N+1}}=\gamma^N .
+ \end{gathered}
+ \label{eq:appendix-gauge-chain-ends}
+\end{equation}
+Here \(w_i\) is the photon fraction of the spectral strength. A local probe
+that also sources the massive neutral direction requires the two neutral
+current components to perform the projection.
+
+For \(K_{i\ge1}=\varepsilon_N\), assume \(e_N\ge e_*>0\) and that both
+\(S_1\) and \(S_{N+1}\) grow subexponentially with \(N\). Each \(S_i\ge e_N^2\).
+Taking the logarithm in Eq.~\eqref{eq:appendix-gauge-chain-ends} and
+dividing by \(N\) forces \(\gamma=1\) for a fixed homogeneous twist.
+This criterion permits polynomially different couplings. A length-dependent
+twist \(\gamma_N=\exp(a/N)\) leaves finite transfer across the interval.
+For site-dependent twists the observable determines their product.
+Photon universality by itself permits the geometric couplings given above.
+A uniform ceiling \(S_i\le S_{\max}\) on all sites would require
+\(N+2\le S_{\max}/e_N^2\), even at equal hopping. The source growth condition
+and the ultraviolet validity of the kinetic limit are separate issues.
+
+\paragraph{An interval with known kinetic data.}
+For a five-dimensional connection \(\mathcal A\) on a flat interval, let
+\(k=1/g_5^2>0\) multiply the bulk Yang--Mills action and put a kinetic
+coefficient \(1/h_0^2\) on the left boundary. Discretize with proper spacing
+\(a=L/M\) and \(M\) links, assigning each bulk cell's kinetic term to its
+right endpoint. Write \(\mathcal A_i=h_0 A_i\). A covariant difference
+across a link gives \(k h_0^2|A_i-A_{i-1}|^2/a\) in the transverse mass
+form. A constant bulk mass \(m_B\) in one broken gauge direction supplies
+\(ak h_0^2 m_B^2 |A_i|^2\). Thus the action itself fixes
+\begin{equation}
+ \gamma=1,\quad \mu^2=\frac{k h_0^2}{a},\quad
+ \varepsilon=ak h_0^2,\quad J=a^2m_B^2 .
+ \label{eq:appendix-gauge-chain-spacing}
+\end{equation}
+A smooth kinetic density on the same interval bounded above and below by
+positive constants gives \(S_i=1/\int_{\text{cell }i}k(y)\,dy=O(M)\)
+at the interior ends. This supplies the two-current growth bound without
+an exchange symmetry. A variable density can produce nonuniform links.
+
+The flat regulator also fixes the limit in which its chain represents the
+continuum theory. At fixed \(L,k,h_0,m_B>0\), the decaying transfer root
+is \(r=\exp[-2\,\mathrm{arsinh}(a m_B/2)]\). Hence
+\(1-r\sim a m_B\), \(r^{2M}\to e^{-2m_BL}\), and the free-end
+stiffness in Eq.~\eqref{eq:toy-chain-potential} has the limit
+\begin{equation}
+ \mu^2 F_M(a^2m_B^2)\longrightarrow
+ k h_0^2 m_B\tanh(m_BL).
+\end{equation}
+This continuum observable is a static boundary stiffness. Since
+\(M^2\varepsilon=\mu^2L^2\) identically, the decoupling condition at fixed
+\(\mu>0\) requires a shrinking interval. Keeping \(J=3/4,2\) also requires
+\(m_B=\sqrt J/a\) in the respective sectors. For example, take
+\(a=\mu^{-1}M^{-3/2}\) and \(k=\mu^2 a/h_0^2\). Then
+\(\varepsilon=M^{-3}\) and \(L=\mu^{-1}M^{-1/2}\), with growing
+five-dimensional gauge coupling \(1/k\). This singular family realizes the
+classical scaling. At fixed proper length the ordinary continuum theory
+retains its Kaluza--Klein levels.
+
+\subsection{Weak current test and scalar content}
+\label{app:target-gauge-chain-higgs}
+% Status: derived for replicated weak groups, aligned canonical scalar VEVs and tree matching.
+
+Replicate \(SU(2)\times U(1)\) with site couplings \(t_i g,t_i g'\),
+where \(t_i=h_i/h_0\). Bifundamental weak links and unit hypercharge links
+have independent invariant vacuum scales. Choose those scales to give
+the same link operator along each gauge direction, with the same \(K_i\).
+The neutral rotation then has
+\(c_\theta=g/\sqrt{g^2+g'^2}\), \(s_\theta^2=1-c_\theta^2\).
+The relative couplings of the light neutral pole to a site-zero current
+measure the coefficient \(s_\theta^2\) in \(T^3-s_\theta^2 Q\). Its pole
+overlap multiplies both terms equally.
+
+At each interior site give canonical complex scalars in weak representations
+\((T_a,Y_a)\) neutral vacuum components of magnitude \(v_a/(\sqrt2\,t_i)\).
+The boundary site carries no such vacuum term. The charged ladder operators
+and \(T^3=-Y_a\) give uniform dimensionless shifts
+\begin{equation}
+ \begin{aligned}
+ J_W&=\frac{g^2}{2\mu^2}\sum_a v_a^2[T_a(T_a+1)-Y_a^2],\\
+ J_Z&=\frac{g^2+g'^2}{\mu^2}\sum_a v_a^2Y_a^2,\qquad J_A=0 .
+ \end{aligned}
+ \label{eq:appendix-gauge-chain-higgs}
+\end{equation}
+The common scaling of all link and scalar expectation values defines one
+radial ray. In the equal-hopping decoupling limit, require the assigned
+shifts and the tree current-angle matching of Eq.~\eqref{eq:tree-angle}.
+Writing \(C_*=x_+(3/4)/x_+(2)\), these inputs imply
+\begin{equation}
+ c_\theta^2=C_*,\qquad \rho_H:=\frac{J_W}{c_\theta^2 J_Z}
+ =r_*:=\frac{3}{8C_*}.
+\end{equation}
+A single neutral weak irrep with \(Y\ne0\) has rational
+\(\rho_H=[T(T+1)-Y^2]/(2Y^2)\). Yet
+\(8C_*=(\sqrt{57}-3)/(\sqrt3-1)\) is irrational. A rational value \(a\)
+would give \(\sqrt{57}=3-a+a\sqrt3\), whose square requires
+\(a(3-a)=0\). Both candidates fail. A single doublet, for instance,
+would give \(s_\theta^2=5/8\) at the assigned shifts.
+
+The inequality \(\sqrt3>5/3\) gives \(\sqrt{57}>6\sqrt3-3\) and
+\(C_*>3/4\). Since \(C_*<1\), it follows that \(3/8<r_*<1/2\).
+Any neutral irrep with \(0<|Y|\le1\) contributes a ratio
+\(\rho_a\ge1/(2|Y|)\ge1/2\), since \(T\ge|Y|\).
+A \(Y=0\) vacuum can only increase the charged shift. If \(b\) is the
+fraction of \(J_Z\) supplied by \(|Y|\ge3/2\) irreps, positivity gives
+\begin{equation}
+ b\ge1-2r_*>0,\qquad |Q|_{\max}=T+|Y|\ge3 .
+\end{equation}
+At least one scalar of charge magnitude three or higher survives the Higgs
+mechanism, since every vector generator has charge \(0\) or \(\pm1\).
+
+A doublet and a complex \(T=Y=3/2\) quartet saturate both lower bounds
+on isospin and charge magnitude. Their individual ratios are \(1\) and
+\(1/3\). A quartet fraction \(w=3(1-r_*)/2\) of \(J_Z\) therefore
+realizes the required ratio with
+\(v_4^2/v_2^2=w/[9(1-w)]>0\). Fixing the common scale to \(J_Z=2\) gives
+\(J_W=3/4\). This matches the Casimir values and the current angle using
+vacuum and coupling inputs. The scalar potential, charged-scalar masses,
+dynamical selection of those inputs, and corrections to the tree matching
+remain open. Distinct kernels for the weak and hypercharge links or
+additional gauge mixing also change the test.
 
 \subsection{Partner branch and scalar data}
 \label{app:target-negative-branch}

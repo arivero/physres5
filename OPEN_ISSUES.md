@@ -2,13 +2,7 @@
 
 Active analytical entries:
 
-- **Equal-hopping selector (GitHub #3).** The Marchenko–Pastur/SSH chain family
-  of `notes/positive_finite_chain.md` reproduces \(x_+(J)\) only at equal
-  hoppings \(\gamma=1\).  No symmetry of the terminated half-line with fixed
-  boundary field forces \(\gamma=1\).  Remaining gap: a derived two-ended
-  boundary symmetry, or an onset observable (residue exponent under a kinetic
-  scan, or second boundary moment \(1+\gamma\)) identified in the gauge
-  construction.  Appendix D, `app:target-equal-hopping`.
+- **Equal-hopping selector (GitHub #3).** A diagonal electroweak product gauge group realizes every homogeneous twist with primitive unit link charges. In the finite chain the metric-corrected ratio of total endpoint current strengths equals the bulk hopping ratio raised to the number of links. Fixed nonzero photon charge and subexponentially growing strengths at the two interior ends force equal hopping in the length-independent family. Universality alone allows geometric site couplings. A regular compact interval supplies the growth bound, and a flat bulk selects equal hopping exactly. At fixed proper length the ordinary continuum limit sends each fixed bulk mass to zero in lattice units and produces the static boundary stiffness proportional to the bulk mass times its hyperbolic tangent. Derive a physical scaling and current probes that retain the assigned shifts and decouple the added poles. A uniform perturbative bound on every site conflicts with the infinite-chain limit. See Appendix D and [the derivation](notes/electroweak_chain_sources.md).
 
 The manuscript still contains conditional source-completion targets in
 Appendix D and the route sections.  The remaining analytical work is organized
@@ -24,10 +18,4 @@ admissibility, and Hodge/superconnection reduction.
   photon-generator normalization and the separate thresholds
   \(\delta_e=0.012917\), \(\delta_\mu=0.023013\).  Until they are computed,
   \(\zeta\) is a free parameter.  Sec. IX, `sec:status-scale-tie`.
-- **Positive-chain source data (GitHub #2).** The free chain of
-  `notes/positive_finite_chain.md` realizes the stated pole positions,
-  spectral weights and both limit orders.  It still needs the link/coefficient ratio,
-  the photon generator, the current normalization onto the boundary field and
-  the electroweak assignment from a source theory.  Appendix D,
-  `app:target-positive-chain`.
-
+- **Positive-chain source data (GitHub #2).** A replicated electroweak link theory now supplies a photon generator, site currents and positive transverse gauge kernels. With aligned canonical interior scalars and a common link operator, matching both assigned shifts and the tree neutral-current angle excludes a single weak irrep and requires a scalar component with electric charge magnitude at least three. A doublet plus a hypercharge-three-halves quartet realizes the target at a specified positive VEV ratio. The weak angle, absolute shift, VEV ratio, link scales, kinetic hierarchy and absence of a boundary Higgs term remain source inputs. Derive these data from a vacuum and establish scalar and quantum pole matching. See Appendix D and [the derivation](notes/electroweak_chain_sources.md).

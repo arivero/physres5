@@ -116,15 +116,21 @@ Appendix~\ref{app:numerics} records the inherited arithmetic for provenance.
 
 \subsection{PDG W/Z input set}
 \label{sec:current-wz-input}
+% Status: cited (PDG 2026 listings, read from pdgall-2026.0 as stored in
+% pdghist data/2026/summary.yaml); derived (pole conversion, pulls).
+% Input updated 16 December 2026; the 2025 line is kept as history.
 
-The Particle Data Group live tables and 2025 listings quote the W and Z masses
-as mass-dependent-width Breit--Wigner parameters.  The W listing gives
-\(M_{W,\rm BW}=80.3692\pm0.0133\,{\rm GeV}\) and
-\(\Gamma_{W,\rm BW}=2.14\pm0.05\,{\rm GeV}\).  The Z listing gives
-\(M_{Z,\rm BW}=91.1879\pm0.0020\,{\rm GeV}\) and
-\(\Gamma_{Z,\rm BW}=2.4955\pm0.0023\,{\rm GeV}\)
-\cite{PDGWListing2025,PDGZListing2025}.  Applying
-Eq.~\eqref{eq:bw-pole-mass-width} gives the descriptive pole inputs
+The Particle Data Group listings quote the W and Z masses as
+mass-dependent-width Breit--Wigner parameters.  The 2026 W listing gives the
+evaluation \(M_{W,\rm BW}=80.3625\pm0.0077\,{\rm GeV}\) and
+\(\Gamma_{W,\rm BW}=2.14\pm0.05\,{\rm GeV}\).  This evaluation is the
+LHC--Tevatron W-mass combination that includes the refined ATLAS and the CMS
+Run-2 measurements and excludes the CDF-II 2022 result.  The 2026 Z listing
+gives \(M_{Z,\rm BW}=91.1879\pm0.0020\,{\rm GeV}\) and
+\(\Gamma_{Z,\rm BW}=2.4955\pm0.0023\,{\rm GeV}\), unchanged from 2025
+\cite{PDGListings2026,PDGZListing2025}.  The 2025 W listing gave
+\(80.3692\pm0.0133\,{\rm GeV}\) with the same width \cite{PDGWListing2025}.
+Applying Eq.~\eqref{eq:bw-pole-mass-width} gives the descriptive pole inputs
 \begin{center}
 \small
 \begin{tabular}{p{0.16\linewidth}p{0.18\linewidth}p{0.18\linewidth}p{0.19\linewidth}p{0.19\linewidth}}
@@ -132,7 +138,9 @@ Eq.~\eqref{eq:bw-pole-mass-width} gives the descriptive pole inputs
 Boson & \(M_{\rm BW}\) (GeV) & \(\Gamma_{\rm BW}\) (GeV) &
 \(M_{\rm pole}\) (GeV) & \(\Gamma_{\rm pole}\) (GeV)\\
 \midrule
-W & \(80.3692\pm0.0133\) & \(2.14\pm0.05\) &
+W (2026) & \(80.3625\pm0.0077\) & \(2.14\pm0.05\) &
+\(80.3340\pm0.0078\) & \(2.1392\pm0.0499\)\\
+W (2025) & \(80.3692\pm0.0133\) & \(2.14\pm0.05\) &
 \(80.3407\pm0.0134\) & \(2.1392\pm0.0499\)\\
 Z & \(91.1879\pm0.0020\) & \(2.4955\pm0.0023\) &
 \(91.1538\pm0.0020\) & \(2.4946\pm0.0023\)\\
@@ -146,17 +154,41 @@ itself is fixed by Eq.~\eqref{eq:bw-pole-mass-width}.
 
 With the same uncorrelated-input convention, the descriptive pole-ratio value is
 \begin{equation}
-  \left(s^2_{\rm pole}\right)_{\rm PDG\,input}
+  \left(s^2_{\rm pole}\right)_{\rm PDG\,2026}
   =
-  0.2231768\pm0.0002608 .
+  0.2233064\pm0.0001550 .
   \label{eq:spole-current-input}
 \end{equation}
 This is the W/Z input line used for descriptive comparison in this paper.  The
-CDF-II measurement and the CMS 2026 measurement
-\(M_W=80.3602\pm0.0099\,{\rm GeV}\) are important W-mass inputs
-\cite{CDFII2022,CMSWmass2026}; they are not used as standalone replacements
-for Eq.~\eqref{eq:spole-current-input} without a common Z input, width
-convention, covariance prescription, and averaging rule.
+2025 input gave
+\begin{equation}
+  \left(s^2_{\rm pole}\right)_{\rm PDG\,2025}
+  =
+  0.2231768\pm0.0002608 .
+  \label{eq:spole-2025-input}
+\end{equation}
+The DeVries value \(\sdV=0.2231013\) lies \(1.32\sigma\) below
+Eq.~\eqref{eq:spole-current-input} and \(0.29\sigma\) below
+Eq.~\eqref{eq:spole-2025-input}.
+
+\emph{Registered W mass (16 December 2026).}  The prediction uses only the Z
+input and \(\sdV\).  In the pole convention,
+\(M_{W,\rm pole}^{\rm dV}=M_{Z,\rm pole}\sqrt{1-\sdV}=80.3446\pm0.0018\,{\rm GeV}\),
+against \(80.3340\pm0.0078\,{\rm GeV}\) from the 2026 listing, a pull of
+\(-1.32\sigma\) for the measurement.  Converted back with
+Eq.~\eqref{eq:bw-pole-relation} and the listed width it reads
+\(80.3731\,{\rm GeV}\) in Breit--Wigner form, and with the Standard Model
+width it reads \(80.3719\,{\rm GeV}\), the value used in
+Sec.~\ref{sec:status-scale-tie}.  Applying the ratio directly to the listed
+Breit--Wigner masses gives \(M_Z\sqrt{1-\sdV}=80.3747\pm0.0018\,{\rm GeV}\)
+and a pull of \(-1.55\sigma\).  The direct ratio exceeds the pole route by
+\(\sqrt{1-\sdV}\,\Gamma_Z^2/(2M_Z)-\Gamma_W^2/(2M_W)\), which is \(1.6\) MeV
+with the listed W width and \(2.8\) MeV with the Standard Model width, at
+most \(0.36\) of the present error.  The pole convention is the one the
+construction compares.  The CMS measurement
+\(M_W=80.3602\pm0.0099\,{\rm GeV}\) \cite{CMSWmass2026} enters through the
+PDG evaluation, and the CDF-II measurement \cite{CDFII2022} is excluded from
+it; neither is used as a standalone replacement for Eq.~\eqref{eq:spole-current-input}.
 
 The Standard Model parameter literature distinguishes several vacuum and renormalization conventions.  In particular, pure \(\MSbar\) treatments may define the Higgs vacuum expectation value as the minimum of the loop-corrected effective potential in Landau gauge, eliminating tadpole diagrams at the cost of gauge-choice dependence in intermediate parameters \cite{MartinRobertson2025}.  Such scheme details are relevant for comparing a mass-ratio statement with Lagrangian parameters, while Eq.~\eqref{eq:spole} remains the pole-spectrum target.
 

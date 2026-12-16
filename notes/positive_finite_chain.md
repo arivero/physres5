@@ -365,11 +365,12 @@ Above $\varepsilon_c$ no isolated level lies below the band; at $\varepsilon=2\v
 
 ### Constraints from the two assigned Casimirs
 
-At $\varepsilon=0$ the family predicts $R(\gamma)=1-f_\gamma(3/4)/f_\gamma(2)$. A scan finds $R$ strictly decreasing on $0.05\le\gamma\le5$, with $R'(1)=-0.117422$. The pole input $s^2_{\rm pole}=0.2231768\pm0.0002608$ (Sec. III) then gives
+At $\varepsilon=0$ the family predicts $R(\gamma)=1-f_\gamma(3/4)/f_\gamma(2)$. A scan finds $R$ strictly decreasing on $0.05\le\gamma\le5$, with $R'(1)=-0.117422$. The pole input $s^2_{\rm pole}=0.2231768\pm0.0002608$ (Sec. III, PDG 2025) then gives
 $$
  \gamma_{\rm fit}=0.99936\pm0.00222 .
 $$
-Given the Casimir assignment, the measured angle fixes the aspect ratio at the equal-hopping point within 0.2%. With an interior kinetic coefficient the half-line pole depends on $\gamma-\varepsilon$ only (§5), so the fit determines $\gamma-\varepsilon=0.99936\pm0.00222$; the residue separates the two parameters. This is a one-parameter fit, and the angle supplies no second check of the onset. The $J=0$ sample imposes the inequality $\gamma\le1$ (vanishing photon response). A test of the onset needs a second datum: the residues $Z_W,Z_Z$ after a current normalization, the residue exponent under a kinetic scan, or the static second moment $\|T_\gamma e_0\|^2=1+\gamma$. The boundary measure of the kinetic chain has moments $1$ and $1+1/\varepsilon$ for every $\gamma$, since only the unit boundary link touches $e_0$; its third moment $1+2/\varepsilon+(1+\gamma+J)/\varepsilon^2$ is the first one that depends on $\gamma$.
+The PDG 2026 input $s^2_{\rm pole}=0.2233064\pm0.0001550$ (Sec. III, updated 16 December 2026) gives $\gamma_{\rm fit}=0.99825\pm0.00132$ to first order in $\gamma-1$ with the slope $R'(1)$; the same linearization reproduces the 2025 value above.
+Given the Casimir assignment, the measured angle fixes the aspect ratio at the equal-hopping point within 0.2%. With an interior kinetic coefficient the half-line pole depends on $\gamma-\varepsilon$ only (§5), so the fit determines $\gamma-\varepsilon=0.99825\pm0.00132$ (PDG 2026); the residue separates the two parameters. This is a one-parameter fit, and the angle supplies no second check of the onset. The $J=0$ sample imposes the inequality $\gamma\le1$ (vanishing photon response). A test of the onset needs a second datum: the residues $Z_W,Z_Z$ after a current normalization, the residue exponent under a kinetic scan, or the static second moment $\|T_\gamma e_0\|^2=1+\gamma$. The boundary measure of the kinetic chain has moments $1$ and $1+1/\varepsilon$ for every $\gamma$, since only the unit boundary link touches $e_0$; its third moment $1+2/\varepsilon+(1+\gamma+J)/\varepsilon^2$ is the first one that depends on $\gamma$.
 
 ### Exchange symmetry of the terminated system
 

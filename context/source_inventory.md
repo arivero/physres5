@@ -319,6 +319,12 @@ support the descriptive W/Z pole-ratio table in Sec. III.
 - PDG live and 2025 Z listing — Z mass \(91.1879\pm0.0020\) GeV and Z width
   \(2.4955\pm0.0023\) GeV, quoted as mass-dependent-width Breit--Wigner
   parameters.
+- PDG 2026 W and Z listings (added 2026-12-16) — W mass \(80.3625\pm0.0077\)
+  GeV, the LHC--Tevatron combination with the refined ATLAS and CMS Run-2
+  measurements and without CDF-II 2022; W width \(2.14\pm0.05\) GeV; Z mass
+  and width unchanged from 2025.  Read from `pdgall-2026.0.sqlite` as stored in
+  pdghist `data/2026/summary.yaml`; combination content from pdghist
+  `data/2026/src/pdglive_w_z_evaluation.md`.  Sec. III now uses this line.
 - CMS Collaboration Nature 2026 W-mass paper — W mass
   \(80.3602\pm0.0099\) GeV.  It is recorded as a W-only update until a common
   W/Z convention, width, and covariance prescription are supplied.

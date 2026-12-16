@@ -1,6 +1,6 @@
 # A positive finite-chain realization of the de Vries positive branch
 
-Status: derived. The construction is a free quadratic model with a positive action: in a stated joint limit its light pole converges uniformly to $\mu^2x_+(J)$, its added poles decouple, and its zero-mode residue tends to one. The electroweak assignment, gauge completion, current normalization and coefficient selection are hypotheses listed in §10. Sources: [issue #2](https://github.com/arivero/physres5/issues/2) with its [boundary-measure comment](https://github.com/arivero/physres5/issues/2#issuecomment-7055111721) and [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) (§§1–8), and [issue #3](https://github.com/arivero/physres5/issues/3) (§9). Numerical checks: `calculations/positive_chain.py` and `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy), with tests in `calculations/tests/`. Manuscript summary: Sec. VI E (`sec:toy-positive-chain`, `sec:toy-aspect-ratio`) and Appendix D (`app:target-positive-chain`).
+Status: derived. The construction is a free quadratic model with a positive action: in a stated joint limit its light pole converges uniformly to $\mu^2x_+(J)$, its added poles decouple, and its zero-mode residue tends to one. The electroweak assignment, gauge completion, current normalization and coefficient selection are hypotheses listed in §10. Sources: [issue #2](https://github.com/arivero/physres5/issues/2) with its [boundary-measure comment](https://github.com/arivero/physres5/issues/2#issuecomment-7055111721) and [pole-angle comment](https://github.com/arivero/physres5/issues/2#issuecomment-7192851255) (§§1–8), [issue #3](https://github.com/arivero/physres5/issues/3) (§9), and [issue #6](https://github.com/arivero/physres5/issues/6) (real-time boundary correlator, end of §7). Numerical checks: `calculations/positive_chain.py` and `calculations/ssh_aspect_ratio.py` (Python 3, numpy/scipy), with tests in `calculations/tests/`. Manuscript summary: Sec. VI E (`sec:toy-positive-chain`, `sec:toy-aspect-ratio`) and Appendix D (`app:target-positive-chain`).
 
 Throughout, $f(J)=x_+(J)=(\sqrt{J^2+4J}-J)/2$ and $r(J)=1-f(J)=(J+2-\sqrt{J^2+4J})/2$. For $J>0$, $0<r(J)<1$, $f^2+Jf-J=0$ and $r+r^{-1}=J+2$.
 
@@ -154,7 +154,74 @@ Nz_0(J_N)\to\alpha\tanh\alpha,\qquad z_0(J_N)/f(J_N)\to\tanh\alpha .
 $$
 The kinetic shift is negligible: $f(J)\le\sqrt J$ (from $f^2=J(1-f)$) gives $0\le F_N(J_N)-z_0\le N\varepsilon_Nz_0\le\alpha\varepsilon_N$, and $N\alpha\varepsilon_N\to0$. At $N=10^4$, $\varepsilon=N^{-3}$, the script finds $Nz_0=0.039475$, $0.761565$, $1.927869$, $3.996518$ for $\alpha=0.2,1,2,4$, against $\alpha\tanh\alpha=0.039475$, $0.761594$, $1.928055$, $3.997317$. Uniform absolute convergence therefore coexists with nonuniform relative convergence near $\ker C$: at finite $N$, $F_N(J)\sim NJ$ and $f(J)\sim\sqrt J$, and the crossover variable is $N\sqrt J$.
 
-**Decoupling of observables.** Low-energy quantities (the light pole, its residue, bounded-Lipschitz test functions, spacelike resolvents at fixed $\sigma>0$, and $W_1$ up to the fixed offset $1-f$) converge in the joint limit. Ultraviolet-sensitive sum rules (the second moment, $W_2$) diverge, and relative accuracy fails in the layer $J\lesssim N^{-2}$. A spectral-action, contact-subtraction or current-sum-rule use of this measure needs its observable and regulator stated first.
+**Decoupling of observables.** Low-energy quantities (the light pole, its residue, bounded-Lipschitz test functions, spacelike resolvents at fixed $\sigma>0$, spatially smeared real-time two-point functions (below), and $W_1$ up to the fixed offset $1-f$) converge in the joint limit. Ultraviolet-sensitive sum rules (the second moment, $W_2$) diverge, and relative accuracy fails in the layer $J\lesssim N^{-2}$. A spectral-action, contact-subtraction or current-sum-rule use of this measure needs its observable and regulator stated first.
+
+### Real-time boundary correlator
+
+Status: derived ([issue #6](https://github.com/arivero/physres5/issues/6)). The bound uses only the weak-convergence estimate above, the pole bound of §3 and the residue bound of §3.
+
+**Hypotheses.** Fix the number of spatial dimensions $d\ge1$, the mass unit $\mu>0$, a time window $T>0$ and a complex Schwartz function $u$ on $\mathbb R^d$, with $\widehat u(k)=\int u(x)e^{-ik\cdot x}d^dx$. For $d=1$ assume in addition $c_u:=\sup_{0\lt |k|\le1}|\widehat u(k)|/|k|\lt\infty$; it holds when $\widehat u(0)=\int u=0$, with $c_u\le\Vert xu\Vert_1$. Work on an eigenspace $C=J$, $J\ge0$, in units $\hbar=c=1$. The schedule is any sequence $\varepsilon_N$ with $N\to\infty$ and $N\varepsilon_N\to0$; the joint limit of §4 ($N^2\varepsilon_N\to0$) is one such schedule. Write $\nu^J_N=\nu^J_{N,\varepsilon_N}$ and $r_N=N\varepsilon_N/(1+N\varepsilon_N)$. Then $r_N\le N\varepsilon_N\le\delta_N$, so $\delta_N\to0$ controls both errors.
+
+**Mode normalization.** In §1, $K_{00}=1$, so $q=u_0$ is canonically normalized. With $\phi=K_N^{1/2}u$ the Lagrangian becomes $\tfrac12\Vert \partial_\mu\phi\Vert^2-\tfrac{\mu^2}{2}\langle\phi,H\phi\rangle$. In the orthonormal eigenbasis $Hv_j=\lambda_jv_j$ the components $\phi_j=\langle v_j,\phi\rangle$ are independent canonical free fields of mass squared $\mu^2\lambda_j$, and $q=\phi_0=\sum_j\langle e_0,v_j\rangle\phi_j$. Put $\omega(k,\lambda)=\sqrt{|k|^2+\mu^2\lambda}$, $g_{t,k}(\lambda)=e^{-it\omega(k,\lambda)}/[2\omega(k,\lambda)]$ and $\rho_u(k)=|\widehat u(k)|^2/(2\pi)^d$. The smeared field $q(t,u)=\int u(x)q(t,x)d^dx$ has the Wightman function
+
+$$
+C_N(t;u,J)=\langle q(t,u)\Omega,q(0,u)\Omega\rangle=\int\rho_u(k)\Big[\int g_{t,k}\thinspace d\nu^J_N\Big]d^dk .
+$$
+
+The limit object is the same function of a single canonical free field of mass squared $\mu^2f(J)$:
+
+$$
+C(t;u,J)=\int\rho_u(k)\thinspace g_{t,k}(f(J))\thinspace d^dk .
+$$
+
+**Kernel estimate.** For $k\ne0$, $\lambda\ge0$ and $|t|\le T$, $\omega\ge|k|$ gives $\Vert g_{t,k}\Vert_\infty\le1/(2|k|)$, and $d\omega/d\lambda=\mu^2/(2\omega)$ gives
+
+$$
+\partial_\lambda g_{t,k}=-\frac{\mu^2}{4}e^{-it\omega}\big(\omega^{-3}+it\thinspace\omega^{-2}\big),\qquad
+|\partial_\lambda g_{t,k}|\le\frac{\mu^2}{4}\Big(\frac{1}{|k|^3}+\frac{T}{|k|^2}\Big).
+$$
+
+The weak-convergence estimate holds for complex $g$ by the triangle inequality: the lowest atom contributes at most $w_0\thinspace{\rm Lip}(g)|\lambda_0-f(J)|\le{\rm Lip}(g)\delta_N$ (§3), and the remaining weight $1-w_0\le r_N$ (residue bound of §3, $w_0=Z_0$) contributes at most $2\Vert g\Vert_\infty r_N$. Positivity and $\nu^J_N([0,\infty))=1$ give the second bound $2\Vert g_{t,k}\Vert_\infty\le1/|k|$. Hence
+
+$$
+\Big|\int g_{t,k}\thinspace d\nu^J_N-g_{t,k}(f(J))\Big|\le\min\Big\lbrace\frac1{|k|},\quad\frac{\mu^2\delta_N}{4}\Big(\frac{T}{|k|^2}+\frac1{|k|^3}\Big)+\frac{r_N}{|k|}\Big\rbrace .
+$$
+
+**Uniform bound.** For $\kappa\ge0$ put
+
+$$
+L_\kappa=\int_{|k|\lt\kappa}\frac{\rho_u(k)}{|k|}\thinspace d^dk,\qquad A_{\kappa,p}=\int_{|k|\ge\kappa}\frac{\rho_u(k)}{|k|^p}\thinspace d^dk .
+$$
+
+Using the first bound below $\kappa$ and the second above it,
+
+$$
+\sup_{|t|\le T,\thinspace J\ge0}|C_N(t;u,J)-C(t;u,J)|\le L_\kappa+\frac{\mu^2\delta_N}{4}\big(T A_{\kappa,2}+A_{\kappa,3}\big)+r_NA_{\kappa,1}.
+$$
+
+For $0\lt\kappa\le1$, split at $|k|=1$; Plancherel gives $\int\rho_u\thinspace d^dk=\Vert u\Vert_2^2$. With $a=\Vert \widehat u\Vert_\infty^2/(2\pi)^d$ and $|\mathbb S^{d-1}|$ the area of the unit sphere,
+
+$$
+L_\kappa\le\frac{a|\mathbb S^{d-1}|}{d-1}\kappa^{d-1}\quad (d\ge2),\qquad
+A_{\kappa,p}\le a|\mathbb S^{d-1}|\int_\kappa^1 s^{d-1-p}ds+\Vert u\Vert_2^2 .
+$$
+
+**Rates.** Choose $\kappa$ per dimension. The constants depend only on $\mu$, $\Vert u\Vert_2$ and $\Vert \widehat u\Vert_\infty$ (on $c_u$ for $d=1$), and the bounds are uniform in $J\ge0$ and $|t|\le T$.
+
+| $d$ | choice | $\sup_{\lvert t\rvert\le T,\thinspace J\ge0}\lvert C_N-C\rvert$ |
+|---|---|---|
+| $\ge4$ | $\kappa=0$; $A_{0,1},A_{0,2},A_{0,3}$ finite | $O\big((1+T)\delta_N\big)$ |
+| $3$ | $\kappa=\sqrt{\delta_N}$; $L_\kappa\le2\pi a\delta_N$, $A_{\kappa,3}\le2\pi a\ln(1/\delta_N)+\Vert u\Vert_2^2$ | $O\big(\delta_N[1+T+\ln(1/\delta_N)]\big)$ |
+| $2$ | $\kappa=\sqrt{\delta_N}$; $L_\kappa\le2\pi a\sqrt{\delta_N}$, $A_{\kappa,2}\le\pi a\ln(1/\delta_N)+\Vert u\Vert_2^2$, $A_{\kappa,3}\le2\pi a/\sqrt{\delta_N}+\Vert u\Vert_2^2$ | $O\big(\sqrt{\delta_N}+T\delta_N[1+\ln(1/\delta_N)]\big)$ |
+| $1$ | $\kappa=\sqrt{\delta_N}$; $\rho_u\le c_u^2k^2/(2\pi)$ on $\lvert k\rvert\le1$, $L_\kappa\le c_u^2\delta_N/(2\pi)$, $A_{\kappa,3}\le(c_u^2/(2\pi))\ln(1/\delta_N)+\Vert u\Vert_2^2$ | $O\big(\delta_N[1+T+\ln(1/\delta_N)]\big)$ |
+
+For $d=3$ the remaining integrals are $A_{\kappa,1}\le2\pi a+\Vert u\Vert_2^2$ and $A_{\kappa,2}\le4\pi a+\Vert u\Vert_2^2$; for $d=2$, $A_{\kappa,1}\le2\pi a+\Vert u\Vert_2^2$; for $d=1$, $A_{\kappa,1}\le c_u^2/(2\pi)+\Vert u\Vert_2^2$ and $A_{\kappa,2}\le c_u^2/\pi+\Vert u\Vert_2^2$. The choice $\kappa=\sqrt{\delta_N}$ balances $L_\kappa$ against $\delta_NA_{\kappa,3}$. With $\varepsilon_N=N^{-3}$, $\delta_N=1/(N+1)+N^{-2}$. In $d=1$ with only $\int\rho_u/|k|\thinspace dk\lt\infty$, $L_\kappa\to0$ by dominated convergence, and taking $N\to\infty$ at fixed $\kappa$ before $\kappa\downarrow0$ gives uniform convergence without a rate.
+
+The massless sector is included: at $J=0$, $f(0)=0$ and $C(t;u,0)=\int\rho_u(k)e^{-it|k|}/(2|k|)\thinspace d^dk$ is the smeared Wightman function of a massless canonical field, finite under the hypotheses above. The unsmeared correlator at exactly zero spatial momentum lies outside the statement. The time-dependent kernels suppress large $\lambda$ through $\omega^{-1}$, so the result is compatible with the divergence of $\int\lambda^2d\nu$ and of $W_2$.
+
+**Mixed smearings.** The form $(u,v)\mapsto\langle q(t,u)\Omega,q(0,v)\Omega\rangle$ is sesquilinear, and polarization over $u+i^mv$, $m=0,1,2,3$, gives the same rates for the mixed function, with constants evaluated at those four test functions.
+
+**Outside the statement.** The result concerns the canonical boundary field $q$ of the free chain. The map from physical electroweak currents to $q$ (§10 item 3 and §11), interactions and widths, limits $T\to\infty$ (the bounds grow linearly in $T$), the order of limits at fixed $\varepsilon$ (where $r_N\to1$) and ultraviolet sum rules lie outside it.
 
 ## 8. Pole-angle bound and boundary residue response
 

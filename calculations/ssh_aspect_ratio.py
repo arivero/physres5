@@ -15,8 +15,8 @@ import numpy as np
 from scipy import integrate, linalg, optimize
 
 J_W, J_Z = 0.75, 2.0
-# Descriptive PDG pole-ratio input, manuscript Eq. (spole-current-input).
-S2_POLE, S2_POLE_ERR = 0.2231768, 0.0002608
+# Descriptive PDG 2026 pole-ratio input, manuscript Eq. (spole-current-input).
+S2_POLE, S2_POLE_ERR = 0.2233064, 0.0001550
 
 
 def f_closed(J, g):

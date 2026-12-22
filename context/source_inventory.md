@@ -500,3 +500,33 @@ is stored in `references/pdfs/`; the identity itself is rederived in the note.
 ## Diagonal gauge current on the chain
 
 - Craig, Garcia Garcia and Sutherland, JHEP 10 (2017) 018, arXiv:1704.07831v2. [Local primary PDF](../references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.pdf) and [reading record](../references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.md). Sec. 2.3, Eqs. (2.11)–(2.12), supplies the diagonal-coupling sum rule and universality for site probes. The two-end selector in Appendix D adds the finite-chain transfer profile and a bound on the growth of endpoint couplings.
+
+## Leptonic angle, charge-three scalar and Higgs coupling -- added 2026-12-22 for issue #5
+
+These support Eq. `eq:status-leptonic-angle` of Sec. IX, the last three
+paragraphs of `app:target-gauge-chain-higgs`, and the last three sections of
+`notes/electroweak_chain_sources.md`.
+
+- Dubovyk, Freitas, Gluza, Riemann and Usovitsch, JHEP 08 (2019) 113,
+  arXiv:1906.08815, Eq. (3.6) and Table 3 (leptonic column), Table 8 for the
+  missing orders \(4.3\times10^{-5}\) — complete two-loop parametrization of
+  \(\sin^2\theta^\ell_{\rm eff}\), implemented in
+  `calculations/site_zero_angle.py`.
+- Awramik, Czakon and Freitas, hep-ph/0608099, Eq. (48) and Table 5 — earlier
+  parametrization, used as a cross-check (0.231561 against 0.231530).
+- LEP and SLD combination, Phys. Rept. 427 (2006) 257, hep-ex/0509008 —
+  \(\sin^2\theta^\ell_{\rm eff}=0.23153(16)\).
+- PDG 2026 listings, database `pdgall-2026.0.sqlite` —
+  \(\sin^2\theta^\ell_{\rm eff}=0.23148(12)\); Higgs coupling to vector bosons
+  \(\kappa_V=1.023(26)\), identifier S126KVC.
+- Georgi, Phys. Rev. D 71, 015016 (2005), hep-ph/0408067, Eqs. (6.8)–(6.17) —
+  neutral-current angle and \(S>0\) for electroweak chains with fermions on one
+  site, to first order in the inverse interior couplings (read by the
+  literature agent). Chivukula et al., hep-ph/0408262, Eq. (3.15), and
+  hep-ph/0504114 (ideal delocalization) — same provenance.
+- Csaki, Hubisz and Meade, hep-ph/0510275, Sec. 3.3 (local PDF) — the W/Z mass
+  ratio without and with a bulk custodial symmetry.
+- Arbelaez, Cottin, Helo and Hirsch, arXiv:2003.11494 — detector-stable scalar of
+  charge three above \(820\) GeV. Giarnetti et al., arXiv:2312.13356, Table 8 and
+  Eq. (4.5) — doubly charged quartet component above \(260\) GeV in the WW mode,
+  and the three-W width of the charge-three scalar (both read in the arXiv PDF).

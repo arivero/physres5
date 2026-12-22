@@ -30,12 +30,12 @@ class Inputs:
     GF_err: float = 0.0000006e-5
     alpha_inv: float = 137.035999177
     alpha_inv_err: float = 0.000000021
-    MZ: float = 91.1879             # running-width (BW) Z mass, PDG 2025 listing
+    MZ: float = 91.1879             # running-width (BW) Z mass, PDG 2025 and 2026 listings
     MZ_err: float = 0.0020
     GZ: float = 2.4955
     GZ_err: float = 0.0023
-    MW: float = 80.3692             # running-width W mass, PDG 2025 listing (held out of the SM prediction)
-    MW_err: float = 0.0133
+    MW: float = 80.3625             # running-width W mass, PDG 2026 evaluation (held out of the SM prediction)
+    MW_err: float = 0.0077
     GW: float = 2.14
     GW_err: float = 0.05
     # SM-prediction inputs (HEPfit 2022 table of arXiv:2204.04204, except where reset).
@@ -51,7 +51,8 @@ class Inputs:
 
 FROZEN = Inputs(GF=1.1663787e-5, alpha_inv=137.035999, MZ=91.1876, GZ=2.4952)
 HEPFIT2022 = Inputs(MZ=91.1875, MZ_err=0.0021)
-PDG2025_MT = Inputs(mt=172.57, mt_err=0.29, mH=125.20, mH_err=0.11)
+PDG2025 = Inputs(mt=172.57, mt_err=0.29, mH=125.20, mH_err=0.11, MW=80.3692, MW_err=0.0133)
+PDG2026 = Inputs(mt=172.60, mt_err=0.27, mH=125.13, mH_err=0.11)
 HEPFIT2021 = Inputs(mt=172.58, mt_err=0.45, mH=125.21, mH_err=0.12, MZ=91.1875, MZ_err=0.0021)
 
 
@@ -138,6 +139,13 @@ def devries_mwbar(p: Inputs) -> float:
     return pole_from_running(p.MZ, p.GZ) * sqrt(A / B)
 
 
+def devries_mw(p: Inputs) -> float:
+    """Running-width W mass of the de Vries ratio, converted with the SM W width."""
+    mb = devries_mwbar(p)
+    gw = 3.0 * p.GF * mb ** 3 / 2.0 / sqrt(2.0) / pi * (1.0 + 2.0 * alphas_run(mb, p) / 3.0 / pi)
+    return mb + gw ** 2 / 2.0 / mb
+
+
 def propagate(fn, p: Inputs, names):
     """Linear uncorrelated error propagation by central differences."""
     base = fn(p)
@@ -157,7 +165,7 @@ def main() -> None:
     print("1. Frozen convention check (issue #4 inputs):")
     print(f"   Mzbar = {mzbar:.5f} GeV, zeta_e = {ze:.6f}, zeta_mu = {zm:.6f}, Drbar_req = {dr:.6f}")
     p = Inputs()
-    print("   PDG 2025 W/Z inputs with error propagation (uncorrelated):")
+    print("   PDG 2026 W/Z inputs with error propagation (uncorrelated):")
     for label, fn, names in (
         ("Mzbar", lambda q: zetas(q)[0], ["MZ", "GZ"]),
         ("zeta_e", lambda q: zetas(q)[1], ["alpha_inv"]),
@@ -177,8 +185,9 @@ def main() -> None:
           f" 80.3545 +- 0.0057 (arXiv:2112.07274 Table I)")
     names = ["mt", "mH", "alphas", "dalpha_had", "MZ"]
     for label, q in (("HEPfit-2022 inputs, M_Z=91.1875", HEPFIT2022),
-                     ("same, M_Z=91.1879 (PDG 2025)", Inputs()),
-                     ("PDG 2025 m_t, m_H, M_Z", PDG2025_MT)):
+                     ("same, M_Z=91.1879 (PDG 2026)", Inputs()),
+                     ("PDG 2025 m_t, m_H, M_Z", PDG2025),
+                     ("PDG 2026 m_t, m_H, M_Z", PDG2026)):
         v, e = propagate(lambda r: sm_reference(r)[0], q, names)
         mw, mwbar, mzb, drs = sm_reference(q)
         dv, de = propagate(lambda r: sm_reference(r)[3], q, names)
@@ -186,7 +195,7 @@ def main() -> None:
               f"Mwbar = {mwbar:.4f}; Mzbar(HEPfit) = {mzb:.4f}; Drbar_SM = {dv:.6f} +- {de:.6f}")
 
     print("3. Comparison (held-out M_W; common measured-width Mzbar):")
-    q = PDG2025_MT
+    q = PDG2026
     sm_names = ["mt", "mH", "alphas", "dalpha_had", "MZ"]
     req, req_err = propagate(lambda r: zetas(r)[3], q, ["GF", "alpha_inv", "MZ", "GZ"])
 
@@ -208,8 +217,7 @@ def main() -> None:
           f"   [HEPfit internal tree-width Mzbar: {drs_hepfit:.6f}]")
     print(f"   Drbar_req - Drbar_SM = {req - drs:.6f} +- {tot:.6f}  ({(req - drs) / tot:.2f} sigma)")
     mwbar_dv = devries_mwbar(q)
-    gw_sm = 3.0 * q.GF * mwbar_dv ** 3 / 2.0 / sqrt(2.0) / pi * (1.0 + 2.0 * alphas_run(mwbar_dv, q) / 3.0 / pi)
-    mw_dv_running = mwbar_dv + gw_sm ** 2 / 2.0 / mwbar_dv
+    mw_dv_running = devries_mw(q)
     mwbar_exp = pole_from_running(q.MW, q.GW)
     dr_exp = delta_rbar(mwbar_exp, pole_from_running(q.MZ, q.GZ), q)
     _, mw_par = propagate(lambda r: sm_reference(r)[0], q, sm_names)
@@ -218,19 +226,31 @@ def main() -> None:
           f"measured {mwbar_exp:.4f} +- {q.MW_err:.4f}")
     print(f"   M_W running width: de Vries {mw_dv_running:.4f}; SM {mw:.4f} +- {sm_tot:.4f}; "
           f"measured {q.MW:.4f} +- {q.MW_err:.4f}")
-    def mw_dv(r):
-        mb = devries_mwbar(r)
-        gw = 3.0 * r.GF * mb ** 3 / 2.0 / sqrt(2.0) / pi * (1.0 + 2.0 * alphas_run(mb, r) / 3.0 / pi)
-        return mb + gw ** 2 / 2.0 / mb
 
-    _, dv_err = propagate(mw_dv, q, ["MZ", "GZ", "alphas"])
-    _, dvsm_par = propagate(lambda r: mw_dv(r) - sm_reference(r)[0], q, sm_names + ["GZ"])
+    def separation(r):
+        return devries_mw(r) - sm_reference(r)[0]
+
+    _, dv_err = propagate(devries_mw, q, ["MZ", "GZ", "alphas"])
+    _, dvsm_par = propagate(separation, q, sm_names + ["GZ"])
     dvsm_tot = sqrt(dvsm_par ** 2 + 0.004 ** 2 + 0.0005 ** 2)
     print(f"   pulls: measured - SM = {(q.MW - mw) / sqrt(sm_tot ** 2 + q.MW_err ** 2):.2f} sigma; "
           f"measured - de Vries = {(q.MW - mw_dv_running) / sqrt(q.MW_err ** 2 + dv_err ** 2):.2f} sigma; "
           f"de Vries - SM = {mw_dv_running - mw:.4f} +- {dvsm_tot:.4f} GeV "
           f"({(mw_dv_running - mw) / dvsm_tot:.2f} sigma, shared M_Z correlated)")
     print(f"   Drbar from measured M_W = {dr_exp:.6f}")
+    print("   error of (de Vries - SM) by source, MeV: "
+          + ", ".join(f"{n} {1e3 * propagate(separation, q, [n])[1]:.2f}" for n in sm_names + ["GZ"])
+          + f"; parametric {1e3 * dvsm_par:.2f}; missing orders 4.00, formula 0.50; total {1e3 * dvsm_tot:.2f}")
+    for label, orders, scale in (("now", 4.0, 1.0), ("missing orders 1 MeV", 1.0, 1.0),
+                                 ("missing orders 1 MeV, dalpha_had error halved", 1.0, 0.5)):
+        had = propagate(separation, q, ["dalpha_had"])[1]
+        th_mev = 1e3 * sqrt(dvsm_par ** 2 - had ** 2 * (1 - scale ** 2) + (orders / 1e3) ** 2 + 0.0005 ** 2)
+        sep = 1e3 * (mw_dv_running - mw)
+        room = (sep / 3) ** 2 - th_mev ** 2
+        print(f"   {label}: theory error {th_mev:.2f} MeV; separation at the present experimental error "
+              f"{sep / sqrt(th_mev ** 2 + (1e3 * q.MW_err) ** 2):.2f} sigma; "
+              f"3 sigma needs an experimental error of {sqrt(room):.1f} MeV" if room > 0 else
+              f"   {label}: theory error {th_mev:.2f} MeV; 3 sigma out of reach")
 
     print("4. Scale-tie control: tree predictions over measured inputs")
     for zeta in (0.9, 1.0, 1.1):

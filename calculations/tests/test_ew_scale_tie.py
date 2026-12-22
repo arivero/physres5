@@ -5,7 +5,8 @@ from calculations.ew_scale_tie import (
     FROZEN,
     HEPFIT2021,
     HEPFIT2022,
-    PDG2025_MT,
+    PDG2025,
+    PDG2026,
     Inputs,
     delta_rbar,
     devries_mwbar,
@@ -47,6 +48,6 @@ def test_amw_port_matches_published_hepfit_prediction():
 
 
 def test_devries_versus_sm_sign():
-    p = PDG2025_MT
-    mw, mwbar, _, _ = sm_reference(p)
-    assert devries_mwbar(p) - mwbar > 0.015
+    for p in (PDG2025, PDG2026):
+        mw, mwbar, _, _ = sm_reference(p)
+        assert devries_mwbar(p) - mwbar > 0.015

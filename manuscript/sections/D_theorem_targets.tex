@@ -311,10 +311,137 @@ on isospin and charge magnitude. Their individual ratios are \(1\) and
 realizes the required ratio with
 \(v_4^2/v_2^2=w/[9(1-w)]>0\). Fixing the common scale to \(J_Z=2\) gives
 \(J_W=3/4\). This matches the Casimir values and the current angle using
-vacuum and coupling inputs. The scalar potential, charged-scalar masses,
-dynamical selection of those inputs, and corrections to the tree matching
-remain open. Distinct kernels for the weak and hypercharge links or
-additional gauge mixing also change the test.
+vacuum and coupling inputs. Distinct kernels for the weak and hypercharge
+links or additional gauge mixing change the test.
+
+\emph{Angle from the fine-structure constant.}  Let \(K_0=1\) and
+\(\delta=\sum_{i\ge1}K_i\), and let \(F_W(z)\) be the static stiffness seen
+from site zero with interior shifts \(J_{W,i}-K_iz\). The constant photon mode
+gives \(e^2=g^2s_\theta^2/(1+\delta)\). W exchange at zero momentum gives
+\(G_F/\sqrt2=g^2/[8\mu^2F_W(0)]\). The light pole gives \(M_W^2=\mu^2z_W\)
+with \(z_W=F_W(z_W)\). Hence, for \(J_{W,i}\ge K_iz_W\),
+\begin{equation}
+ \begin{gathered}
+ s_\theta^2M_W^2=\frac{\pi\alpha}{\sqrt2\,G_F}(1+d),\\
+ 1+d=(1+\delta)\frac{z_W}{F_W(0)},\qquad 0\le d\le\delta .
+ \end{gathered}
+ \label{eq:appendix-chain-angle}
+\end{equation}
+The bounds follow from the minimum principle. \(F_W(z)\) is the minimum, over
+site amplitudes \(a_i\) with \(a_0=1\), of functions that are affine and
+nonincreasing in \(z\). Therefore \(F_W(0)\ge F_W(z_W)=z_W\). The minimizer at
+\(z_W\) obeys \(0\le a_i\le1\), and as a trial vector at \(z=0\) it gives
+\(F_W(0)\le z_W(1+\sum_iK_ia_i^2)\le(1+\delta)z_W\). A boundary doublet adds
+one constant to \(F_W(0)\) and \(F_W(z_W)\) and preserves the argument. The
+uniform shifts of the construction satisfy \(J_{W,i}\ge K_iz_W\). Without this
+hypothesis the lower bound can fail. To first order in the inverse interior couplings
+the relation and its sign are due to Georgi \cite{Georgi2005}.
+
+In the decoupling limit \(s_\theta^2M_W^2\) keeps its Standard Model value.
+With Standard Model loops, \(c_\theta^2=C_*\) needs
+\(d=(-1.04\pm0.30)\times10^{-3}\), which lies \(3.5\sigma\) outside the
+allowed range. At \(d=0\) and the de Vries W mass, the measured \(\alpha\)
+gives \(s_\theta^2=0.22333\) and \(\rho_H=0.48283\), against \(1-C_*=0.22310\) and \(r_*=0.48269\). Both values
+of \(\rho_H\) lie between \(3/8\) and \(1/2\). Both require a vacuum value with
+\(|Y|\ge3/2\), of which the quartet is the smallest case.
+
+\emph{Mass of the charge-three scalar.}  For one interior site with doublet
+\(H\) and quartet \(\Phi\), the quartic part of the general renormalizable
+potential is
+\begin{equation}
+ \begin{aligned}
+ V_4={}&\lambda_1|H|^4+\lambda_2|\Phi|^4+\lambda_2'(\Phi^\dagger T\Phi)^2
+ +\lambda_3|H|^2|\Phi|^2\\
+ &+\lambda_4(H^\dagger\tau H)\cdot(\Phi^\dagger T\Phi)
+ +\lambda_5[(HHH)\Phi^*+{\rm h.c.}] .
+ \end{aligned}
+\end{equation}
+Here \(\tau\) and \(T\) are the isospin generators of the doublet and of the
+quartet. The tadpole conditions eliminate the quadratic terms and give
+\begin{equation}
+ m_{+++}^2=-\frac92\lambda_2'v_4^2-\frac34\lambda_4v_2^2
+ -\frac{\lambda_5v_2^3}{2v_4}.
+ \label{eq:appendix-charge-three-mass}
+\end{equation}
+The assigned shifts and the measured \(g\) and \(\mu\) fix \(v_2=192.7\) GeV
+and \(v_4=119.5\) GeV at every interior site. Tree-level unitarity of scalar
+scattering, with eigenvalues of the quartic scattering matrix below \(8\pi\),
+gives \(m_{+++}\le757\) GeV. Local stability of the vacuum and a quartic form
+bounded from below lower the ceiling to \(574\) GeV. The state couples to
+boundary leptons only through gauge bosons. It decays to \(W^+W^+W^+\) through
+the doubly charged component and the quartet vacuum value. The published limit
+for a detector-stable scalar of charge three, \(820\) GeV
+\cite{ChargeThreeRecast2020}, lies above the ceiling. The prompt decay into
+three W bosons has no published exclusion that we found.
+
+\emph{Higgs coupling.}  For \(\varepsilon\to0\), \(M_W^2\) is the static
+stiffness of springs proportional to the squares of the canonical link and
+site vacuum values \(\varphi_k\), and it is homogeneous of degree one in these
+squares. Field \(k\) carries a share \(s_k\) of \(M_W^2\) with
+\(\sum_ks_k=1\). Its radial mode couples to the W pair with
+\(\kappa_k=\tfrac v2\,\partial\ln M_W^2/\partial\varphi_k=(v/\varphi_k)s_k\)
+in units of the Standard Model Higgs coupling, where \(v=246.2\) GeV is the
+Standard Model vacuum value. With \(s_kv^2=C_k\varphi_k^2A_k\), every
+normalized combination of radial modes satisfies
+\begin{equation}
+ \kappa_W^2\le\sum_k\kappa_k^2=\sum_ks_kC_kA_k .
+ \label{eq:appendix-chain-kappa-mean}
+\end{equation}
+The group factor is \(C=2[T(T+1)-Y^2]\) for a site field of weak isospin \(T\)
+and hypercharge \(Y\), and \(C=4T_L(T_L+1)/3\) for a weak link in
+\((T_L,T_L)\). \(A_k\) is the squared static W amplitude at the field. It is one
+at the boundary site and smaller elsewhere. A chain of doublets and
+bifundamental links with no boundary scalar therefore has \(\kappa_W<1\) at any
+length. With \(r=1-x_+(3/4)\) the infinite doublet--quartet chain gives
+\begin{equation}
+ \begin{gathered}
+ \sum_k\kappa_k^2
+ =\frac{(1-r)^3+r^4(v_2^2+9v_4^2)/v^2}{1-r^4}=0.288,\\
+ \kappa_W\le0.537 .
+ \end{gathered}
+ \label{eq:appendix-chain-kappa}
+\end{equation}
+With bifundamental links and the required \(\rho_H\), any interior content of
+isospin up to \(5/2\) gives \(\kappa_W\le0.873\) on the infinite chain. Weak
+links in \((3/2,3/2)\) raise the bound of the doublet--quartet chain to
+\(1.025\), and interior multiplets of isospin three raise it to \(1.015\).
+Section~\ref{sec:status-scale-tie} compares these bounds with the measured
+coupling.
+
+\emph{Parameter count.}  At tree level the Standard Model imposes two
+relations on \(\alpha\), \(G_F\), \(M_Z\), \(M_W\) and \(s_\theta^2\):
+Eq.~\eqref{eq:appendix-chain-angle} with \(d=0\) and the custodial relation
+\(M_W^2=c_\theta^2M_Z^2\). The chain with the assigned shifts obeys the first
+relation and \(M_W^2=C_*M_Z^2\). The Standard Model and this chain each have
+three free inputs. One parameter is saved when the three relations hold together, which requires
+\begin{equation}
+ \frac{g'^2}{g^2}=\frac{1}{C_*}-1=0.28717 .
+ \label{eq:appendix-coupling-ratio}
+\end{equation}
+Interior doublets violate the custodial relation. They give
+\(J_{W,i}=c_\theta^2J_{Z,i}\), and the light eigenvalue is a concave function of
+a common factor \(t\) of the shifts that vanishes at \(t=0\). Hence
+\(M_W^2\ge c_\theta^2M_Z^2\), with equality only for \(J_{Z,i}=\lambda K_i\) at
+every site, the boundary site included. On the infinite chain
+\(d\ln x_+/d\ln J=(1-x_+)/(2-x_+)\), and doublets give a ratio
+\(M_W^2/(c_\theta^2M_Z^2)\) between \(1/c_\theta\) and \(1/c_\theta^2\). For a
+general vacuum the custodial relation holds exactly when
+\begin{equation}
+ \rho_H=\frac{c_\theta^2(1-x_Z)}{1-c_\theta^2x_Z}<c_\theta^2,
+ \qquad x_Z=x_+(J_Z),
+ \label{eq:appendix-custodial-compensation}
+\end{equation}
+which is \(r_*\) at \(J_Z=2\) and \(c_\theta^2=C_*\). The doublet--quartet
+vacuum meets this condition with one tuned ratio of vacuum values. A custodial
+symmetry of the interior is the known protection
+\cite{CsakiHubiszMeade2005}. The couplings \(g\) and \(g'\) belong to the
+boundary site. A source of Eq.~\eqref{eq:appendix-coupling-ratio} must therefore
+act on that site or generate gauge kinetic terms in the interior.
+
+Four items remain open: dynamical selection of the vacuum inputs; a source for
+the measured Higgs coupling; a source for
+Eq.~\eqref{eq:appendix-coupling-ratio}; and loop corrections to the tree
+matching.
 
 \subsection{Partner branch and scalar data}
 \label{app:target-negative-branch}

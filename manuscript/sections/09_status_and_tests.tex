@@ -203,7 +203,7 @@ them as fully correlated.  In running-width form,
 \begin{equation}
   \begin{gathered}
   M_W^{\rm dV}=80.3719\pm0.0018,\qquad
-  M_W^{\rm SM}=80.3549\pm0.0054,\\
+  M_W^{\rm SM}=80.3551\pm0.0054,\\
   M_W^{\rm exp}=80.3625\pm0.0077\ {\rm GeV},
   \end{gathered}
   \label{eq:status-mw-heldout}
@@ -212,18 +212,77 @@ with \(M_W^{\rm dV}\) obtained from \(\bar M_W=80.3446\) GeV by the SM W width
 and \(M_W^{\rm exp}\) the PDG 2026 evaluation of
 Sec.~\ref{sec:current-wz-input}.
 Equivalently,
-\(\Delta\bar r_{\rm req}-\Delta\bar r_{\rm SM}=-0.00109\pm0.00031\), and
-\(M_W^{\rm dV}-M_W^{\rm SM}=17.0\pm4.9\) MeV.  With Standard Model radiative corrections, the de Vries ratio differs from
+\(\Delta\bar r_{\rm req}-\Delta\bar r_{\rm SM}=-0.00108\pm0.00031\), and
+\(M_W^{\rm dV}-M_W^{\rm SM}=16.8\pm4.8\) MeV.  With Standard Model radiative corrections, the de Vries ratio differs from
 the Standard Model prediction of the ratio by \(3.5\sigma\).  The 2026 PDG W mass lies
 \(1.2\sigma\) below \(M_W^{\rm dV}\) and \(0.8\sigma\) above \(M_W^{\rm SM}\),
 combining the errors in quadrature; the 2025 value \(80.3692\pm0.0133\) GeV
 lay \(0.2\sigma\) below and \(1.0\sigma\) above.  The 2026 evaluation
 includes the CMS measurement \cite{CMSWmass2026}.  With the present error of
-7.7 MeV the separation \(17.0\pm4.9\) MeV of the two predictions corresponds
+7.7 MeV the separation \(16.8\pm4.8\) MeV of the two predictions corresponds
 to \(1.9\sigma\), so the measurement does not yet distinguish the two
 \(\Delta\bar r\) values.
 A source theory that keeps the ratio must supply its own
 \(\Delta\bar r\), and the comparison tests that calculation.
+The \(4.8\) MeV error combines \(4.0\) MeV for the missing orders of
+\(M_W^{\rm SM}\), \(2.6\) MeV from the inputs and \(0.5\) MeV from the fit
+formula. The largest input errors are \(1.8\) MeV from
+\(\Delta\alpha^{(5)}_{\rm had}\), \(1.6\) MeV from \(m_t\), \(0.8\) MeV from
+\(M_Z\) and \(0.7\) MeV from \(\alpha_s\). A separation of \(3\sigma\) needs a
+W-mass error of \(2.9\) MeV at the present theory precision, or \(4.8\) MeV
+once the missing orders are reduced to \(1\) MeV.
+
+\emph{Leptonic effective angle.}  In the finite chain with leptons at the
+boundary site, Eq.~\eqref{eq:appendix-chain-angle} fixes the product
+\(s_\theta^2M_W^2\) by \(\alpha\) and \(G_F\) up to a tower term
+\(0\le d\le\sum_{i\ge1}K_i\), with \(K_i\) the kinetic weights of the interior
+sites. The term vanishes in the decoupling limit. With
+Standard Model loops the angle then follows from the two W masses,
+\begin{equation}
+  \begin{aligned}
+  \sin^2\theta^{\ell}_{\rm eff}
+  &=\left(\sin^2\theta^{\ell}_{\rm eff}\right)_{\rm SM}
+  \left(\frac{M_W^{\rm SM}}{M_W^{\rm dV}}\right)^2(1+d)\\
+  &=0.23143\pm0.00006\qquad(d=0),
+  \end{aligned}
+  \label{eq:status-leptonic-angle}
+\end{equation}
+where the two-loop Standard Model prediction \cite{DubovykEtAl2019} is
+\(0.23153\pm0.00006\) for the same inputs. The PDG 2026 listing gives
+\(0.23148\pm0.00012\) \cite{PDGListings2026}, and the LEP and SLD combination
+\(0.23153\pm0.00016\) \cite{LEPSLD2006}. These two values lie
+\(0.4\sigma\) and \(0.6\sigma\) above Eq.~\eqref{eq:status-leptonic-angle}. The
+Standard Model value differs from the same two values by \(0.4\sigma\) and less
+than \(0.1\sigma\). The listing limits the tower term to
+\(d<1.3\times10^{-3}\) at 95\% confidence.
+
+\emph{Higgs coupling.}  Equation~\eqref{eq:status-leptonic-angle} and the
+comparison of \(\Delta\bar r\) use Standard Model loops, and therefore a
+Higgs coupling \(\kappa_W\simeq1\) to the W pair. The doublet--quartet chain
+with canonical scalars, bifundamental weak links and no scalar at the boundary
+site has \(\kappa_W\le0.537\), Eq.~\eqref{eq:appendix-chain-kappa}. With the same
+links, any interior content of isospin up to \(5/2\) has
+\(\kappa_W\le0.873\). At tree level the measured average \(1.023\pm0.026\)
+\cite{PDGListings2026} excludes both, if the 125 GeV boson is a scalar of the
+chain. In the doublet--quartet chain, \(\kappa_W\ge0.971\), two standard
+deviations below the average, requires a boundary doublet that carries at least
+\(0.92\) of \(M_W^2\). With \(J=3/4,2\) kept on the interior sites, the W mass
+then lies within \(1.8\) MeV of the Standard Model value. Three completions keep
+the de Vries mass within \(0.5\) MeV and allow the measured coupling: weak links in \((3/2,3/2)\), a
+boundary septet \((3,2)\) that carries \(0.042\) of \(M_W^2\), and one modulus of
+all vacuum values with decay constant \(F\simeq v\). The registered numbers
+apply to a source of this kind. Its scalar potential is an open requirement of
+the construction.
+
+\emph{Parameter count.}  The chain exchanges the custodial relation
+\(M_W^2=c_\theta^2M_Z^2\) for the de Vries relation and keeps the number of
+free inputs of the Standard Model. A source with both relations saves one
+parameter. It has to fix \(g'^2/g^2\) through
+Eq.~\eqref{eq:appendix-coupling-ratio} and to add a correction equivalent to
+\(T=0.038\pm0.011\) to the Standard Model loops. Imposed on the Standard Model
+with its loops, the de Vries relation fixes the top mass at
+\(175.4\pm0.8\) GeV, \(3.5\sigma\) from the measured
+\(172.60\pm0.27\) GeV. This restates the W-mass comparison above.
 
 \emph{Absolute matching condition.}  At \(\zeta=1\) the tree values are
 \(\alpha_{\rm tree}/\alpha(0)=1.012917\) and \(G_{F,\rm tree}/G_F=0.977504\).

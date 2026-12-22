@@ -157,6 +157,30 @@ def test_doublets_break_the_custodial_relation():
     assert all(np.diff(ratios) > 0) and isclose(ratios[0], c2 ** -0.5, rel_tol=1e-4) and ratios[-1] < 1 / c2
 
 
+def test_decoupled_interior_factorises():
+    """M_Z^2/(g^2 + g'^2) depends on the interior only, for independent link scales of the two factors."""
+    rng = np.random.default_rng(2)
+    n = 30
+    for _ in range(6):
+        links, m0 = 10 ** rng.uniform(-0.5, 0.5, 2), 10 ** rng.uniform(-0.3, 0.7)
+        k, b = np.zeros((2 * n, 2 * n)), np.zeros((2 * n, 2))
+        for a, v in enumerate(links ** 2):
+            for i in range(n):
+                k[2 * i + a, 2 * i + a] += v * (2 if i + 1 < n else 1)
+                if i + 1 < n:
+                    k[2 * i + a, 2 * i + 2 + a] -= v
+                    k[2 * i + 2 + a, 2 * i + a] -= v
+            b[a, a] = v
+        for i in range(n):
+            k[2 * i:2 * i + 2, 2 * i:2 * i + 2] += m0 ** 2 * np.array([[1, -1], [-1, 1]])
+        s = np.diag(links ** 2) - b.T @ np.linalg.solve(k, b)
+        vn2 = 1 / np.sum(links ** -2.0)
+        for _ in range(2):
+            g = np.diag(rng.uniform(0.2, 1.5, 2))
+            photon, z = np.linalg.eigvalsh(g @ s @ g)
+            assert abs(photon) < 1e-10 and isclose(z, np.trace(g @ g) * vn2 * f(m0 ** 2 / vn2), rel_tol=1e-9)
+
+
 def test_compensating_vacuum_and_top_mass():
     from calculations.site_zero_angle import compensating_rho, top_mass_from_relation
     for c2, J in ((0.7, 0.1), (0.9, 3.0), (0.5, 40.0), (f(J_W) / f(J_Z), J_Z)):

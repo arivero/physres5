@@ -134,7 +134,7 @@ Count the free inputs of the vector sector at tree level, with leptons at site z
 | chain, $J_W=3/4$ and $J_Z=2$ | A, C | three |
 | A, B and C together | A, B, C | two |
 
-The two Casimir values exchange B for C. The doublet and quartet chain has as many free inputs as the Standard Model, and saves no parameter even if a vacuum principle fixes its shifts. One parameter is saved when A, B and C hold together. Then
+The third row also uses the link condition $v_Lg=v_Yg'$ of the source model. The two Casimir values exchange B for C. The doublet and quartet chain has as many free inputs as the Standard Model, and saves no parameter even if a vacuum principle fixes its shifts and its link condition. The count is made at tree level. Without B no symmetry protects the mass ratio, and its loop corrections need a further renormalized input. One parameter is saved when A, B and C hold together. Then
 
 $$
  \frac{g'^2}{g^2}=\frac1{C_\ast}-1=0.28717,\qquad G_FM_Z^2=\frac{\pi\alpha}{\sqrt2\thinspace C_\ast(1-C_\ast)}
@@ -142,13 +142,13 @@ $$
 
 at tree level.
 
-**Proposition (doublets break B).** Take any positive chain of this type whose VEVs all belong to weak doublets. Then $M_W^2\ge c_\theta^2M_Z^2$, with equality only if $J_{Z,i}=\lambda K_i$ at every site, site zero included.
+**Proposition (doublets break B).** Take any positive chain of this type whose VEVs all belong to weak doublets, or to other multiplets with $T(T+1)=3Y^2$. Then $M_W^2\ge c_\theta^2M_Z^2$, with equality if and only if $J_{Z,i}=\lambda K_i$ at every site, site zero included.
 
-*Proof.* Doublets give $J_{W,i}=c_\theta^2J_{Z,i}$. Let $z(t)$ be the light eigenvalue with shifts $tJ_{Z,i}$. It is the minimum over $a$, normalized by $\sum_iK_ia_i^2=1$, of the link energy plus $t\sum_iJ_{Z,i}a_i^2$. A minimum of functions affine in $t$ is concave, and $z(0)=0$, so $z(c_\theta^2)\ge c_\theta^2z(1)$. Equality makes $z$ linear on $[0,1]$. The affine function of the minimizer at $t=c_\theta^2$ then coincides with $z$ on this interval and vanishes at $t=0$. Its link energy is zero, the minimizer is constant along the chain, and the eigenvalue equation at $t=1$ reads $J_{Z,i}=z(1)K_i$.
+*Proof.* These multiplets give $J_{W,i}=c_\theta^2J_{Z,i}$. Let $z(t)$ be the light eigenvalue with shifts $tJ_{Z,i}$. It is the minimum over $a$, normalized by $\sum_iK_ia_i^2=1$, of the link energy plus $t\sum_iJ_{Z,i}a_i^2$. A minimum of functions affine in $t$ is concave, and $z(0)=0$, so $z(c_\theta^2)\ge c_\theta^2z(1)$. Equality makes $z$ linear on $[0,1]$. The affine function of the minimizer at $t=c_\theta^2$ then coincides with $z$ on this interval and vanishes at $t=0$. Its link energy is zero, the minimizer is constant along the chain, and the eigenvalue equation at $t=1$ reads $J_{Z,i}=z(1)K_i$. Conversely, for such shifts the constant mode is the lightest one for both bosons.
 
 A chain with doublets on interior sites and none on site zero therefore violates B strictly.
 
-**Infinite chain.** From $J=x^2/(1-x)$ with $x=x_+(J)$ follows $d\ln x_+/d\ln J=(1-x)/(2-x)$, which decreases from $1/2$ to $0$. For doublets the ratio $M_W^2/(c_\theta^2M_Z^2)$ then increases from $1/c_\theta$ at small $J_Z$ to $1/c_\theta^2$ at large $J_Z$. In the limit of small $J_Z$ the square-root onset of $x_+$ violates B by the factor $1/c_\theta$. For a general vacuum B holds exactly when
+**Infinite chain.** From $J=x^2/(1-x)$ with $x=x_+(J)$ follows $d\ln x_+/d\ln J=(1-x)/(2-x)$, which decreases from $1/2$ to $0$. For doublets the ratio $M_W^2/(c_\theta^2M_Z^2)$ then increases from $1/c_\theta$ at small $J_Z$ to $1/c_\theta^2$ at large $J_Z$. In the limit of small $J_Z$, taken after $N\to\infty$, the square-root onset of $x_+$ violates B by the factor $1/c_\theta$. For a general vacuum B holds exactly when
 
 $$
  \rho_H=\frac{c_\theta^2\thinspace(1-x_Z)}{1-c_\theta^2x_Z},\qquad x_Z=x_+(J_Z).
@@ -156,11 +156,29 @@ $$
 
 This is smaller than $c_\theta^2$ for every $J_Z\gt0$. At $J_Z=2$ and $c_\theta^2=C_\ast$ it is the value $r_\ast=3/(8C_\ast)$ found above. In this chain B results from a compensation: the concavity of $x_+$ raises $M_W$, and a vacuum that violates custodial symmetry lowers $M_W$. The compensation tunes one VEV ratio, and no symmetry of the chain protects it.
 
-**Where a saving can come from.** With a decoupled tower the two light masses are the low-energy data of the interior. The couplings $g$ and $g'$ belong to site zero. Relations A, B and C together fix $g'/g$, so a decoupled interior cannot supply them. Two sources are left: a structure at site zero that fixes $g'/g$, or gauge kinetic terms generated in the interior, where $1/g^2$ and $1/g'^2$ become sums over sites or integrals over an internal space. In both cases a custodial symmetry of the interior has to protect B. That role of a custodial symmetry is known from interval models ([Csáki, Hubisz and Meade](https://arxiv.org/abs/hep-ph/0510275), Sec. 3.3, after Agashe, Delgado, May and Sundrum); the proposition and the closed forms of this section are derived here for the positive chain.
+**No-go for a decoupled interior.** Send the interior kinetic weights to zero, with arbitrary positive link scales for the two gauge factors and arbitrary interior VEVs. The interior fields then have no kinetic term. In the variables $gW$ and $g'B$ their energy contains no gauge coupling. A boundary configuration with $gW^3=g'B$ extends to the interior at no cost, which is the photon. Eliminating the interior gives
 
-Relation C holds between pole masses. The running angle of the Standard Model has its minimum, $0.231$, near the W mass; the running couplings therefore reach $1-C_\ast=0.2231$ at no scale.
+$$
+ M_W^2=g^2\thinspace\Sigma_W,\qquad M_Z^2=(g^2+g'^2)\thinspace\Sigma_Z,\qquad \frac{M_W^2}{M_Z^2}=c_\theta^2\thinspace\frac{\Sigma_W}{\Sigma_Z},
+$$
 
-**In the Standard Model with its loops** relation C would fix one more input. Solved for the top mass it gives $m_t=175.4\pm0.8$ GeV, against the measured $172.60\pm0.27$ GeV. This is the comparison of the two W masses in another variable, with the same $3.5$ standard deviations. A source that realizes A, B and C at tree level has to add a correction equivalent to $T=0.038\pm0.011$.
+where $\Sigma_W$ and $\Sigma_Z$ depend on the interior VEVs and on neither gauge coupling. For uniform link scales $v_L,v_Y$ and site terms $m_W^2|W|^2$, $m_0^2(W^3-B)^2$ on the infinite chain,
+
+$$
+ \frac{\Sigma_W}{\Sigma_Z}=\left(1+\frac{v_L^2}{v_Y^2}\right)\frac{x_+(m_W^2/v_L^2)}{x_+(m_0^2/v_N^2)},\qquad \frac1{v_N^2}=\frac1{v_L^2}+\frac1{v_Y^2}.
+$$
+
+Two consequences follow. If B holds, $\Sigma_W=\Sigma_Z$, and the interior with its function $x_+$ and its Casimir values drops out of the tree-level vector sector. The mass ratio of the chain above rests on the condition $v_Lg=v_Yg'$, which ties a ratio of interior link scales to the couplings of site zero.
+
+**Rationality.** With A, B and C together, C states that $\tan^2\theta=1/C_\ast-1$ for the couplings at site zero. This number is irrational, since $8C_\ast$ is. Embedding in a simple group, equal sums over sites, current-algebra levels and induced kinetic terms with a common cutoff all give a rational $\tan^2\theta$ at leading order. None of them is an exact tree-level origin of C.
+
+**Where a saving can come from.** The couplings $g$ and $g'$ belong to site zero. Relations A, B and C together fix $g'/g$, so a decoupled interior cannot supply them. Two sources are left: a structure at site zero that fixes $g'/g$, or gauge kinetic terms generated in the interior, where $1/g^2$ and $1/g'^2$ become sums over sites or integrals over an internal space. In both cases a custodial symmetry of the interior has to protect B. That role of a custodial symmetry is known from interval models ([Csáki, Hubisz and Meade](https://arxiv.org/abs/hep-ph/0510275), Sec. 3.3, after Agashe, Delgado, May and Sundrum); the proposition and the closed forms of this section are derived here for the positive chain.
+
+Relation C holds between pole masses. The $\overline{\rm MS}$ angle of the Standard Model has its minimum, $0.231$, near the W mass; the running couplings therefore reach $1-C_\ast=0.2231$ at no scale. The difference of the two numbers comes from the top-quark loop. A relation that is exact for pole masses has to involve the top Yukawa coupling.
+
+**In the Standard Model with its loops** relation C would fix one more input. Solved for the top mass it gives $m_t=175.4\pm0.8$ GeV, against the direct measurement $172.60\pm0.27$ GeV. This is the comparison of the two W masses in another variable, with the same $3.5$ standard deviations. A source that realizes A, B and C at tree level has to add a correction equivalent to $T=0.038\pm0.011$ at $S=U=0$.
+
+The factorized form of the no-go and the rationality argument were suggested by a model reviewer (Claude Fable 5.2) and checked here.
 
 ## Mass of the charge-three scalar
 

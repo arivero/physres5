@@ -411,8 +411,8 @@ coupling.
 \emph{Parameter count.}  At tree level the Standard Model imposes two
 relations on \(\alpha\), \(G_F\), \(M_Z\), \(M_W\) and \(s_\theta^2\):
 Eq.~\eqref{eq:appendix-chain-angle} with \(d=0\) and the custodial relation
-\(M_W^2=c_\theta^2M_Z^2\). The chain with the assigned shifts obeys the first
-relation and \(M_W^2=C_*M_Z^2\). The Standard Model and this chain each have
+\(M_W^2=c_\theta^2M_Z^2\). The chain with the assigned shifts and the
+link condition above obeys the first relation and \(M_W^2=C_*M_Z^2\). The Standard Model and this chain each have
 three free inputs. One parameter is saved when the three relations hold together, which requires
 \begin{equation}
  \frac{g'^2}{g^2}=\frac{1}{C_*}-1=0.28717 .
@@ -422,7 +422,7 @@ Interior doublets violate the custodial relation. They give
 \(J_{W,i}=c_\theta^2J_{Z,i}\), and the light eigenvalue is a concave function of
 a common factor \(t\) of the shifts that vanishes at \(t=0\). Hence
 \(M_W^2\ge c_\theta^2M_Z^2\), with equality only for \(J_{Z,i}=\lambda K_i\) at
-every site, the boundary site included. On the infinite chain
+every site, the boundary site included; the converse also holds. On the infinite chain
 \(d\ln x_+/d\ln J=(1-x_+)/(2-x_+)\), and doublets give a ratio
 \(M_W^2/(c_\theta^2M_Z^2)\) between \(1/c_\theta\) and \(1/c_\theta^2\). For a
 general vacuum the custodial relation holds exactly when
@@ -434,8 +434,24 @@ general vacuum the custodial relation holds exactly when
 which is \(r_*\) at \(J_Z=2\) and \(c_\theta^2=C_*\). The doublet--quartet
 vacuum meets this condition with one tuned ratio of vacuum values. A custodial
 symmetry of the interior is the known protection
-\cite{CsakiHubiszMeade2005}. The couplings \(g\) and \(g'\) belong to the
-boundary site. A source of Eq.~\eqref{eq:appendix-coupling-ratio} must therefore
+\cite{CsakiHubiszMeade2005}. 
+
+\emph{No-go for a decoupled interior.}  With vanishing interior kinetic
+weights the interior fields are auxiliary. In the variables \(gW\) and \(g'B\)
+their energy contains no gauge coupling, for any link scales and vacuum values.
+Eliminating them gives
+\begin{equation}
+ M_W^2=g^2\Sigma_W,\qquad M_Z^2=(g^2+g'^2)\Sigma_Z,
+ \label{eq:appendix-factorization}
+\end{equation}
+with \(\Sigma_W\) and \(\Sigma_Z\) independent of \(g\) and \(g'\). If the
+custodial relation holds, \(\Sigma_W=\Sigma_Z\), and the interior with its
+function \(x_+\) drops out of the tree-level vector sector.
+Equation~\eqref{eq:appendix-coupling-ratio} is then a statement about the
+couplings of the boundary site. Its right-hand side is irrational, while
+embedding in a simple group, equal sums over sites and induced kinetic terms
+with a common cutoff give rational values at leading order. The couplings
+\(g\) and \(g'\) belong to the boundary site. A source of Eq.~\eqref{eq:appendix-coupling-ratio} must therefore
 act on that site or generate gauge kinetic terms in the interior.
 
 Four items remain open: dynamical selection of the vacuum inputs; a source for

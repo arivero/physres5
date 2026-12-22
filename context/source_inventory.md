@@ -530,3 +530,15 @@ paragraphs of `app:target-gauge-chain-higgs`, and the last three sections of
   charge three above \(820\) GeV. Giarnetti et al., arXiv:2312.13356, Table 8 and
   Eq. (4.5) — doubly charged quartet component above \(260\) GeV in the WW mode,
   and the three-W width of the charge-three scalar (both read in the arXiv PDF).
+- Dubovyk, Freitas, Gluza and Usovitsch, Phys. Rev. Lett. 137, 241804 (2026),
+  arXiv:2603.06571, Eq. (20) — \(+3.14\) MeV for \(M_W\) at order
+  \(\alpha^2\alpha_s\) (read in the arXiv PDF). Hally, Logan and Pilkington,
+  arXiv:1202.5073, Eq. (18) — partial wave of a scalar multiplet into gauge
+  bosons (read in the arXiv PDF).
+- Kanemura, Kikuchi and Yagyu, arXiv:1301.7303, Eq. (7); Abe, Chen and He,
+  arXiv:1207.4103, Eqs. (2.35)–(2.36); Csaki et al., hep-ph/0305237;
+  Cacciapaglia et al., hep-ph/0611358; Gunion, Haber and Wudka, Phys. Rev. D 43,
+  904 (1991), through arXiv:1401.0070 — reduced couplings of scalars to the W
+  pair and the sum rule (read by the literature agent).
+- The PDG value \(\kappa_V=1.023(26)\) averages ATLAS, arXiv:2207.00092, and
+  CMS, arXiv:2206.09466, both without decays beyond the Standard Model.

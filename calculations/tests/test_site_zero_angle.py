@@ -118,3 +118,15 @@ def test_lower_bound_needs_its_hypothesis():
             assert d >= -1e-12
     assert checked > 200
 
+
+def test_quartet_unitarity_and_mixed_term():
+    from calculations.site_zero_angle import MW_MIXED, quartet_unitarity_coupling, top_mass_from_relation
+    from calculations.ew_scale_tie import PDG2026, devries_mw, sm_reference
+    cap = quartet_unitarity_coupling()
+    assert abs(cap - 2.902) < 1e-3
+    g2 = 4 * 2 ** 0.5 * PDG2026.GF * PDG2026.MW ** 2
+    assert g2 * (8 ** 2 - 1) * 8 ** 0.5 < cap * 30 < g2 * (9 ** 2 - 1) * 3      # the published limit T <= 7/2
+    shifts = [tower_term(0.75, n, g2 / cap) for n in (1, 2, 4, 8)]
+    assert shifts[0] > 0.08 and all(b > a for a, b in zip(shifts, shifts[1:]))
+    assert abs(1e3 * (devries_mw(PDG2026) - sm_reference(PDG2026)[0] - MW_MIXED) - 13.7) < 0.1
+    assert abs(top_mass_from_relation(PDG2026, MW_MIXED) - 174.9) < 0.1

@@ -41,6 +41,7 @@ from calculations.positive_chain import J_W, J_Z, F_closed, f, light_pole, spect
 SM_NAMES = ["mt", "mH", "alphas", "dalpha_had", "MZ"]
 S2EFF_TH = 4.3e-5                                # missing orders, arXiv:1906.08815, Table 8
 MW_TH = 0.004                                    # GeV, missing orders, hep-ph/0311148
+MW_MIXED = 0.00314                               # GeV, O(alpha^2 alpha_s) term, arXiv:2603.06571, Eq. (20)
 S2EFF_LISTING = (0.23148, 0.00012)               # PDG 2026 listing
 S2EFF_LEP_SLD = (0.23153, 0.00016)               # Z-pole combination of LEP and SLD
 
@@ -108,9 +109,14 @@ def compensating_rho(c2: float, J: float) -> float:
     return c2 * (1 - x) / (1 - c2 * x)
 
 
-def top_mass_from_relation(p: Inputs) -> float:
-    """Top mass for which the Standard Model W mass equals that of the de Vries ratio."""
-    return brentq(lambda m: sm_reference(replace(p, mt=m))[0] - devries_mw(p), 150.0, 200.0)
+def top_mass_from_relation(p: Inputs, extra: float = 0.0) -> float:
+    """Top mass for which the Standard Model W mass (plus `extra`, GeV) equals that of the de Vries ratio."""
+    return brentq(lambda m: sm_reference(replace(p, mt=m))[0] + extra - devries_mw(p), 150.0, 200.0)
+
+
+def quartet_unitarity_coupling() -> float:
+    """Largest g^2 for a complex weak quartet, g^2 (n^2 - 1) sqrt(n) <= 16 pi sqrt(3) (arXiv:1202.5073)."""
+    return 16 * pi * sqrt(3) / ((4 ** 2 - 1) * sqrt(4))
 
 
 def lightest_tower_mass(N, eps, mu):
@@ -206,6 +212,21 @@ def main() -> None:
     err = sqrt(par ** 2 + (dmw / slope) ** 2)
     print(f"   top mass fixed by the relation in the Standard Model: {top:.2f} +- {err:.2f} GeV, "
           f"measured {p.mt} +- {p.mt_err} ({(top - p.mt) / sqrt(err ** 2 + p.mt_err ** 2):.1f} sigma)")
+
+    print("6. Mixed electroweak-QCD term O(alpha^2 alpha_s), absent from the fit formula")
+    sep = devries_mw(p) - sm_reference(p)[0] - MW_MIXED
+    par_mw = propagate(lambda q: devries_mw(q) - sm_reference(q)[0], p, SM_NAMES + ["GZ"])[1]
+    left = sqrt(MW_TH ** 2 - 0.003 ** 2)
+    print(f"   Standard Model W mass {sm_reference(p)[0] + MW_MIXED:.4f} GeV; separation {1e3 * sep:.1f} MeV, error "
+          f"{1e3 * sqrt(par_mw ** 2 + MW_TH ** 2 + 0.0005 ** 2):.1f} MeV, or {1e3 * sqrt(par_mw ** 2 + left ** 2 + 0.0005 ** 2):.1f} MeV "
+          f"if its 3 MeV estimate is removed; top mass {top_mass_from_relation(p, MW_MIXED):.1f} GeV; "
+          f"T = {2 * sep / devries_mw(p) * (c2 - s2) / (alpha_z * c2):.3f}")
+    print("7. Interior quartet and tree unitarity")
+    cap = quartet_unitarity_coupling()
+    for N in (1, 2, 6):
+        total = N * g2 / cap
+        d = tower_term(J_W, N, total / N)
+        print(f"   N = {N}: site coupling^2 <= {cap:.2f} needs N eps >= {total:.2f}, d = {d:.2f}, angle {dv * (1 + d):.3f}")
 
 
 if __name__ == "__main__":

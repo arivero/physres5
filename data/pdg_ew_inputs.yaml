@@ -8,3 +8,4 @@ MW_from_MZ_and_devries_GeV: 80.3748
 notes:
   - "Values are project seeds from prior draft context. Update from current electroweak source before final manuscript."
   - "Use pole masses for the central comparison; keep Breit-Wigner/on-shell and running quantities separate."
+  - "In spite of the key names, 91.1880 and 80.3692 are PDG masses in the Breit-Wigner convention with a running width. The pole masses are lower by 34 MeV (Z, 91.1539) and 27 MeV (W, 80.3422)."

@@ -638,6 +638,177 @@ scalar sector, a microscopic lepton embedding, other Higgs couplings
 and radiative corrections from all extra states are required for
 an experimental comparison.
 
+\subsection{Charged poles from neutral current data}
+\label{app:neutral-inversion}
+% Status: derived at tree level for common currents and a common site metric.
+% Ideal delocalization is cited. A vacuum selector and loop matching are open.
+
+The two-site current in Eq.~\eqref{eq:two-site-residue} admits two
+independent tests. One measures the sum of the residues of the photon
+replicas. The other reconstructs the charged poles from neutral exchange
+under a specified law for the lepton profile. Both use a common profile
+for the weak and hypercharge currents.
+
+\emph{Residue constraint at fixed angle product.}
+Consider a finite connected chain of positive links with a common
+positive diagonal metric \(K\) and equal hopping, in the coordinates of
+Appendix~\ref{app:finite-pole-test}. Assume the charged mass form
+is positive definite and that the neutral current rotation is the same
+at every site. Put \(D=\sum_i K_i\). A probability vector \(p\) of
+lepton weights gives two canonical vectors
+\begin{equation}
+ a=K^{1/2}{\bf 1}/\sqrt D,\qquad
+ f=\sqrt D K^{-1/2}p,\qquad a^Tf=1 .
+\end{equation}
+Here \(a\) is the photon profile. Write \(H_W\) for the canonical
+charged matrix of squared masses, \(w=M_W^2\) for its least eigenvalue,
+and \(u\) for the corresponding positive unit eigenvector. The inverse
+is strictly positive entrywise by the discrete minimum principle.
+Assume \(u\ne a\), as holds with a positive interior shift and no shift
+at site zero.
+
+Let \(C=wH_W^{-1}\), \(v^2=1/(\sqrt2 G_F)\),
+\(e^2=4\pi\alpha=g^2s_\theta^2/D\). Define the dimensionless product
+\(\mathcal P=4s_\theta^2w/(e^2v^2)\). Tree exchange gives
+\(G_F/\sqrt2=g^2f^TH_W^{-1}f/(8D)\), hence
+\begin{equation}
+ \begin{aligned}
+ \mathcal P&=f^TCf,\\
+ \mathcal R_\gamma&=\sum_{j>0} e_{A_j}^2/e^2
+                   =\|f\|^2-1,\\
+ \mathcal R_\gamma-(\mathcal P-1)
+   &=\sum_{j>0}\left(1-\frac{w}{M_{W_j}^2}\right)
+      |u_j^Tf|^2 .
+ \end{aligned}
+ \label{eq:replica-cost}
+\end{equation}
+The first sum uses completeness of the photon modes and the last
+uses the canonical charged eigenvectors \(u_j\). With
+\(\mathcal P=1\) both sums are strictly positive. A vanishing first
+sum would give \(f=a\), for which \(a^TCa<1\). Ideal delocalization
+\cite{ChivukulaIdeal2005} instead sets \(f=u/(a^Tu)\). It removes
+the heavy charged residues and gives \(\mathcal P=1/(a^Tu)^2>1\).
+
+For fixed \(H_W,K\) the sharp minimum of \(\mathcal R_\gamma\) at
+\(\mathcal P=1\) is \(\|f_t\|^2-1\), where
+\begin{equation}
+ f_t=\frac{(I-tC)^{-1}a}{a^T(I-tC)^{-1}a},\qquad f_t^TCf_t=1 .
+ \label{eq:resolvent-profile}
+\end{equation}
+There is a unique \(0<t<1\). The vector \(f_t\) minimizes
+\(\|f\|^2-t f^TCf\) subject to \(a^Tf=1\), and its entries are
+positive by the geometric series. Comparing the strict minima for
+two values of \(t\) shows that the product increases strictly.
+A common minimizer would satisfy \(Cf\propto a\) and \(f\propto a\),
+contradicting \(u\ne a\) since \(a\) is positive. At \(t=0\) the
+profile is \(a\). As \(t\to1\) the simple top eigenvalue of \(C\)
+gives the ideal profile \(u/(a^Tu)\).
+The minimum principle at the intervening root proves the assertion.
+
+\emph{Two distinct predictions.}
+Take one link and the mass forms of Appendix~\ref{app:finite-pole-test},
+allowing both shifts to vary. Denote the squared masses by
+\(A=M_{A'}^2,\ Z=M_Z^2,\ Z'=M_{Z'}^2\), with \(0<Z<A<Z'\).
+The charged pole \(w\) and the angle are withheld. The trace and
+determinant of the neutral massive block give
+\begin{equation}
+ \mu^2=\frac{ZZ'}{Z+Z'-A},\quad
+ \varepsilon=\frac{\mu^2}{A-\mu^2},\quad
+ J_Z=\frac{\varepsilon ZZ'}{\mu^4}.
+\end{equation}
+In fact its trace is \(A+\mu^2J_Z/\varepsilon\) and its determinant
+is \(\mu^4J_Z/\varepsilon\). Interlacing ensures \(Z<\mu^2<A\).
+These neutral data require resolved poles. A pole orthogonal to the
+lepton profile would require a separate current to determine its mass.
+Take \(p=(1-\tau,\tau)\), and let
+\(\xi=|e_{A'}/e|\) be the square root of the relative electromagnetic
+residue. On the branch \(0<\tau<\varepsilon/(1+\varepsilon)\),
+\(1+\sqrt\varepsilon\,\xi=(1+\varepsilon)(1-\tau)\).
+Both profile laws below lie on this branch for positive interior
+shift.
+
+Write \(z=w/\mu^2\), \(r=w/A\), \(b=\sqrt\varepsilon\,\xi\).
+The charged secular equation gives
+\(J_W=\varepsilon z+z/(1-z)\). Inserting this expression in the
+zero-momentum response gives
+\begin{equation}
+ \mathcal P-1=\frac{z}{1+\varepsilon}
+      \left[(1+b)^2-\frac1{1-r}\right].
+ \label{eq:residue-product}
+\end{equation}
+Ideal delocalization has \(p\propto (1,\varepsilon(1-z))\).
+It follows that the same neutral data give
+\begin{equation}
+ \begin{aligned}
+ r_{\rm ideal}&=1-(1+b)^{-1},\\
+ r_{\mathcal P=1}&=1-(1+b)^{-2}
+                 =2r_{\rm ideal}-r_{\rm ideal}^2 .
+ \end{aligned}
+ \label{eq:neutral-reconstruction}
+\end{equation}
+The second value exceeds the first for every \(b>0\). Thus a test
+of \(w=C_* Z\) with both \(w\) and the angle withheld requires
+\begin{equation}
+ b=\left(1-C_* Z/A\right)^{-\nu}-1,\qquad
+ \nu=\begin{cases}
+  1 & \text{ideal},\\
+  1/2 & \mathcal P=1 .
+ \end{cases}
+ \label{eq:replica-prediction}
+\end{equation}
+In either case the other charged pole and tree angle satisfy
+\begin{equation}
+ M_{W'}^2=\mu^2\frac{A-w}{\mu^2-w},\qquad
+ s_\theta^2=\frac{e^2v^2}{4w}\mathcal P .
+\end{equation}
+Use \(\mathcal P=1+\xi^2\) for the ideal choice. The chosen lepton
+current then has zero residue at the heavy charged pole, so another
+probe is required.
+Each reconstruction requires \(0<w<\mu^2\), \(0<s_\theta^2<1\)
+and an admissible scalar vacuum. In particular the doublet and
+quartet require \(1/3<J_W/(c_\theta^2J_Z)<1\) for both expectation
+values to be nonzero.
+
+\emph{Lepton realization and remaining freedom.}
+Both profiles can be realized before the small charged lepton Yukawa
+couplings are turned on. For each chiral Standard Model generation
+at site zero add a vectorlike lepton doublet at site one. With
+canonical lepton kinetic terms take the mass term
+\begin{equation}
+ -M_L\overline L_{1R}(L_{1L}-b_L U L_{0L})+\mathrm{h.c.},
+ \qquad b_L=\sqrt{\tau/(1-\tau)} .
+\end{equation}
+The dimensionless link operator \(U\) maps the representations from
+zero to one and has unit vacuum value. For the \((3/2,3/2)\) weak
+link, view the normalized link as a map between spin-\(3/2\) spaces.
+Its tensor cube between identical isometric inclusions of a doublet
+gives the required weak factor. Such an inclusion couples the first
+two spins to one and the third to total spin \(1/2\). The identity
+vacuum maps to the identity. Multiply by the appropriate power of
+the normalized Abelian link, choosing primitive charge \(1/6\) and
+orienting the link for hypercharge \(-1/2\). The right-handed charged
+singlet uses the analogous opposite-chirality mass term, no weak
+factor and hypercharge \(-1\). Choosing the same mixing ratio gives
+the two light chiral modes the common probabilities \(1-\tau,\tau\).
+The doublet partner has mass \(M_L\sqrt{1+b_L^2}\). The added matter
+is vectorlike at its site. This local effective realization assumes
+higher-dimensional interactions and aligned lepton mixings.
+
+At fixed \(\alpha,G_F,Z,A,Z',\xi\) the general model still permits
+varying \(w\) throughout an open interval about an admissible
+interior point. This compares different actions, each with a common
+radial vacuum ray. Use Eq.~\eqref{eq:residue-product} for \(\mathcal P\),
+the displayed angle equation for the gauge couplings and the
+secular equation for \(J_W\). Adjust the two scalar vacuum values
+and link scales to keep \(J_Z\) and the common link stiffness fixed.
+The strict vacuum inequalities persist locally. Thus
+Eq.~\eqref{eq:neutral-reconstruction} tests two additional profile
+laws. Neither follows from charge universality. The extra neutral
+inputs and the common mixing assumption leave the assignment of the
+two Casimirs and a reduction of the Standard Model input count open.
+Radiative tests require the heavy lepton, scalar and vector
+contributions to the same charged and neutral amplitudes.
+
 \subsection{Partner branch and scalar data}
 \label{app:target-negative-branch}
 \label{app:target-alpha-endpoint}

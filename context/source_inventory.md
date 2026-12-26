@@ -542,3 +542,10 @@ paragraphs of `app:target-gauge-chain-higgs`, and the last three sections of
   pair and the sum rule (read by the literature agent).
 - The PDG value \(\kappa_V=1.023(26)\) averages ATLAS, arXiv:2207.00092, and
   CMS, arXiv:2206.09466, both without decays beyond the Standard Model.
+
+## Radial alignment and charged thresholds, issue 8, 26 December 2026
+
+Agent-read transcriptions from the rendered equation pages, checked by OpenAI Codex Sol.
+
+- [Hally, Logan and Pilkington, pp. 5–7](https://arxiv.org/pdf/1202.5073v2#page=5), Eqs. (13), (18), (20)–(21), (28)–(30). In units of \(16\pi a_0\) the weak and Abelian complex-multiplet singlet amplitudes are \(g^2(n^2-1)\sqrt n/(2\sqrt3)\) and \(g'^2 Y_{\rm HLP}^2\sqrt n/2\), with \(Y_{\rm HLP}=2Y\). The real weak representation contributes a factor \(1/\sqrt2\). Appendix D projects the replicated gauge groups and uses their pair-state overlaps.
+- [Djouadi I, p. 89](https://arxiv.org/pdf/hep-ph/0503172v2#page=89), Eqs. (2.45)–(2.47), and [Djouadi II, p. 92](https://arxiv.org/pdf/hep-ph/0503173v2#page=92), Eqs. (2.23), (2.25). For \(t=m_h^2/(4m^2)\le1\), \(f=\arcsin^2\sqrt t\), \(A_0=(f-t)/t^2\), \(A_1=-[2t^2+3t+3(2t-1)f]/t^2\). The spin-one expression includes the gauge completion. Appendix D derives the trilinears and the squared charge sum of the radial model.

@@ -15,7 +15,6 @@ REQUIRED = [
     "manuscript/references.bib",
     "calculations/devries_spectrum.py",
     "context/source_inventory.md",
-    "codex_tasks/T00_bootstrap_repo.md",
 ]
 
 
@@ -27,19 +26,30 @@ def main() -> int:
             print(f" - {p}")
         return 1
 
-    main_tex = (ROOT / "manuscript/main.tex").read_text(encoding="utf-8")
-    bib = (ROOT / "manuscript/references.bib").read_text(encoding="utf-8")
-    keys = set(re.findall(r"@[A-Za-z]+\{([^,]+),", bib))
-    cited = set()
-    for block in re.findall(r"\\cite\{([^}]+)\}", main_tex):
-        cited.update(k.strip() for k in block.split(","))
-    missing_keys = sorted(cited - keys)
-    if missing_keys:
-        print("Cited keys missing from references.bib:")
-        for k in missing_keys:
-            print(f" - {k}")
+    # The manuscript puts its citations and manual bibliography in inputs.
+    folder = ROOT / "manuscript"
+
+    def source(name: str | Path) -> str:
+        text = (folder / name).read_text(encoding="utf-8")
+        return re.sub(r"(?<!\\)%.*", "", text)
+
+    main_tex = source("main.tex")
+    inputs = re.findall(r"\\input\{([^}]+)\}", main_tex)
+    text = "\n".join([main_tex, *(source(Path(name).with_suffix(".tex")) for name in inputs)])
+    cited = {key.strip() for group in re.findall(r"\\cite\{([^}]+)\}", text)
+             for key in group.split(",")}
+    if not cited:
+        print("No manuscript citations found. Check the input list.")
         return 1
-    print("Project sanity check passed.")
+    for name, keys in (
+        ("references.bib", re.findall(r"@[A-Za-z]+\{([^,]+),", source("references.bib"))),
+        ("manual bibliography", re.findall(r"\\bibitem\{([^}]+)\}", text)),
+    ):
+        missing_keys = cited.difference(keys)
+        if missing_keys:
+            print(f"Cited keys missing from {name}: {', '.join(sorted(missing_keys))}")
+            return 1
+    print(f"Project sanity check passed for {len(cited)} citation keys.")
     return 0
 
 

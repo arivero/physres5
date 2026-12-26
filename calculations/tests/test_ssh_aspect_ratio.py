@@ -1,8 +1,6 @@
 """Checks for the aspect-ratio section of notes/positive_finite_chain.md (issue #3)."""
 from math import isclose, sqrt
 
-import numpy as np
-
 from calculations.ssh_aspect_ratio import (
     S2_POLE,
     T_trunc,
@@ -47,8 +45,8 @@ def test_measure_moments_and_edge_mode():
         assert isclose(wt.sum(), 1.0, abs_tol=1e-12)
         assert isclose((wt * w).sum(), 1.0, abs_tol=1e-12)
         assert isclose((wt * w * w).sum(), 1.0 + g, abs_tol=1e-12)
-    w, v = np.linalg.eigh(T_trunc(2.0, 200))
-    assert w[0] < 1e-12 and isclose(v[0, 0] ** 2, 0.5, abs_tol=1e-12)
+        if g == 2.0:
+            assert abs(w[0]) < 1e-12 and isclose(wt[0], 0.5, abs_tol=1e-12)
 
 
 def test_dtn_equals_resolvent_and_finite_slope():

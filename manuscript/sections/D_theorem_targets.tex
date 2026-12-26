@@ -464,6 +464,180 @@ the measured Higgs coupling; a source for
 Eq.~\eqref{eq:appendix-coupling-ratio}; and loop corrections to the tree
 matching.
 
+\subsection{Finite pole ratio and a retuned two-site model}
+\label{app:finite-pole-test}
+% Status: derived at tree level for equal links, a common site metric,
+% and a local effective scalar potential. Radiative matching is open.
+
+Consider a real weak link in \((3/2,3/2)\), with a diagonal
+singlet expectation value, and a separate Abelian link. Choose their
+scales to give the same unit stiffness. Retain the interior doublet and
+quartet, no boundary scalar, a free far end, and take site coordinates with universal couplings before
+canonical normalization, \(t_i=1\), and
+\(K=\operatorname{diag}(1,\varepsilon,\ldots,\varepsilon)\).
+The test allows any gauge-invariant scalar potential with this aligned
+vacuum. For \(N\ge1\) write
+\begin{equation}
+ \begin{gathered}
+ F_N(t)=\min_{a_0=1}\sum_{i=1}^N
+ [(a_i-a_{i-1})^2+t a_i^2],\\
+ z_J=F_N(J-\varepsilon z_J).
+ \end{gathered}
+\end{equation}
+The lowest squared pole mass is \(\mu^2 z_J\). At \(J=0\) the constant
+profile gives the photon. At \(J>0\) the equation has one solution
+with \(t=J-\varepsilon z_J>0\), by monotonicity of
+\(t+\varepsilon F_N(t)\). Differentiation gives
+\begin{equation}
+ \partial_\varepsilon\log z_J=
+ -\frac{F_N'(t)}{1+\varepsilon F_N'(t)},\qquad F_N'(t)=\sum_{i=1}^N a_i^2 .
+ \label{eq:finite-metric-slope}
+\end{equation}
+Since \(F_N\) is strictly concave by the resolvent formula, the
+squared pole ratio \(z_{3/4}/z_2\) decreases strictly with
+\(\varepsilon\). At \(\varepsilon=0\) it is already below
+\(C_*\) since the factor
+\((1-r^{2N})/(1+r^{2N+1})\) in the finite stiffness increases with \(t\), where
+\(r=1-x_+(t)\).
+
+For \(0\le\varepsilon\le1/8\), the charged profile satisfies
+\(a_1=1-F_N(t)\ge1-x_+(3/4)>3/7\). In the neutral sector
+\(t\ge15/8\) since \(z_2<1\). The positive decreasing profile
+satisfies \(t\sum_{i\ge1}a_i=1-a_1\) by summing the field
+equations. Hence \(a_1\le1/(1+t)<1/2\) and
+\(\sum_{i\ge1}a_i^2\le a_1(1-a_1)/t\le1/(1+t)^2\).
+Integrating Eq.~\eqref{eq:finite-metric-slope} from zero
+to \(1/8\) gives the bound at that endpoint. Strict monotonicity of
+the ratio extends it to every larger weight,
+\begin{equation}
+ \frac{z_{3/4}}{z_2}<C_*\,B,\qquad
+ B=\frac{1+(64/529)/8}{1+(9/49)/8}<1,\quad
+ \varepsilon\ge1/8 .
+ \label{eq:finite-ratio-cost}
+\end{equation}
+For the coupling interpretation, assume \(g^2>3/8\) on the
+boundary and a resolved interior quartet in the energy range of the
+tree unitarity test of Ref.~\cite{HallyLoganPilkington2012}.
+The canonically normalized interior coupling is
+\(g/\sqrt\varepsilon\). The single quartet channel then requires
+\(g^2/\varepsilon\le8\pi\sqrt3/15<3\), hence
+\(\varepsilon>1/8\). The pole bound is independent of the lepton
+profile at fixed gauge and vacuum parameters. If fractional changes
+in both squared poles have magnitude at most \(\eta\), satisfying
+the assigned ratio requires \(\eta>(1-B)/(1+B)\). This condition measures
+the correction required of a loop calculation.
+
+\emph{Charged shift fixed by the pole ratio.}  Set \(N=1\),
+\(\varepsilon=1/2\), \(J_Z=2\). Keep the pole ratio as an input and
+allow one common external current profile \(p=(1-\tau,\tau)\) for weak isospin
+and hypercharge. The neutral residue then multiplies both charges by
+the same overlap. Write
+\begin{equation}
+ z_Z=(7-\sqrt{33})/2,\quad z=C_*z_Z,\quad
+ J=\varepsilon z+\frac{z}{1-z}.
+ \label{eq:two-site-retune}
+\end{equation}
+Inverting \(F_1(t)=t/(1+t)\) shows that the required \(J_W=J\)
+exceeds \(3/4\). Set \(\mu^2=M_Z^2/z_Z\). The zero-momentum
+charged response of the two-site stiffness \(A(J)\) is
+\begin{equation}
+ R=p^T A(J)^{-1}p=(1-\tau)^2+1/J,\quad
+ \frac{G_F}{\sqrt2}=\frac{g^2R}{8\mu^2}.
+\end{equation}
+Impose the unshifted product of angle and squared mass. With
+\(e^2=4\pi\alpha\), \(v^2=1/(\sqrt2G_F)\), the solution is
+\begin{equation}
+ \begin{aligned}
+ \tau&=1-\sqrt{\frac{1}{(1+\varepsilon)z}-\frac1J},\\
+ M_W^2&=C_*M_Z^2,\qquad s_\theta^2=\frac{e^2v^2}{4M_W^2},\\
+ g^2&=(1+\varepsilon)e^2/s_\theta^2 .
+ \end{aligned}
+\end{equation}
+At \(\tau=0\), \((1+\varepsilon)zR>1\) by the strict
+minimum principle. At \(\tau=\varepsilon/(1+\varepsilon)\) it is
+below one. Indeed, \(K^{1/2}(1,1)^T/\sqrt{1+\varepsilon}\)
+has a nonzero component on the upper eigenmode of
+\(K^{-1/2}A(J)K^{-1/2}\), whose inverse eigenvalue is below
+\(1/z\). Continuity and strict decrease of \(R\) on this interval
+give the unique real solution there.
+The photon profiles in site coordinates are
+\((1,1)/\sqrt{1+\varepsilon}\) and
+\((\sqrt\varepsilon,-1/\sqrt\varepsilon)/\sqrt{1+\varepsilon}\).
+They have unit \(K\)-norm and eigenvalues zero and
+\(1+1/\varepsilon\). Contracting each with the same \(p\) gives
+\begin{equation}
+ \frac{M_{A'}^2}{M_Z^2}=\frac{3}{z_Z},\qquad
+ \frac{e_{A'}}{e}=
+ \sqrt{\varepsilon}(1-\tau)-\frac{\tau}{\sqrt{\varepsilon}}>0.
+ \label{eq:two-site-residue}
+\end{equation}
+The first component fixes the sign of each profile.
+
+\emph{A scalar eigenstate.}  We construct a local effective
+potential near the prescribed gauge orbit. The construction imposes
+the light scalar mass and alignment and makes no assumption about
+global stability. Fix \(1/5<s_\theta^2<1/4\), the
+range containing the tree input above. The shift ratio
+\(\rho_H=J/(2c_\theta^2)\) lies between \(1/3\) and one, so
+the positive doublet and quartet vacuum values follow as before.
+Let \(\bm d=(v/2)\nabla\log M_W^2\) on canonical neutral real scalar
+coordinates at the vacuum. Besides the radial link mode there is a
+neutral deformation changing the relative magnitudes of its inner
+and outer diagonal entries. For a diagonal expectation value
+proportional to the identity, the charged mass derivative in these
+directions is proportional to \(T_1^2+T_2^2\). Indeed, differentiating
+the link kinetic term on the charged eigenvector gives a factor
+\((a_0-a_1)^2\) times this matrix. Its diagonal values are
+\(3/2,7/2,7/2,3/2\). Both pairs obey the reality condition.
+The squared derivative on this subspace divided by the radial
+contribution is the mean square divided by the squared mean,
+\(29/25\). Thus the link coefficient in the full derivative norm
+is at least \(5(29/25)=29/5\).
+
+With \(a=1-z\) and \(D=1+\varepsilon a^2\), differentiation of
+the normalized eigenvalue gives
+\begin{equation}
+ \|\bm d\|^2\ge\frac{1+\varepsilon}{zD^2}
+ \left[\frac{29}{5}z^4+2c_\theta^2 a^4\right]>1.
+ \label{eq:two-site-gradient}
+\end{equation}
+Here the weak link carries the difference \(z\) and the site
+carries amplitude \(a\). The sum of the two site contributions
+uses \(v_2^2+9v_4^2=4\mu^2c_\theta^2J_Z/g^2\) and
+\(g^2v^2/(4\mu^2)=(1+\varepsilon)z\). The strict inequality
+follows by \(487/1000<z<489/1000\) and \(c_\theta^2>3/4\).
+
+Let \(b_Y\) be the unit radial displacement of the Abelian link,
+orthogonal to \(\bm d\). Choose the neutral unit direction
+\begin{equation}
+ n=\frac{\bm d}{\|\bm d\|^2}+\sqrt{1-\|\bm d\|^{-2}}\,b_Y .
+\end{equation}
+In a tube around the vacuum gauge orbit write \(\xi\) for the normal
+displacement in a frame at the chosen vacuum. A local effective
+potential is
+\begin{equation}
+ V=\tfrac12 m_h^2(n\cdot\xi)^2+
+ \tfrac12 M_S^2[\|\xi\|^2-(n\cdot\xi)^2],\quad M_S>m_h .
+\end{equation}
+The stabilizer fixes both vectors defining \(n\), so the formula is
+independent of the frame. The orbit is stationary and the transverse
+Hessian has eigenvalues \(m_h^2\) along \(n\) and
+\(M_S^2\) on its normal-space complement. The state along \(n\)
+has mass \(m_h=125\)
+GeV by input and coupling \(\kappa_W=\bm d\cdot n=1\).
+This potential specifies a local effective theory. The alignment,
+current profile and charged shift were chosen independently. The
+additional pole in Eq.~\eqref{eq:two-site-residue} remains at finite
+mass. Decoupling by sending \(\varepsilon\) to zero would make
+\(g^2/\varepsilon\) diverge at fixed electromagnetic charge.
+At fixed \(\alpha,G_F,M_Z\), the angle product and mass ratio
+fix \(\tau\) and \(J\), respectively. These choices leave no reduction in the input count.
+For \(e^2<1/10\) the example gives \(g^2/\varepsilon<3/2\),
+within the single quartet bound. Perturbative control of the full
+scalar sector, a microscopic lepton embedding, other Higgs couplings
+and radiative corrections from all extra states are required for
+an experimental comparison.
+
 \subsection{Partner branch and scalar data}
 \label{app:target-negative-branch}
 \label{app:target-alpha-endpoint}

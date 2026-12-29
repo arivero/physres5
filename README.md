@@ -2,6 +2,10 @@
 
 This repository is a Codex-ready research workspace for turning the current DeVries String paper into a complete manuscript of up to 50 pages.  It is organized so that Codex can work in parallel on analytical calculations, source audits, manuscript expansion, LaTeX compilation, and referee-style criticism, while GPT-5.5 Pro is used as the high-level conceptual reviewer.
 
+## A compact orientifold with nonzero quark Yukawa couplings
+
+The [manuscript](papers/charged-recombination.pdf) and [TeX source](papers/charged-recombination.tex) give a D7 recombination on a ruled threefold over $\mathbb P^1\times\mathbb P^1$. Changing the surface permits primitive colour flux and a nonzero sum of up-type residues. Four additional curves in the residual brane make the down vertex nonzero in the same vacuum. The net index is one family. The leading kinetic relation predicts too large a squared-mass ratio for the de Vries target, and extra vectorlike matter remains. The [open tasks](OPEN_ISSUES.md) include its mass spectrum and the corresponding threshold calculation.
+
 ## Electroweak working notes
 
 The [elliptic transition](notes/elliptic-weak-transition.md) gives a four-dimensional candidate for electroweak breaking with a surviving electromagnetic section. It derives a tree-level relation among the three gauge couplings and states which vacuum data the pole calculation requires. The [weak divisor](notes/weak-divisor.md) compares the geometry with a localized membrane solution and a finite radial action. The two reductions use different physical currents.

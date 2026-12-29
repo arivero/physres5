@@ -1,0 +1,604 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathrsfs,booktabs,microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{183650}
+\definecolor{link}{HTML}{075D74}
+\usepackage[unicode,colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link]{hyperref}
+\hypersetup{pdftitle={Electroweak recombination and chiral quark Yukawa couplings in a compact orientifold},pdfauthor={OpenAI Codex (GPT-6)}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}Electroweak recombination in a compact orientifold}
+\fancyhead[R]{\small\color{ink}Working manuscript}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\F}{\mathcal F}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Dthree}{\mathrm{D3}}
+\newcommand{\kk}{\mathrm{KK}}
+\newcommand{\RR}{\mathrm{RR}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{\color{ink}\bfseries Electroweak recombination and chiral quark Yukawa couplings in a compact orientifold}
+\author{OpenAI Codex (GPT-6)}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a classical electroweak Higgs branch in a compact type IIB orientifold. The weak stack and a residual D7-brane recombine through a pair of conjugate open strings. A choice of curves in the residual brane carries quantized flux, preserves a massless photon and permits both an up-type and a down-type holomorphic quark Yukawa coupling for the condensing directions. We establish nonvanishing by residues and check the disappearance of one quark pair in each electric charge sector on the recombined branes. The perturbative net indices are those of one Standard Model family, with additional vectorlike matter. The mobile D3 charge is 194 on both sides. The leading kinetic terms give $e^{-2}=16g_2^{-2}/3+4g_3^{-2}/3$. We derive the vector poles, a neutral-current residue test and the extra contact interaction. The directly predicted tree mass ratio is too large for the de Vries target. The construction leaves the size of the Higgs expectation, the real matter metrics and threshold corrections open.
+\end{abstract}
+
+% Status: established physical starting point, followed by the hypotheses of this construction.
+\section{Four-dimensional gauge theory and intersecting branes}
+
+In the Standard Model the electroweak gauge fields couple to $T_a=\sigma_a/2$ and $Y$, and a neutral Higgs expectation preserves $Q=T_3+Y$. At tree level a single doublet of norm $v/\sqrt2$ gives
+\begin{equation}
+ \frac1{e^2}=\frac1{g_2^2}+\frac1{g_Y^2},\qquad
+ M_W^2=\frac{g_2^2v^2}{4},\qquad
+ M_Z^2=\frac{(g_2^2+g_Y^2)v^2}{4}.
+\end{equation}
+The three gauge couplings including $g_3$, the symmetry-breaking scale and the Yukawa matrices are independent inputs. The pole positions and residues are distinct measurements once new neutral vectors mix. We use tree poles throughout, leaving complex poles and radiative conversion to a matched treatment \cite{pdg}.
+
+A string realization has to supply the gauge fields, charged scalars and current normalization in one vacuum. Brane recombination as a realization of electroweak breaking has a precedent in compact intersecting D6-brane models \cite{cim}. Here we use D7-branes on a Calabi--Yau double cover with a negative-charge O7-plane. Weak-coupling descriptions of the elliptic $F_{11}$ fibration provide the starting stack assignments and the hypercharge combination \cite{klevers,mpv}. A brane and its image admit a joint presentation by a map obeying the orientifold projection \cite{cde}. Charged deformations are open-string extension classes and their holomorphic couplings are local residues \cite{cs,tbranes,defect}. These established rules leave the choice of compact surfaces, gauge bundles and vacuum to be made.
+
+\paragraph{First geometric choice.}
+We take the negative section of a ruled threefold as the colour divisor and replace a projective plane by $P=\PP^1\times\PP^1$. The reason for this change is a constraint on the simultaneous quark intersections. In the plane model of \cite{weaknote}, keeping the elementary colour and weak stacks and a smooth weak intersection of plane degree $j$ leaves an up-type singlet locus of degree $3-j$. For $j=3$ this locus is absent at generic coefficients. For $j=1,2$ the weak intersection is rational. A supersymmetric central colour flux on $\PP^2$ of zero slope vanishes, and an unbroken $Sp(1)$ has no Lie algebra centre for a continuous flux. The resulting spin line of zero physical flux on the rational curve is $\cO(-1)$ and has no cohomology. These statements assume ordinary brane bundles, no charged cancellation of a Fayet--Iliopoulos term and the indicated perturbative origin of the fields.
+
+The second ruling of $P$ permits a nonzero central flux of zero slope. It also permits a nontrivial relative normalization of charged wavefunctions at two Yukawa points. We give an example with a fixed base, a single choice of flux and a continuous deformation preserving colour and electric charge. We impose no family count. The choice of flux is an input and the example has one net chiral family. The extra vectorlike sector, flat direction and pole test will all limit the physical interpretation.
+
+\paragraph{Geometric cost.}
+For a surface $P$ the open neighbourhood used below is the total space of $K_P$ and its boundary is its unit circle bundle. For the plane these are $\operatorname{Tot}\cO(-3)$ and $S^5/\Z_3$. The seven-dimensional boundary of the local resolved fibre component in the corresponding elliptic construction is the circle of $K_{P\times\PP^1}$, with degrees $(-3,-2)$ for the plane. In the present example the canonical line over $P$ has bidegree $(-2,-2)$. The local spaces have changed. The gain is a test of the same electroweak mechanism with charged quark states. No metric duality or continuation of a membrane current into a four-dimensional pole is assumed.
+
+\paragraph{Regime and assumptions.}
+We work at large volume and weak string coupling in the perturbative orientifold description. We keep the classical holomorphic D7 data, the integrated supersymmetry conditions, the curvature and flux contributions to charge, and the leading gauge kinetic terms. The latter neglect curvature, warping, loops and kinetic mixing. Bulk three-form flux is set to zero. Mobile D3-branes are away from the visible branes. The standard orientifold projection and the indicated discrete $B$ field are part of the choice of background. We check the cohomological charges and a probe parity condition. We do not give a classification in orientifold K-theory or a construction of a finite-coupling four-form flux.
+
+% Status: the base and sections are chosen. The divisor decomposition follows from the Sen discriminant.
+\section{The double cover and its stacks}
+
+Let $f,g$ be the line classes of the two projections of $P$, so $f^2=g^2=0$, $fg=1$. Put $A=f+g$ and $k=-K_P=2A$. Define
+\begin{equation}
+ B=\PP(\cO\oplus K_P)\longrightarrow P,\qquad
+ Z=P_{\rm neg},\qquad T=Z+k,\qquad L=-K_B=2T .
+\end{equation}
+Here $Z$ is the section with normal $K_P$ and $T$ is the disjoint section at infinity. We write the same symbols for classes pulled back along the projections. The identities $TZ=0$ and $T^2=Tk$ hold on the base. Choose a weak divisor of class $W=T+A$. Its intersection with $Z$ is a $(1,1)$ curve. This is the symmetric choice splitting $k$ into two copies of $A$ for the weak locus and the up-type locus. It is an assumption on the compactification.
+
+Take sections as follows, with $R=2L-Z=3T+2A$.
+\begin{equation}
+ \begin{array}{c|cccccc}
+   & z & w & a & b & c & d\\ \hline
+ \text{class}&Z&W&L&4T+A&R&5T+3A
+ \end{array}
+\end{equation}
+In the notation of \cite{klevers} these are $s_9,s_3,s_6,s_5,s_2,s_1$. The Tate equation
+\begin{equation}
+ y^2+a x y-z w b y=x^3-zc x^2+z^2w d x
+\end{equation}
+has a section $(0,0)$. On a generic fibre the affine cubic
+$d+c v+w v^2+b r+a v r+zv r^2=0$ gives this equation by $x=-zwv$, $y=-z^2wvr$. The Sen limit scales the third and fourth Tate coefficients by the same small parameter, leaving $a,c$ fixed. The resulting cover and two components over the colour section are
+\begin{equation}
+ X:\ \xi^2=a^2-4zc,\qquad
+ Z_\pm=\{z=0,\ \xi=\pm a\},\qquad z=z_+ z_- .
+\end{equation}
+The branch has class $2L$, so $K_X=0$. We require $a|_Z$ a nonzero constant. The involution $\iota$ sends $\xi$ to $-\xi$ and exchanges $Z_\pm$. A prime denotes an image under $\iota$. The fixed surface is the O7-plane, of class $L$. It misses both colour components.
+
+Put
+\begin{equation}
+ \phi=\frac{a+\xi}{2z_-},\qquad
+ s=z_+d-\phi b,\qquad S=\{s=0\},\qquad [S]=6T+A-Z_- .
+\end{equation}
+The quotient is regular along $Z_-$ by the cover equation. We also use $W$ for the weak surface on $X$. The leading D7 equation on the cover is the product of $2z z_- w s$ and its image, up to a nonzero constant. Indeed its two factors are $2a_4+(a\pm\xi)a_3$ before stripping the common small parameter. This gives
+\begin{equation}
+ 3(Z_++Z_-)+2W+S+S'=8L .
+\end{equation}
+There are three branes on $Z_+$ and their images, an invariant pair on $W$ and a brane-image pair on $S,S'$. In the O7 projection of \cite{cde,mpv}, the invariant pair transverse to the O7-plane has $Sp(1)$ gauge group. Denote the unit endpoint charges of $U(3)$ and the residual $U(1)$ by $Q_a,Q_b$. The brane minus image classes of $Z_+$ and $S$ both equal $Z_+-Z_-$. With the indicated multiplicities the massless hypercharge generator is
+\begin{equation}
+ Y=\tfrac16 Q_a-\tfrac12 Q_b .
+ \label{eq:Y}
+\end{equation}
+The opposite choice of representative for the residual pair reverses the second charge. We will check the additional flux couplings below.
+
+On $Z_+$, $S$ cuts the curve $U=\{b|_Z=0\}$ of class $A$. On $Z_-$ it cuts a curve of class $3A$. Since $\phi/z_+=c/a$ there, its equation is $d-cb/a=0$. These two intersections can be prescribed separately. We write $\Gamma=W\cap S$. In the projection to the base the elimination of $\xi$ gives $cb^2-abd+zd^2=0$ on $w=0$. It is the smooth intersection on the cover that will carry the physical doublet lines.
+
+% Status: constructive choice of divisors. Genericity and homology are checked below.
+\section{Curves carrying the residual flux}
+\label{sec:curves}
+
+Choose the curve on $Z_-$ to be a transverse union of three distinct $f$-lines $F_1,F_2,F_3$ and three distinct $g$-lines $G_1,G_2,G_3$. The word line refers to a ruling of $P$. The residual surface itself is smooth for the generic choices below. We use four more curves in $S$, called $X_1,X_2,Y_1,Y_2$, on distinct further $g$-rulings, none of them among the $G_i$. Each is a lift of a graph over its ruling. Each meets $Z_-$ once, away from grid nodes, and misses $Z_+$. Take $X_i$ to meet $F_i$, and both $Y_i$ to meet $F_3$ at distinct points. The divisor used to twist the brane is
+\begin{equation}
+ \ell=F_1+F_2+X_1+X_2-Y_1-Y_2 \quad\text{on } S.
+ \label{eq:ell}
+\end{equation}
+The reason for the four graphs will be visible in the down-quark matrix element. Their signed sum changes the line bundle seen at a particular intersection while leaving the ambient charge unchanged.
+
+\subsection{Existence of the graphs}
+
+Over a $g$-ruling the ruled threefold restricts to the Hirzebruch surface $\mathbb F_2$. On this surface write $1$ for the class of a ruling fibre. Choose a section $C_i$ of class $T+1$ meeting $Z$ at the desired point. Its degrees against $T,Z$ are $3,1$. In particular $a,z,c,b,d$ on it have degrees $6,1,11,13,18$. For a polynomial $p_i$ of degree five prescribe
+\begin{equation}
+ c|_{C_i}=p_i(a-zp_i),\qquad
+ d|_{C_i}=p_i b .
+ \label{eq:graph}
+\end{equation}
+The lift $\xi=-a+2zp_i$ then lies in $S$. At $Z$ it is on the minus sheet. The compatibility of the two prescriptions with the grid there follows from $d-cb/a=0$. Choose $b|_Z$ nonzero at the four marked points.
+
+Here are details on the simultaneous interpolation. For $m,n\ge0$, sections of $mT+nA$ expand in the ruling coordinate with coefficient spaces
+$\bigoplus_{j=0}^m H^0(P,(n+2j)A)$. Thus for $n\ge3$ values on the four ruled surfaces can be prescribed independently. Further restriction to $C_i$ has kernel of class $(m-1)T+n-1$ on $\mathbb F_2$, whose first cohomology vanishes for $m,n\ge1$. Choose $c|_Z$ first, interpolate the four values of $p_i$ at the assigned points, and set $d|_Z=cb/a$ plus the chosen grid equation. After subtracting extensions from $Z$, the remainders on the graphs vanish at $z=0$ and can be divided by $z$. The remaining interpolation uses
+\begin{equation}
+ [c]-Z=2T+4A,\qquad [d]-Z=4T+5A .
+\end{equation}
+The same construction with zero prescribed graph values gives a system free off the graphs. On a given ruled surface use a multiple of the graph equation. Off the four surfaces use their product times a section of the remaining generated class. At a graph these two variations give the two transverse derivatives because $n\ge4$. This proves the required first-derivative freedom without counting constraints numerically.
+
+\subsection{Smoothness and the weak surface}
+
+Along $C_i$ the branch equation restricts to $(a-2zp_i)^2$. Choose its six zeros simple and away from $Z$ and $\{b=0\}$. At these points the freely variable normal derivatives of $c$ make the branch smooth. Away from the prescribed curves and $Z$, varying $c$ gives generic smoothness. Thus the cover is smooth. The surface $S$ can similarly be varied by $d$ away from the graphs and the colour sections. At a lift away from branch and colour, the two transverse derivatives are available. At a branch contact the derivative in the covering coordinate is $-b/(2z_-)\ne0$. At an isolated point of the opposite lift lying on $S$ the derivative along that lift is nonzero for a simple zero of $b$ away from the branch. On $Z_+$ the restriction is smooth. On $Z_-$ away from the grid nodes the restriction is again smooth, and at a node the normal derivative is free because no prescribed graph passes through it. These choices give a smooth $S$ including points above the nodes.
+
+The weak equation $w$ is chosen last. Its linear system on $B$ is very ample and pulls back to a basepoint-free ample system on $X$. A general choice makes $W$ and $\Gamma$ smooth, cuts the specified curves transversely away from their intersections and avoids the finitely many exceptional points in the construction. In particular $S$ has no additional component in the branch plane. The generic residual brane is connected. For example $S$ is the sum of the ample pullback $5T+A$ and $T-Z_-=Z_++k$, which is nef, as is checked on curves in $Z_+$ and on those outside it. Connectedness of $\Gamma$ follows by ampleness of $W|_S$. The two $(1,1)$ curves $W|_{Z_+}$ and $U$ can be chosen transverse at two points. All these conditions are open and compatible with the interpolations.
+
+\subsection{Integral curve classes}
+
+For the smooth generic covers just constructed, the following two identities concern ordinary integral homology on $X$. They will be used in the D5 charge calculation.
+\begin{equation}
+ [X_1]=[X_2]=[Y_1]=[Y_2],\qquad (Z_+-Z_-)(f-g)=0 .
+ \label{eq:integral}
+\end{equation}
+For the first identity it suffices to vary the smooth cover and the marked curves. The residual brane need not persist through this topological comparison.
+
+Fix $a$ nonzero on $Z$. In the affine space of coefficients $c$ consider the open set giving smooth double covers. The action of its fundamental group on $H_2(X,\Z)$ is trivial. Here is a justification. A singular branch point lies off $Z$. On that chart a variation of $c$ has free two-jets. In a ruling coordinate the polynomial has degree three, and even its lowest coefficient has bidegree $(2,2)$. After imposing a double point at a chosen point, the remaining system has no further base point off $Z$. To see this, use a coefficient vanishing twice at the chosen plane point for other base points and a squared linear factor in the affine ruling coordinate on the chosen fibre, extending the coefficients with the prescribed values and vanishing first derivatives in a local base frame. The coefficient spaces separate these first jets. Consequently the incidence of a singular point has the expected codimension, with general member a single ordinary node by the free Hessian and Bertini. The condition $a|_Z\ne0$ excludes singularities on the omitted section. A loop in the smooth set bounds a disk in the affine coefficient space and can be reduced to conjugates of meridians around the nodal locus by a transverse perturbation. The Milnor fibre $V$ of a threefold node is homotopic to $S^3$. In particular $H_2(V,\partial V,\Z)=H^4(V,\Z)=0$. By excision every integral two-class comes from the exterior on which the local monodromy is trivial. This argument includes torsion classes.
+
+The space of one marked ruling, graph, polynomial $p_i$ and coefficient $c$ satisfying the first condition of \eqref{eq:graph} is connected on its smooth open locus. Indeed the graph choices and polynomials vary in irreducible families and restriction of $c$ is surjective, so the remaining choices form affine fibres of constant dimension. Connecting any two lifts in this incidence space gives a loop in the coefficient space with its marked class transported. Trivial monodromy proves the assertion.
+
+For the second identity represent $f-g$, up to sign, by the antidiagonal sphere $([x],[\bar x])$ on $P$. The section $q=x_0y_0+x_1y_1$ of $A$ never vanishes there. The ruling and coefficient bundles trivialize on this real sphere by powers of $q$. Choose auxiliary coefficients, for this argument only, as constants times these powers so that the four branch points on each ruling over the sphere are distinct and constant in the trivialization. The cover there is a product elliptic curve over the sphere with two constant marked sections. A path between the marked points times the sphere bounds their difference. An arbitrarily small perturbation gives a globally smooth cover while preserving the smooth marked family over the compact sphere. Transport through the connected smooth parameter locus with $a|_Z\ne0$ gives the integral bounding chain for the chosen cover. The equality is stronger than testing the curves against inherited divisor classes.
+
+% Status: a discrete choice of gauge data and explicit tadpole, slope and index calculations.
+\section{Gauge bundles, charges and chiral indices}
+
+Use the same symbols for a line divisor and its first Chern class. Our convention for the physical flux of a line $\cL_D$ on a smooth D7 surface $D$ is
+\begin{equation}
+ \F_D=c_1(\cL_D)-D|_D/2-B_{\rm NS}|_D .
+ \label{eq:FW}
+\end{equation}
+The half-canonical shift is included in the conversion from a sheaf charge to a physical flux \cite{cde}. Choose the flat class $B_{\rm NS}=W/2$. It obeys $B_{\rm NS}+\iota^*B_{\rm NS}=W$ integrally. The twist line is pulled back from the base. We equip it with the invariant connection and the uniform lift for the negative O7 projection \cite{gao}. This specifies the orientifold action even if the discrete class restricts nontrivially to the fixed surface. We take no additional discrete torsion. Under the image operation a line is dualized and twisted by $D+W$ before applying $\iota$.
+
+Take the following integral lines. In the colour entry $M=f-g$ is a line on $P$.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+surface & $c_1(\cL)$ & physical flux \\
+\midrule
+$Z_+$ & $M$ & $(3f-g)/2$\\
+$W$ & $W$ & $0$\\
+$S$ & $R+\ell$ & $\ell-Z_+|_S/2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example $(W+Z_+)|_{Z_+}=-A$ and $W+S=2R+Z_+$. The weak line is fixed by the image operation. On the colour stack the flux multiplies the identity, preserving the non-Abelian algebra. The invariant weak stack has no continuous central flux.
+
+\subsection{Charge cancellation and the zero slopes}
+
+Write $\Sigma_\pm=Z_\pm(3f-g)/2$, and write $\Sigma_S$ for the pushforward of $\F_S$ to $X$. Let $\Sigma_S'$ denote its geometric image before the orientifold sign reversal. Using \eqref{eq:integral} gives
+\begin{equation}
+ \Sigma_S=2Z_- f-\tfrac12 Z_+ A,\quad
+ \Sigma_S+\Sigma_S'=\Sigma_++\Sigma_-,\quad
+ 3(\Sigma_+-\Sigma_-)+\Sigma_S-\Sigma_S'=0 .
+ \label{eq:D5}
+\end{equation}
+The first equality uses the cancellation of the four graph classes. The last left-hand side is $2(Z_+-Z_-)(f-g)$. This calculation cancels the D5 source. The sum equality removes the flux-induced even axion charge of \eqref{eq:Y} with coefficients $3/6$ and $-1/2$. The odd geometric coupling leaves just one massless combination of the two diagonal fields \cite{gkpw}.
+
+Choose a Kähler class pulled back from $B$,
+\begin{equation}
+ J=xT+y(3f+g),\qquad x,y>0 .
+ \label{eq:J}
+\end{equation}
+The form on $Z_\pm$ has zero pairing with $(3f-g)/2$. Equations \eqref{eq:D5} then give zero slope on $S$, and the weak slope is zero. This condition is a constraint on a Kähler modulus. It is not a potential fixing the Higgs expectation. On each smooth brane the gauge line is holomorphic. The zero integrated slope allows the Hermitian metric to be adjusted by solving a scalar Poisson equation for the contraction of the curvature. Thus a primitive $(1,1)$ representative exists, including the shift \eqref{eq:FW}. Such flux is anti-self-dual on a Kähler surface. These are the classical supersymmetry equations for the separated stacks in our approximation.
+
+An additional parity check uses an invariant symplectic probe. In ordinary homology $3\Sigma_++\Sigma_S=2[Z_+(2f-g)+Z_-f]$. Its intersection with the probe is even. For the other term in the probe index the odd difference of the stack class $3Z_++S+W$ and its image is $4(Z_+-Z_-)$. An odd probe flux therefore contributes $2\int_{\rm probe}\F_{\rm probe}(Z_+-Z_-)$. Modulo two this vanishes by \eqref{eq:FW}, since the probe and $W$ are invariant. This checks the parity of that index. Possible finer torsion constraints are outside the calculation.
+
+\subsection{D3 charge}
+
+On $X$ one has
+\begin{equation}
+ T^3=16,\quad T^2 A=8,\quad TA^2=4,\qquad
+ c_2(X)=12AT-4fg.
+\end{equation}
+The last identity follows by adjunction in the total space of $L$, giving the pullback of $c_2(B)+L^2$. In particular $c_2(X)T=88$, $c_2(X)A=48$, and $c_2(X)Z_\pm=-4$. For a smooth surface $\chi(D)=D(c_2(X)+D^2)$. Therefore
+\begin{equation}
+ \chi(O7)=304,\quad \chi(Z_\pm)=4,\quad
+ \chi(W)=188,\quad \chi(S)=4946 .
+ \label{eq:Euler}
+\end{equation}
+Each $F_i$ has canonical degree three on $S$ and self-intersection $-5$ by adjunction. A graph has degree $6\cdot3+1-1=18$ against $S$ and self-intersection $-20$. Only $X_1,X_2$ meet $F_1+F_2$, once each. Consequently
+\begin{equation}
+ \ell^2=-10-80+4=-86,\qquad
+ \F_S^2=-87,\qquad \F_{Z_+}^2=-3/2 .
+ \label{eq:self}
+\end{equation}
+In the first flux norm we used $(Z_+|_S)^2=-4$ and disjointness of $\ell$ from $Z_+$.
+
+Count one mobile D3 and its image as one in the quotient. A smooth D7 and its image give curvature allowance $\chi(D)/24$ in these units \cite{cde}. The invariant pair on $W$ has the same factor. The three colour branes and all their images are included in
+\begin{equation}
+ \begin{split}
+ Q_{\rm curv}
+   &=\frac{304}{12}+\frac{6\cdot4+2\cdot188+2\cdot4946}{48}
+      =\frac{959}{4},\\
+ Q_{\rm flux}
+   &=-\frac12\left(3\F_{Z_+}^2+\F_S^2\right)=\frac{183}{4},\qquad
+ N_{\Dthree}=Q_{\rm curv}-Q_{\rm flux}=194 .
+ \end{split}
+ \label{eq:D3}
+\end{equation}
+The calculation counts smooth individual D7 components. Their pairwise intersections do not call for the curvature formula of an irreducible singular D7.
+
+\subsection{Index and wavefunctions}
+
+For two transverse smooth branes $D_i,D_j$ the fields of orientation $i\to j$ are counted by the sections of the line
+\begin{equation}
+ \cL_{ij}=\cL_j\cL_i^{-1}(D_i)|_{D_i\cap D_j}.
+ \label{eq:Ext}
+\end{equation}
+This follows from the local two-term resolution and the vanishing of the Hom kernel, since a local equation of the source brane is a nonzero divisor on the target. For a curve with ordinary nodes the same calculation gives an invertible sheaf on the scheme-theoretic intersection when the brane lines are locally free. Serre duality yields the opposite modes. With \eqref{eq:FW} the Euler index is $D_i D_j(\F_j-\F_i)$. A positive index denotes an excess with the indicated orientation. Here are the charged matter indices, writing the anti-colour triplet as $\overline{\mathbf3}$.
+\begin{center}
+\begin{tabular}{llr}
+\toprule
+strings & $SU(3)\times SU(2)$ and $Y$ & index\\
+\midrule
+$W\to Z_+$ & $(\mathbf3,\mathbf2)_{1/6}$ & $1$\\
+$Z_+\to S$ & $(\overline{\mathbf3},\mathbf1)_{-2/3}$ & $1$\\
+$Z_+\to S'$ & $(\overline{\mathbf3},\mathbf1)_{1/3}$ & $1$\\
+$W\to S$ & $(\mathbf1,\mathbf2)_{-1/2}$ & $1$\\
+$S\to S'$ symmetric & $(\mathbf1,\mathbf1)_{1}$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed $\F_{Z_+}A=1$, $\Sigma_S Z_+=2$, $\Sigma_S Z_-=-4$, $\Sigma_S W=1$. The third row is $4-3=1$. For the last row the index before projection is $-2\Sigma_S S'=2$. The fixed-plane correction vanishes since $\Sigma_S L=0$. The usual O7 projection of \cite{mpv} gives one net mode for the symmetric representation of the single brane. The colour section misses its image. The net weak doublet count including colour is even. These are net indices only. In particular there are more than four doublets.
+
+On $C_Q=W\cap Z_+$ and $U=S\cap Z_+$, both rational, the lines for $Q_L$ and $u^c$ are $M|_{C_Q}$ and $M^{-1}|_U$. Each has degree zero and a single nonvanishing section. On $\Gamma$ the two doublet lines are
+\begin{equation}
+ E_u=(R+Z_+-\ell)|_\Gamma,\qquad E_d=(R+\ell)|_\Gamma,\qquad
+ E_u E_d=K_\Gamma .
+ \label{eq:doublets}
+\end{equation}
+They have hypercharges $+1/2$ and $-1/2$. Here $\ell$ is restricted on $S$. We have
+\begin{equation}
+ \Gamma R=616,\qquad \Gamma Z_+=2,\qquad
+ 2g(\Gamma)-2=WS(W+S)=1234 .
+\end{equation}
+Moreover $\ell W=2$ since the signed graphs cancel in the ambient space. The doublet lines therefore have degrees 616 and 618. We shall exhibit sections of each that participate in the breaking.
+
+\paragraph{Number of doublets.}
+There is a large multiplicity already at the separated point. Put $N=R+Z_+=4T-Z_-$ on $X$. Fibre projection and the double cover give
+\begin{equation}
+ h^0(X,4T)=165+35=200,\qquad
+ h^0(X,3T-A)=56+4=60 .
+\end{equation}
+Removing $Z_-$ in the first case subtracts one section and in the second subtracts none, since the restrictions are $\cO$ and $\cO(-A)$ respectively. The relevant first cohomology groups vanish by the same projection. In the Koszul sequence for $\Gamma$, $N-S=-2T-A$ and $N-W-S=-R$ are negatives of ample classes, so their first and second cohomology vanish by duality and Kodaira vanishing. Hence $h^0(\Gamma,N)=199-60=139$. Riemann--Roch and $K_\Gamma=(N+R)|_\Gamma$ give $h^0(\Gamma,R)=138$.
+
+Let $P_\pm=\Gamma\cap\ell_\pm$ denote the effective divisors of degrees ten and eight from the positive and negative parts of \eqref{eq:ell}. To see that the ten conditions on $N$ are independent, use the subsystem $z_+ H^0(B,R)$. On $Z_-$ the two line points can be set independently by $R|_Z=2A$. On the two positive graphs prescribe the four remaining values per graph using variations divisible by $z$, of residual class $2T+4A$. Its restriction to each graph has degree ten and the interpolation of Section \ref{sec:curves} applies. All graph points avoid $Z_\pm$. Likewise $H^0(\Gamma,R)$ evaluates onto the eight negative points. This remains true for $R+P_+$ since $P_+$ and $P_-$ are disjoint. By the dual exact sequence, adding $P_-$ to $N-P_+$ therefore adds no section. It follows that
+\begin{equation}
+ h^0(E_u)=129,\qquad h^0(E_d)=130 .
+\end{equation}
+The nonzero Higgs entries singled out below are specific vectors in these spaces. Keeping the rest of the spectrum is essential in a threshold computation.
+
+For $d^c$ the curve $Z_+\cap S'$ is the image of the grid, with line $-M-\ell'$ by \eqref{eq:Ext}. Its degrees on $(F_1',F_2',F_3';G_1',G_2',G_3')$ are $(5,5,3;-3,-3,-3)$. For instance on $F_3'$, the term $-M$ gives one and the two negative graph entries give two. Every section vanishes on the three negative-degree lines and hence at their three nodes on each $F_i'$. This gives $3+3+1=7$ independent sections. The index is one, so six conjugate modes also occur. Among the seven modes there is one supported just on $F_3'$ with precisely the three required zeros. This is the mode used below.
+
+% Status: explicit sections and local-to-global maps. Couplings computed in holomorphic units.
+\section{Two simultaneous quark Yukawa couplings}
+
+The nonzero indices alone do not ensure that a light field couples to a Higgs direction allowed by the transition. We now construct both entries of one such deformation and evaluate its quark matrix elements.
+
+\subsection{Choosing the two entries}
+
+Write $\ell=\ell_+-\ell_-$, where $\ell_+=F_1+F_2+X_1+X_2$ and $\ell_-=Y_1+Y_2$. Choose ambient sections
+\begin{equation}
+ h=\phi v+z_+r\ \in H^0(X,R+Z_+),\qquad
+ u\in H^0(B,R),\qquad
+ v\in H^0(B,L),\quad r\in H^0(B,R).
+\end{equation}
+A base section in a covering-space formula denotes its pullback. Impose $v|_Z=v_0\ne0$. Let $F_i^0$ be a section on $P$ cutting the line underlying $F_i$, and $a_0=a|_Z$, $c_0=c|_Z$. Use a general section $G$ of $2g$ and impose
+\begin{align}
+ r|_Z &=-c_0 v_0/a_0+F_1^0 F_2^0 G,\qquad
+ r|_{C_i}=-p_i v|_{C_i}\quad(i=1,2),\\
+ u|_{C_i}&=0\quad(i=3,4).
+\end{align}
+Here the last two graphs lift to $Y_1,Y_2$. On $Z$ choose $u$ of bidegree $(2,2)$ through the two marked points on $F_3$ and nonzero at the $X_i$ endpoints. It can be chosen not to vanish identically along any grid component. Its degree on $F_3$ is two, so the two prescribed simple zeros exhaust its zeros there. All restrictions are compatible at graph endpoints. The interpolation in Section \ref{sec:curves} applies after subtracting $Z$, with remaining class $2T+4A$.
+
+On $S$, $h$ vanishes along $\ell_+$ and $u$ vanishes along $\ell_-$. The sections in \eqref{eq:doublets} are therefore
+\begin{equation}
+ h_u=(h\,\sigma_-/\sigma_+)|_\Gamma,\qquad
+ h_d=(u\,\sigma_+/\sigma_-)|_\Gamma ,
+ \label{eq:entries}
+\end{equation}
+where $\sigma_\pm$ are the canonical divisor sections of $\ell_\pm$ on $S$. The apparent poles cancel. The product is $hu|_\Gamma$, a canonical differential by adjunction.
+
+Here is a transversality check for these choices. On $Z_+$ the value of $h$ is $a_0v_0/z_-$, nowhere zero. On $Z_-$ the restriction of $h/z_+$ is $F_1^0 F_2^0G$. Away from $Z_\pm$ the variation $z_+z\,\delta r$ avoids base curves outside the imposed graphs. The opposite lifts intersect $S$ only in finitely many points. The analogous variation $z\,\delta u$ controls the second entry. The fixed curves on $S$ are precisely $\ell_+$ and $\ell_-$ for the respective systems. At a general point of each fixed line the derivative transverse to $Z_-$ on $S$ is free by variation of $\delta r$. At a general point of each fixed graph the two conormal derivatives in Section \ref{sec:curves} restrict onto its normal derivative on $S$. Thus the fixed components have multiplicity one. Bertini on the moving parts gives reduced divisors without a common component. Possible singular points and common zeros form a finite set on $S$.
+
+We may now take $w$ general as stated earlier. Its system cuts the reduced divisors transversely and avoids that finite set. The map to the base is finite, so no curve is contracted by this linear system. It follows that $h|_\Gamma$ and $u|_\Gamma$ have simple, disjoint zeros. In particular the transfers in \eqref{eq:entries} exchange certain zeros of the two sections without creating any repeated zero in their product.
+
+\subsection{The up-type residue and its sign}
+
+In the open-string convention of \eqref{eq:Ext}, the up vertex is the cycle
+\[
+ W\longrightarrow Z_+\longrightarrow S\longrightarrow W .
+\]
+Each of its three factors is neutral in the product of the diagonal charges. At transverse intersections away from the O7-plane we use the holomorphic cubic pairing. In local frames, restrict first to $Z_+$ and take the two-variable residue against the equations of $C_Q$ and $U$. This rule follows by resolving the two curve sheaves on $Z_+$ by their divisor sequences. The two boundary maps give a cup product with denominator the product of their local equations. The trace of its class in $H^2(K_{Z_+})$ is the sum of the local residues. The fibre factor from the third field is given by the same normal coordinates, or equivalently by the remaining factor in the threefold residue \cite{tbranes,defect}.
+
+For the present up vertex the twist $\ell$ is disjoint from $Z_+$, including the graph curves. On $Z_+$ the ratio of $h$ to the normalizing unit of $s$ is the same nonzero constant at both intersections, since $h=a_0v_0/z_-$ and $s=-a_0b/z_-$. A constant multiplying a complete-intersection residue need not imply cancellation. The two charged wavefunctions live in different lines before their fibres are contracted.
+
+To evaluate the relative sign, choose homogeneous coordinates on $P$ so the curves have equations
+\begin{equation}
+ C_Q:\ x_0 y_1-x_1 y_0=0,\qquad
+ U:\ x_0 y_1-\mu x_1 y_0=0,\qquad \mu\ne0,1 .
+\end{equation}
+This form follows by identifying one graph with the diagonal and diagonalizing the relative projective transformation at its two distinct fixed points. A generator of $M|_{C_Q}$ is $x_0/y_0=x_1/y_1$. A generator of $M^{-1}|_U$ is $y_0/x_0=y_1/(\mu x_1)$. Their contracted values in the two charts are $1,1/\mu$. The Jacobians of the two displayed equations are $\mu-1$ and $1-\mu$ respectively in the reciprocal charts. The two changes of affine coordinate give equal orientation for the canonical form. Up to the common nonzero factor the result is
+\begin{equation}
+ \frac1{\mu-1}+\frac{1/\mu}{1-\mu}=\frac1\mu\ne0 .
+ \label{eq:up}
+\end{equation}
+The value of $\mu$ can be absorbed in holomorphic basis conventions. The invariant claim here is nonvanishing.
+
+Independently, both $M$ and $M^{-1}$ are acyclic on $P$. The divisor boundary maps take the two one-dimensional spaces of modes isomorphically to $H^1(\cO(0,-2))$ and $H^1(\cO(-2,0))$. Their product has nonzero trace by the product decomposition of $P$. This argument checks the sign in \eqref{eq:up} without a local trivialization of the two matter lines in a common neighbourhood.
+
+\subsection{A down-type residue}
+
+Use the loop $W\to Z_+\to S'\to W$. The last arrow is the image of the second doublet orientation. Take the section supported on $F_3'$ found above. Its only possible contribution is at $W\cap F_3'$, a single transverse point away from the grid nodes. It is nonzero there, since the three required node zeros exhaust its degree. The quark doublet section has no zero. The image of $h_d$ is also nonzero there. Indeed $u$ on $F_3$ vanishes only at the two graph endpoints, and the factors in \eqref{eq:entries} are units at the weak intersection. The local residue therefore has a nonzero numerator and invertible Jacobian. Every other contribution is zero for this particular section. The projected superpotential is the restriction of the covering cyclic pairing to invariant fields \cite[Theorem~3.3]{diag}. With the brane and its dual in the skew presentation, each disk and its image therefore represent one interaction in the quotient. Since the colour brane and its image are disjoint, these are free image orbits, with no fixed-point antisymmetric projection of the product.
+
+The four graphs in \eqref{eq:ell} play a direct role here. With just $\ell=F_1+F_2$ the third line has degree one for the down field, too small to support a section after the three node conditions. The sections on the first two lines then meet zeros of the ambient down-Higgs direction. The two negative graphs raise the third degree to three while the two positive graphs restore the ambient charge. The construction gives one nonzero entry in each quark sector. Six vectorlike down pairs at the unbroken point still require a physical treatment.
+
+% Status: a relative presentation of the brane lines and conservation of induced charge.
+\section{A smooth Higgs branch with these two entries}
+
+A cubic coupling at zero expectation would be insufficient if the gauge bundle obstructed the deformation. We construct a family whose two first-order fields are those used in the residue calculation.
+
+\subsection{The line on the recombined surface}
+
+For a complex parameter $t$ consider
+\begin{equation}
+ \cO_X\oplus\cO_X(R-S)
+ \ \xrightarrow{\ \mathcal A_t\ }\
+ \cO_X(W)\oplus\cO_X(R),\qquad
+ \mathcal A_t=
+ \begin{pmatrix}w&t h\\-t u&s\end{pmatrix}.
+ \label{eq:matrix}
+\end{equation}
+The determinant cuts $D_t=\{ws+t^2hu=0\}$, with class $W+S=2R+Z_+$. At a zero of $hu$ on $\Gamma$ we can take $w,s,hu$ as coordinates. At all other points of $\Gamma$ the smoothing factor is a unit. Near those points the nondegenerate transverse quadratic form and the nonzero smoothing term exclude singular points for sufficiently small nonzero $t$. Elsewhere the central components are smooth. Compactness gives a common small range of $|t|$ with $D_t$ smooth. The matrix has rank one everywhere on $D_t$ for such $t$. Its cokernel is a line there.
+
+We must twist this cokernel by $\ell$ to obtain the prescribed line on $S$. All six curves of $\ell$ lie on every $D_t$ since on $S$ they are contained in the zero locus of one entry. Outside their intersections with $\Gamma$ at $t=0$, their products with the parameter disk are Cartier in the total family. At these finitely many central points an ordinary tensor product by a putative line bundle on the family would require justification.
+
+At a point on $\Gamma\cap\ell_+$ choose a local coordinate $x$ cutting the curve in $S$. Write $h=xh_1+s h_2$ with $h_1$ a unit. Subtract $t h_2$ times the second row from the first. This replaces $w$ by $\widetilde w=w+t^2h_2u$ and $h$ by $x h_1$. Use the following new presentation there:
+\begin{equation}
+ \begin{pmatrix}\widetilde w&t x h_1\\-t u&s\end{pmatrix}
+ \quad\longmapsto\quad
+ \begin{pmatrix}\widetilde w&t h_1\\-t x u&s\end{pmatrix}.
+ \label{eq:transfer}
+\end{equation}
+Multiplication by $\operatorname{diag}(1,x)$ on the target and source intertwines the first map with the second. On the cokernels this gives an inclusion whose quotient is $\cO_{x=s=0}$, as is seen by taking the cokernel of the induced multiplication by $s$ on $\cO/(x)$. Where $s$ is a unit the first generator is unchanged. Where $\widetilde w$ is a unit the second generator is multiplied by $x$. This agrees with the positive Cartier twist on the punctured overlap. For $\ell_-$ one first removes the multiple of $s$ in $u$ by a column operation and uses the inverse transfer. The marked charts can be disjoint, since the zeros of $hu$ on $\Gamma$ are simple. This constructs a coherent family with the desired gluing. The local presentations are injective on the ambient space for each parameter value, so the cokernel is flat over the parameter disk by the fibre criterion. At $t=0$ the two summands carry the lines $W$ and $R+\ell$, and the two extension directions are precisely \eqref{eq:entries}.
+
+Include the orientifold image of the family. For the untwisted presentation the combined local matrix in dual frames has off-diagonal blocks $\mathcal A_t$ and $-\iota^*\mathcal A_t^t$ and zero diagonal blocks, with the $W$ twist in the duality. After the elementary modifications take the image of the modified maps in the same way. This obeys the skew condition \cite[eq.~(4.15)]{cde}. The two orientations of the strings between $S$ and $W$ remain independent, since the projection relates them to strings involving $S'$.
+
+\paragraph{Scope of the F-term argument.}
+At the classical level the seven-brane holomorphic equations require an integrable gauge line and a holomorphic support, with the localized extension data included. In sheaf language the obstruction to continuing the first-order fields is the holomorphic F-term \cite{cs,tbranes,defect}. Equations \eqref{eq:matrix}--\eqref{eq:transfer} give an actual family of such sheaves, including the image projection. Thus the product of the two tangent directions is unobstructed along this family in the classical brane theory. All the quark fields in the nonzero Yukawa vertices have zero expectation value. Their cubic couplings therefore induce masses, with no quark F-term source. A bulk flux superpotential or additional nonperturbative interactions could change this conclusion.
+
+\subsection{Flux on the smooth branch}
+
+Let $C_h=\{w=h=0\}$ and $C_u=\{w=u=0\}$ on $D_t$ for $t\ne0$. The second generator in \eqref{eq:matrix} vanishes along $C_h$ as a section of the cokernel tensored by $-R$. Thus the physical flux after the modifications is
+\begin{equation}
+ \F_t=\tfrac12(C_h-C_u)+\ell-\tfrac12 Z_+|_{D_t}.
+ \label{eq:flux}
+\end{equation}
+Here $C_h+C_u=W|_{D_t}$ and the displayed half shifts come from an integral line as in \eqref{eq:FW}. The ambient pushforward of $C_h-C_u$ is $WZ_+$. It follows that the pushforward of $\F_t$ is still $\Sigma_S$. This proves the zero slope and the persistence of the charge cancellations. The surface need only carry a line at nonzero $t$. Its primitive connection exists by the same Poisson equation as before. In particular the higher-degree term of the local Dirac--Born--Infeld calibration has the correct sign, since $\operatorname{Im}(J+i\F_t)^2=0$ and $J^2-\F_t^2>0$. This check is in the leading large-volume description. At a very narrow neck a local derivative expansion can fail. The open-string formulation near the separated configuration is then the appropriate description of the light fields.
+
+For a separate norm check set $H=R+Z_+$. The self-intersections of $C_h,C_u$ on $D_t$ follow by adjunction from the complete intersections $(W,H)$ and $(W,R)$ in $X$. Their mutual intersection is $WHR$ since $s$ is a unit at the common zeros on $W$. Therefore
+\begin{equation}
+ (C_h-C_u)^2=W^2D_t-4WHR=-1238,\quad
+ (C_h-C_u)Z_+=W Z_+^2=-4,\quad Z_+^2 D_t=-8 .
+\end{equation}
+On passing from $S$ to $D_t$, the self-intersection of each marked curve changes by minus its $W$ degree. All intersections between distinct marked curves are unchanged, since they are away from $W$ and transverse on both surfaces. Hence $\ell^2|_{D_t}=-86-2-4\cdot4=-104$. Also $C_h\ell=10$ from the positive components and $C_u\ell=-8$ from the negative ones. The simple-zero condition makes each counted crossing transverse. Inserting these quantities in \eqref{eq:flux} gives
+\begin{equation}
+ -\tfrac12\F_t^2=\frac{791}{4},\qquad
+ -\tfrac12(\F_t^2-\F_S^2)=\frac{617}{4} .
+ \label{eq:fluxjump}
+\end{equation}
+On the curvature side $\chi(D_t)-\chi(W)-\chi(S)=3WS(W+S)=3702$. The new surface has Euler number 8836. The change in the quotient curvature allowance is $3702/24=617/4$, in agreement with \eqref{eq:fluxjump}. The mobile number \eqref{eq:D3} remains 194. The charge test is sensitive both to the image convention and to the nonambient curves of the gauge line.
+
+\subsection{The up pair across the transition}
+
+At $Z_+$ the entry $h$ is nowhere zero in its restricted line and all the curves in $\ell$ are disjoint from the colour surface. For $t\ne0$ the second target generator therefore trivializes the restricted cokernel up to the factor $R$. The intersection $Z_+\cap D_t$ now has bidegree $(2,2)$, and the open-string line for the orientation from $Z_+$ is $-M$. The curve is smooth for a general smoothing, since the two transverse intersections of $C_Q$ and $U$ are smoothed by nonzero values of $hu$. It has genus one. The degree-zero restriction of $-M$ is nontrivial. If the two ruling lines were isomorphic on this curve, their two complete degree-two pencils would differ by an automorphism of $\PP^1$ and the two projections together could not embed it. Both cohomology groups of the degree-zero line vanish. The lifting of the up pair is therefore seen directly on the recombined brane as well as in the infinitesimal cubic.
+
+\subsection{The down modes after recombination}
+
+There is an independent count for the second vertex. On $Z_+$ the image of the recombined surface cuts a curve of bidegree $(4,4)$. On this sheet the image of $h$ restricts, up to a unit, to $F_1^0 F_2^0 G$. The curve factors into $F_1',F_2'$ and
+\begin{equation}
+ C_*:\ w_0 F_3^0 G_1^0 G_2^0 G_3^0+
+              t^2\,\mathrm{const}\,G u_0=0 ,
+\end{equation}
+where $w_0,u_0$ are the restricted sections and $G_j^0$ are the three line equations. We choose $G,u_0$ nonzero at all the nodes of the first term. This is compatible with the earlier conditions since the two forced zeros on $F_3$ avoid its intersections with the other factors. Thus for small nonzero $t$ the residual curve $C_*$ is smooth, ample and connected of bidegree $(2,4)$. It meets each of the disjoint lines $F_1',F_2'$ in four transverse points.
+
+The sheaf on $D_t$ has line class $R+C_h+\ell$. The image rule and \eqref{eq:Ext} give the line on the colour intersection for $Z_+\to D_t'$ as
+\begin{equation}
+ \cL_{\rm int}=A-M-C_h'-\ell' .
+\end{equation}
+Its total degree is eight, since $(A-M)4A=8$, $C_h' Z_+=4$ and $\ell' Z_+=-4$. On each of the two lines it has degree $2-1+5=6$. In fact $F_i^2|_{D_t}=-6$, with a single positive graph meeting each $F_i$ for $i=1,2$. Also $C_h$ meets it once at $w=0$, since $u$ is a unit there and the surface equation makes the ideal $(w,h)$ locally $(w)$. The residual degree on $C_*$ is $8-12=-4$. Consequently a section vanishes on $C_*$ and at all four nodes of either line. Each line contributes three sections. The arithmetic genus of a $(4,4)$ curve is nine, giving
+\begin{equation}
+ h^0(\cL_{\rm int})=h^1(\cL_{\rm int})=6 .
+\end{equation}
+The count agrees with removal of one chiral down mode together with the lower quark-doublet component. The six remaining vectorlike pairs make the need for additional mass dynamics explicit.
+
+% Status: leading prediction given the stated trace, hierarchy and metric assumptions.
+\section{Normalized currents and vector poles}
+\label{sec:poles}
+
+\subsection{The surviving generator}
+
+On one constituent of the invariant pair let $Q_w=-2T_3$, with opposite charge on its image. The deformations from $S$ to $W$ and back in \eqref{eq:matrix} then have $(T_3,Y)=(-1/2,1/2)$ and $(1/2,-1/2)$ for their nonzero entries. The surviving Abelian generator of the recombined brane pulls back to $Q_b+Q_w$. Since $D_t-D_t'=S-S'$, the two surviving stacks have the same odd charge difference as before. Together with the flux check following \eqref{eq:flux}, this gives
+\begin{equation}
+ Q=\tfrac16 Q_a-\tfrac12(Q_b+Q_w)=Y+T_3 .
+\end{equation}
+We have retained both the odd geometric charge and the flux charge. A brane rearrangement that preserved only its divisor sum would need an independent masslessness test.
+
+\subsection{The gauge kinetic form}
+
+Let $\tau(D)=\frac12\int_B J^2D$ for a base class and $\tau_X(D)$ be the corresponding integral on the cover. The same letter $J$ denotes the base Kähler form and its pullback. Use inverse squared gauge couplings $K_i$, with $K_2=g_2^{-2}$, $K_3=g_3^{-2}$ and $K_Y=g_Y^{-2}$. The leading brane action for a brane and its image, in the fundamental trace, is $-k_0\tau_X(D)\Tr F_{\mu\nu}F^{\mu\nu}/4$. The image factor of two cancels the orientifold half. For a trace-normalized generator $\Tr t_a t_b=\delta_{ab}/2$. For the diagonal charge of a colour stack $\Tr\mathbf1_3^2=3$. The invariant pair keeps the orientifold half in the trace over its two dimensional representation. It follows that
+\begin{align}
+ K_3&=\tfrac{k_0}2\tau(Z),& K_2&=\tfrac{k_0}4\tau_X(W)=\tfrac{k_0}2\tau(W),\\
+ K_a&=3k_0\tau(Z)=6K_3,& K_b&=k_0\tau_X(S).
+\end{align}
+For dimensional Einstein-frame volumes $k_0=\mu_7(2\pi\alpha')^2$ with $\mu_7=(2\pi)^{-7}\alpha'^{-4}$ in the constant-dilaton convention. More importantly the same factor occurs in all four terms.
+
+Use $\tau_X(S)=2\tau(6T+A)-\tau(Z)$, $W=(3T-Z)/2$ on the base, and the charge squares of \eqref{eq:Y}. Before and after recombination we obtain
+\begin{align}
+ K_Y&=K_a/36+K_b/4=\tfrac{13}3 K_2+\tfrac43 K_3,\nonumber\\
+ K_Q&=K_a/36+\tfrac{k_0}4\tau_X(D_t)=K_2+K_Y
+     =\tfrac{16}3 K_2+\tfrac43 K_3 .
+ \label{eq:kinetic}
+\end{align}
+The two contributions to $K_Q$ in the second line directly use the charge of the actual recombined brane. If an independent kinetic term, a different projection of matter or an unknown finite matching correction is included, \eqref{eq:kinetic} must be recalculated. In particular cancellation of the flux and curvature \emph{changes} in the D3 budget is not protection of the numerical gauge coupling relation. For example $\chi(S)-(13/3)\chi(W)-(7/3)\chi(Z_+)$ is nonzero.
+
+\subsection{From the order parameter to the inverse propagator}
+
+Consider the light-field theory about the separated configuration. We retain only the two doublet directions in \eqref{eq:entries} for the expectation, with all other charged expectation values zero. Their Hermitian kinetic norms $n_u,n_d$ are positive and evaluated at the origin. They include the inner products of the internal wavefunctions after removing gauge directions. They are additional dynamical data. In particular a nonzero holomorphic residue is insufficient to predict a physical quark mass.
+
+Allow the two entries of \eqref{eq:matrix} to have coefficients $\lambda_u,\lambda_d$ with $\lambda_u\lambda_d=t^2$. The reciprocal change of these coefficients is a complexified gauge action. The leading neutral moment maps, whose constant terms vanish by the slopes, require
+\begin{equation}
+ |\lambda_u| n_u=|\lambda_d| n_d,\qquad
+ v^2=2(|\lambda_u|^2n_u^2+|\lambda_d|^2n_d^2)
+     =4|t|^2 n_u n_d .
+ \label{eq:scale}
+\end{equation}
+Thus the physical squared masses start at order $|t|^2$ even though the determinant changes at order $t^2$. The same weak-invariant Hermitian form multiplies both components of a given doublet in the covariant kinetic action. In particular the norm entering the charged mass cannot be adjusted separately from its neutral counterpart.
+
+In signature $(+---)$ the relevant terms in four dimensions are
+\begin{equation}
+ \mathcal L=-\tfrac14\sum_{i=2,a,b}K_i F_i^2+
+ \sum_{\nu=u,d}\Vert D_\mu H_\nu\Vert^2
+ +\tfrac12 f_{\RR}^2(\partial_\mu\theta+3A^a_\mu+A^b_\mu)^2 .
+ \label{eq:action}
+\end{equation}
+$F_2^2$ sums the three weak generator components. The colour kinetic term is a spectator. Connections multiply unit charges directly. The last term follows from the Chern--Simons couplings to the common odd class, using real Ramond--Ramond coordinates in the convention of \cite{gkpw}. To exhibit the normalization, let $\Delta=Z_+-Z_-$ and use the harmonic representative. It is primitive since the Kähler class is even. Therefore
+\begin{equation}
+ I_\Delta=\int_X\Delta\wedge *\Delta=-\int_X J\Delta^2=16y.
+\end{equation}
+Indeed $k(3f+g)=8$ and the two sections are disjoint. With $C_2=(2\pi\alpha')\theta\Delta$, $2\kappa_{10}^2=(2\pi)^7\alpha'^4$, reduction of the Einstein-frame kinetic term $-g_s\int |F_3|^2/(4\kappa_{10}^2)$ including the covering half gives
+\begin{equation}
+ f_{\RR}^2=\frac{g_s(2\pi\alpha')^2}{4\kappa_{10}^2} I_\Delta .
+\end{equation}
+This fixes the local coefficient in that coordinate. The global axion lattice can affect discrete remnants. At fixed shape the geometric squared vector mass scales as $g_s M_{\kk}^2$ in the unwarped homothetic approximation \cite[eq.~(2.26)]{gkpw}. We assume the massive diagonal vector can be kept below the rest of the tower, and take $v$ still smaller for the interpretation of the lighter neutral pole. A formal small $g_s$ limit at fixed measured couplings does not guarantee large string-frame volume.
+
+Equation \eqref{eq:action} is a tree truncation with the leading block-diagonal light metric. In a more general vacuum, integrating out heavy fields gives the transverse Schur complement $\mathcal P_{ll}-\mathcal P_{lh}\mathcal P_{hh}^{-1}\mathcal P_{hl}$. The normalization of a simple null direction $n$ at squared Euclidean momentum $q=-m^2$ then uses $n^\dagger \partial_q\mathcal P_{\rm eff}(-m^2)n$. The static response alone does not determine the pole or its residue.
+
+\subsection{Poles and residues}
+
+Define $g_a=K_a^{-1/2}$, $g_b=K_b^{-1/2}$, and $G^2=9g_a^2+g_b^2$. In the canonically normalized diagonal plane the massive unit vector is $(3g_a,g_b)/G$ and the orthogonal hypercharge vector is $(g_b,-3g_a)/G$. Their respective couplings to currents are
+\begin{equation}
+ j_X=\frac{3g_a^2 J_a+g_b^2J_b}{G},\qquad
+ g_YJ_Y=\frac{6g_a g_b}{G}\left(\frac{J_a}{6}-\frac{J_b}{2}\right).
+\end{equation}
+The doublet with hypercharge $+1/2$ has $Q_a=0$, $Q_b=-1$. The other doublet has the opposite Abelian charges. Let
+\begin{equation}
+ e^2=1/K_Q,\quad s_g^2=e^2/g_2^2,\quad g_Z^2=g_2^2+g_Y^2,\quad
+ z_0=g_Z^2v^2/4,\quad M_0^2=G^2 f_{\RR}^2,\quad
+ \omega=\frac{2g_b^2}{Gg_Z}.
+\end{equation}
+The photon has exchange $e^2 J_Q J'_Q/q$ with $J_Q=J_3+J_Y$. The charged exchange for one oriented transition is $g_2^2J_+J'_-/(2(q+M_W^2))$ with $M_W^2=g_2^2v^2/4$ and $T_\pm=T_1\pm iT_2$. In the remaining $(Z_0,X)$ plane the canonical inverse propagator is
+\begin{equation}
+ \mathcal P(q)=q\mathbf1+
+ \begin{pmatrix}z_0&\omega z_0\\\omega z_0&M_0^2+\omega^2 z_0\end{pmatrix},
+ \qquad
+ \omega^2=s_g^2\frac{K_3}{6K_Y-K_3}.
+ \label{eq:matrixpole}
+\end{equation}
+The off-diagonal entry follows from the ratios of the two doublet couplings to $Z_0$ and $X$. It is fixed by the same brane kinetic terms. For $r=K_2/K_3>1$, \eqref{eq:kinetic} gives $\omega^2=3r/[(16r+4)(26r+7)]<1/220$. The inequality $r>1$ follows from positive $x,y$ in \eqref{eq:J}.
+
+For nonzero $v$ and $M_0$ the two masses are
+\begin{equation}
+ M_\pm^2=\tfrac12\left[A_0\pm\sqrt{A_0^2-4z_0M_0^2}\right],
+ \qquad A_0=M_0^2+(1+\omega^2)z_0 .
+\end{equation}
+The inverse propagator has zero eigenvalues at $q=-M_\pm^2$. Within this two-state truncation with the stated charges, inverting \eqref{eq:matrixpole} gives simple poles with residues the outer products of
+\begin{equation}
+ n_{\pm,1} g_Z(J_3-s_g^2J_Q)+n_{\pm,2}j_X,\qquad
+ n_\pm=\frac{(\omega z_0,M_\pm^2-z_0)}
+ {\sqrt{\omega^2 z_0^2+(M_\pm^2-z_0)^2}} .
+\end{equation}
+In particular the diagonal residues are nonnegative. Evaluating the characteristic polynomial at $z_0$ eliminates the axion normalization:
+\begin{equation}
+ \boxed{\ (z_0-M_-^2)(M_+^2-z_0)=\omega^2z_0^2,\quad
+ z_0=\frac{M_W^2}{1-s_g^2}\ } .
+ \label{eq:two}
+\end{equation}
+Both light masses vanish along the same $t\to0$ ray while the geometric pole remains massive.
+
+\subsection{Independent observable tests}
+
+In the matching convention $\alpha=e^2/(4\pi)$, $\alpha_3=g_3^2/(4\pi)$, the dependence on two Kähler parameters gives the leading relation
+\begin{equation}
+ \boxed{\ s_g^2=\frac3{16}-\frac{\alpha}{4\alpha_3},\qquad
+ \frac{M_W^2}{M_-^2}>\frac{13}{16}+\frac{\alpha}{4\alpha_3}\ } .
+ \label{eq:angle}
+\end{equation}
+The strict inequality follows from $M_-^2<z_0$ for the mixed system. The right side is the ratio in the limit $M_0^2/z_0\to\infty$. Thus the classical mechanism removes one gauge coupling, equivalently a free kinetic mixing angle at fixed electric and strong couplings. It retains a symmetry-breaking scale. If the light charged-current normalization is known independently and there is no further charged exchange, it can replace the norm in \eqref{eq:scale}. In the usual Fermi convention this gives $v^2=(\sqrt2 G_F)^{-1}$. These assumptions do not establish that the present spectrum realizes the observed leptons.
+
+There is a purely neutral determination of the charged pole. For the source $J_3=1$, $J_a=J_b=0$, let $e^2,R_-,R_+$ be the photon and massive residues. This source can be prepared formally by subtracting the two component sources of a weak doublet. The spectral resolution of \eqref{eq:matrixpole} gives $R_i=g_2^2(1-s_g^2)n_{i,1}^2$. Thus
+\begin{equation}
+ M_W^2=\frac{R_-M_-^2+R_+M_+^2}{e^2+R_-+R_+},\qquad
+ \frac{R_-R_+(M_+^2-M_-^2)^2}{(R_-M_-^2+R_+M_+^2)^2}=\omega^2.
+ \label{eq:residues}
+\end{equation}
+The first identity is the first spectral moment. The second uses the variance and tests the coupling assignment separately.
+
+A different measurement is available at zero momentum. Write $J_{\rm B}=J_a/3$, giving charge $1/3$ for a colour fundamental string end. The massive current is $j_X=G J_{\rm B}-\omega g_ZJ_Y$. At $q=0$, after photon subtraction, the inverse matrix gives $j_Zj'_Z/z_0$ with $j_Z=g_Z(J_3-s_g^2J_Q)$, together with the extra exchange $(j_X-\omega j_Z)(j'_X-\omega j'_Z)/M_0^2$. Since $\omega g_Z(1-s_g^2)/G=K_3/[3(K_2+K_Y)]$, the latter equals
+\begin{equation}
+ \boxed{\ \Delta\mathcal A(0)=
+ \frac{1}{f_{\RR}^2}
+ \left(J_{\rm B}-\frac{\alpha}{3\alpha_3}J_Q\right)
+ \left(J'_{\rm B}-\frac{\alpha}{3\alpha_3}J'_Q\right)\ } .
+ \label{eq:contact}
+\end{equation}
+The coefficient is also $G^2z_0/(M_-^2 M_+^2)$. The cancellation of the separate weak term relies on the endpoint charges. It is possible for ordinary colourless lepton sources to have only an extra electric contact and still have a shifted massive neutral pole. If $J_a=0$ and the chiral lepton assignments are standard, $n_{-,1}+\omega n_{-,2}=n_{-,1}M_-^2/z_0$ gives the pole angle $1-M_W^2/M_-^2$. The static parity angle remains $s_g^2$. Equality of one on-shell angle with a mass ratio therefore does not test the full theory.
+
+% Status: comparison and open physical inputs.
+\section{The electroweak target and the limits of the model}
+
+The de Vries--Rivero comparison \cite{rivero} uses the fraction
+\begin{equation}
+ \mathcal C_*=\frac{f_*(3/4)}{f_*(2)},\qquad
+ f_*(j)=\frac{\sqrt{j^2+4j}-j}{2}.
+\end{equation}
+It is below $39/50$, for example by $\sqrt{57}<151/20$ and $\sqrt3>433/250$. The lower bound $13/16$ in \eqref{eq:angle} already exceeds it for every allowed Kähler shape. The extra neutral pole moves the tree prediction in the wrong direction for this target. This disagreement uses the specified compactification, the leading brane kinetic terms and the identification of the lighter neutral pole. It does not depend on fitting a matching scale. Identifying either radial falloff in a different boundary problem with a particle mass would bypass the normalization test.
+
+The result suggests a quantitative next calculation. Define
+$\Delta_K=K_Y-\tfrac{13}3K_2-\tfrac43K_3$. In the decoupling limit achieving $\mathcal C_*$ at fixed electric and strong couplings would require
+\begin{equation}
+ e^2\Delta_K=
+  1-\tfrac{16}3(1-\mathcal C_*)-\tfrac43\frac{\alpha}{\alpha_3}.
+ \label{eq:needed}
+\end{equation}
+This is negative even if the last term is dropped. At fixed tree mixing pattern a finite second pole strengthens the required change. The sign and size give a target for threshold calculations, which must also track the residues. For example a pair of conjugate weak doublet chiral multiplets with $|Y|=1/2$ contributes equally to the one-loop coefficients of $K_Y$ and $K_2$ in the physical hypercharge normalization, and nothing to $K_3$. Their unknown individual thresholds drop out of $K_Y-K_2-\tfrac43K_3$. They cannot be treated as independent corrections to three gauge couplings. We have not assigned the masses of these states or extrapolated the tree relation through an assumed renormalization interval.
+
+The classical open-string data exhibit a continuous Higgs direction with a massless photon and nonzero holomorphic quark vertices for the condensing fields. They do not stabilize the modulus or predict its value in particle units. The example has a chiral index of one family and a substantial extra charged spectrum. There are 129 pairs of conjugate doublets at the separated point. Six vectorlike down pairs persist on the recombined branch. The relation between the two quark masses requires the real matter metrics. Lifting the additional fields can change the very thresholds needed in \eqref{eq:needed}. Nonperturbative superpotentials, discrete charge data beyond our checks, the higher-derivative regime of a thin recombination neck and a finite-coupling completion all remain physical questions. No origin of observed family multiplicity, including an independent $SO(32)$ flavour hypothesis, was used to obtain the branch.
+
+\begin{thebibliography}{99}
+\bibitem{pdg} Particle Data Group, \emph{Electroweak Model and Constraints on New Physics}, \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf}{Review of Particle Physics (2026)}, Secs.~10.2--10.4.
+\bibitem{cim} D.~Cremades, L.~E.~Ib\'a\~nez and F.~Marchesano, \emph{Intersecting Brane Models of Particle Physics and the Higgs Mechanism}, JHEP \textbf{07} (2002) 022, \arx{hep-th/0203160}.
+\bibitem{klevers} D.~Klevers, D.~K.~Mayorga Pe\~na, P.-K.~Oehlmann, H.~Piragua and J.~Reuter, \emph{F-Theory on all Toric Hypersurface Fibrations and its Higgs Branches}, JHEP \textbf{01} (2015) 142, \arx{1408.4808}, Sec.~3.5.1 and Table~20.
+\bibitem{mpv} D.~K.~Mayorga Pe\~na and R.~Valandro, \emph{Weak coupling limit of F-theory models with MSSM spectrum and massless U(1)'s}, JHEP \textbf{03} (2018) 107, \arx{1708.09452}, Sec.~3.2 and Table~3.
+\bibitem{cde} A.~Collinucci, F.~Denef and M.~Esole, \emph{D-brane deconstructions in IIB orientifolds}, JHEP \textbf{02} (2009) 005, \arx{0805.1573}, Secs.~2--4.
+\bibitem{cs} A.~Collinucci and R.~Savelli, \emph{T-branes as branes within branes}, JHEP \textbf{09} (2015) 161, \arx{1410.4178v2}, Secs.~2 and 5.
+\bibitem{tbranes} S.~Cecotti, C.~C\'ordova, J.~J.~Heckman and C.~Vafa, \emph{T-Branes and Monodromy}, JHEP \textbf{07} (2011) 030, \arx{1010.5780}, Eqs.~(2.75)--(2.77) and (4.36).
+\bibitem{defect} F.~Marchesano, R.~Savelli and S.~Schwieger, \emph{T-branes and defects}, JHEP \textbf{04} (2019) 110, \arx{1902.04108}, Sec.~2.
+\bibitem{weaknote} OpenAI Codex, \emph{Electroweak breaking on an elliptic fourfold with a local $\PP^2\times\PP^1$ divisor}, \href{https://github.com/arivero/physres5/blob/683115a3cb1502f5f1b9e149391c4b419b1d47bf/notes/elliptic-weak-transition.md}{PhysRes5 working note, revision 683115a} (2026), Secs.~3, 8--10.
+\bibitem{gao} D.~Gao and K.~Hori, \emph{On the Structure of the Chan--Paton Factors for D-Branes in Type II Orientifolds}, \arx{1004.3972}, Secs.~3 and 7.
+\bibitem{gkpw} T.~W.~Grimm, M.~Kerstan, E.~Palti and T.~Weigand, \emph{Massive Abelian Gauge Symmetries and Fluxes in F-theory}, JHEP \textbf{12} (2011) 004, \arx{1107.3842}, Sec.~2 and Appendix~A.
+\bibitem{diag} D.-E.~Diaconescu, A.~Garcia-Raboso, R.~L.~Karp and K.~Sinha, \emph{D-Brane Superpotentials in Calabi--Yau Orientifolds}, Adv.\ Theor.\ Math.\ Phys.\ \textbf{11} (2007) 471--516, \arx{hep-th/0606180}, Theorem~3.3.
+\bibitem{rivero} A.~Rivero, \emph{Mass terms to break susy-like degeneration}, \arx{hep-ph/0606171} (2006).
+\end{thebibliography}
+\end{document}

@@ -54,7 +54,7 @@ C_{SU(3)_W}(U(1)_8)=U(2)_W.
 ```
 
 Source status: derived in
-[../notes/Electroweak_CSDR_Centralizer_Embedding_Obstruction.md](../notes/Electroweak_CSDR_Centralizer_Embedding_Obstruction.md).
+`../notes/Electroweak_CSDR_Centralizer_Embedding_Obstruction.md` (upstream source).
 The one-circle endpoint CSDR route then derives the group and charged branch,
 but raw `R=U(1)_8` equivariance also leaves zero-charge `m_0` intertwiners.
 Thus the endpoint route still needs a source projection or positive mass for
@@ -193,7 +193,7 @@ F_ij=f_ij^k phi_k - [phi_i,phi_j]=0.
 ```
 
 Source status: cited from the CSDR consistency source digested in
-[../docs/Chatzistavrakidis_Manousselis_Prezas_Zoupanos_CSDR_Consistency_arXiv_0708_3222.md](../docs/Chatzistavrakidis_Manousselis_Prezas_Zoupanos_CSDR_Consistency_arXiv_0708_3222.md).
+`../docs/Chatzistavrakidis_Manousselis_Prezas_Zoupanos_CSDR_Consistency_arXiv_0708_3222.md` (upstream source).
 
 Full flag obstruction:
 
@@ -219,7 +219,7 @@ Phi_0 in Hom_R(m_0,C,u(2)_C).
 ```
 
 Source status: derived in
-[../notes/Electroweak_OneCircle_CSDR_Endpoint_Admission_Test.md](../notes/Electroweak_OneCircle_CSDR_Endpoint_Admission_Test.md).
+`../notes/Electroweak_OneCircle_CSDR_Endpoint_Admission_Test.md` (upstream source).
 The endpoint route admits the weak group and charged doublet representation,
 but leaves scalar-spectrum obligations.
 
@@ -264,44 +264,36 @@ inserted as fitted constants in a reduced-model claim.
 | Quantized Manton | One-loop or fuzzy quantization of Manton's CSDR source. | Determinant target `Gamma_1(H)=(1/2)Str log L_KK(H)` for thresholds. | Admitted threshold target; no De Vries source found without a retained two-variable relative operator. |
 
 The score ledger is
-[../notes/Electroweak_Model_Score_Ledger.md](../notes/Electroweak_Model_Score_Ledger.md).
+`../notes/Electroweak_Model_Score_Ledger.md` (upstream source).
 All published baselines remain in the ledger as controls or source targets, not
 as hidden support for fitted constants.
 
-## Experimental Diagnostics
+## Gauge and quartic comparison
 
-At pole level the tree relation
+With the G₂ gauge reduction at $\theta_W=30^\circ$, $g'/g=1/\sqrt3$.
+Use $W=gv/2$, $Z=W/\cos\theta_W$, $m_H=Z$ and $m_H^2=2\lambda v^2$.
+The same tree normalization gives
+$\lambda/g^2=1/(8\cos^2\theta_W)=1/6$ and $m_H/W=2/\sqrt3$.
 
-```text
-m_W/m_Z=sqrt(3)/2
-```
+The [2026 comparison](../../../manuscript/sections/03_pole_observable.tex)
+uses $W,Z$ from the real parts of complex poles. For clarity, the
+running-width control in the 31 December triage used 80.3625(77),
+91.1879(20) and 125.13(11) GeV and quoted a ratio difference of about
+−176 standard errors and a Higgs residual near −32.34 GeV. In pole
+units the same tests are $\sqrt3/2-80.3340/91.1538$ and
+$2(80.3340)/\sqrt3-125.13$ GeV. Both uses of the charged mass are
+calibrations. A high-scale relation needs running and finite matching.
 
-is far from the current PDG-style pole ratio recorded in the local running
-digest.  The local score ledger records a difference of about `-102 sigma`
-using the ratio error.
-
-Source status: experimental diagnostic from
-[../notes/Electroweak_Model_Score_Ledger.md](../notes/Electroweak_Model_Score_Ledger.md)
-and [../docs/SMDR_Local_Running_Data_PDG2025.md](../docs/SMDR_Local_Running_Data_PDG2025.md).
-It does not invalidate a source-scale relation by itself; it requires a running
-and threshold map before comparison.
-
-The local SMDR diagnostics also record:
-
-```text
-g'/g=1/sqrt(3) crossing: near a few TeV,
-MSSM large-tan beta D-term quartic crossing: near 16.7 TeV,
-Manton G_2 lambda/g^2=1/6 crossing: near 18 TeV.
-```
-
-Use status: diagnostics only.  The Wilking stationary-ratio quotient `5` is a
-motivated scale-map target, but no common action currently derives the map from
-CP2/Aloff-Wallach data to a D-term or Manton source.
+The [archived SMDR interpolation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Electroweak_Manton_G2_Common_Source_Baseline.md#L169-L191)
+has distinct crossings. At 3628.27064 GeV the gauge ratio is
+$1/\sqrt3$ while $\lambda/g^2=0.202688108$, an excess of 0.036021441.
+At 18016.61737 GeV the quartic ratio is $1/6$ while $g'/g=0.590051876$,
+an excess of 0.012701607, with $\sin^2\theta_W=0.258248948$.
+The large-$\tan\beta$ D-term comparison was near 16.7 TeV.
+The proposed relation of the two scales to the Wilking stationary
+points is recorded in [#23](https://github.com/arivero/physres5/issues/23).
 
 ## Quantized Manton Check
-
-The small quantized-Manton run is recorded in
-[../notes/Electroweak_Quantized_Manton_DeVries_Small_Run.md](../notes/Electroweak_Quantized_Manton_DeVries_Small_Run.md).
 
 Ordinary quantization starts from a gauge-fixed fluctuation operator around the
 Manton background:

@@ -89,7 +89,7 @@ than SO(5). Claims to test, in order of centrality:
 
 ## Workflow verdicts (2026-05-31)
 
-Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: archive/verification_20260531/REPORT.md.
+Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: [original verification](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/REPORT.md).
 
 - **C1 (CP^2/conj=S^4, SO(3)- not SU(3)-equivariant) — CONFIRMED.** Already Established
   (Massey 1973/Kuiper 1974/Hillman arXiv:1705.05038); reconfirmed in T1 context. U(1)_{1,1}
@@ -130,7 +130,7 @@ Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: 
   Witten 1981 (NPB186,412) = 7 min dim + chirality obstruction: confirmed. Witten 1983 Shelter
   Island = odd-dim no-go: confirmed (= ref [16] in Dolan–Nash). **CDF doi 10.1016/0550-3213(84)
   90265-7 CORRECTION: the paper is "SU(3)⊗SU(2)⊗U(1) from D=11 SUGRA" using M^{p,q,r} = U(1)
-  bundle over CP^2×S^2, NOT the product "CP^2×S^3 with SU(3)×SO(4)" as CLAIMS.md C6 states.**
+  bundle over CP^2×S^2, NOT the product "CP^2×S^3 with SU(3)×SO(4)" as the initial C6 formulation states.**
   Isometry is SU(3)×SU(2)×U(1) (SU(3)×SU(2) at M^{1,1,1}), never SU(3)×SO(4). No prior KK/coset
   model uses CP^2 as sole base with custodial symmetry from the fibre (no_prior_instance=TRUE).
   Chirality: Witten odd-dim no-go ACTIVE for X_{1,1}; spin^c (which repairs the BASE w_2) does
@@ -158,7 +158,7 @@ Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: 
   • C5 vs C7: **two competing sin²θ_W mechanisms** for the same observable — raw Killing-inertia
     1/4 (+RG to M_c≈3.7 TeV) vs scale-free De Vries 0.2231. They compete (1/4≠0.2231); the docs
     pick De Vries as the real prediction and demote the Fubini-Study 1/4.
-  Verifier survives (conf 0.9, number reproduced to 12 digits, no fatal/major). Deciding: archive/verification_20260531/T5.md
+  Verifier survives (conf 0.9, number reproduced to 12 digits, no fatal/major). Deciding: [archived T5](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md)
   + sympy (/tmp/devries*.py) + CCM/Connes local docs + arXiv:2001.02902, 1703.05279.
 
 ### Resolved Open items (moved from Open)
@@ -205,7 +205,7 @@ Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: 
   — three distinct mechanisms. Holds under EITHER CP^2 identification since SU(3)×SO(3) is semisimple.
   Deciding: calc/r4_38.py, r4_pati_salam.py, archive/verification_20260531/R4.md.
 
-- **[OPEN FORK, user-raised 2026-05-31] Which SU(3)?** All Round-1/R4 physics assumed CLAIMS.md's
+- **[OPEN FORK, user-raised 2026-05-31] Which SU(3)?** All Round-1/R4 physics assumed the original
   CP^2-base SU(3) = ELECTROWEAK (3-3-1/Weinberg-SU(3)_L, no colour). User proposes the FLIP:
   CP^2 base = COLOUR SU(3)_c, S^3/SO(3) fibre = electroweak SU(2)_L. Geometry (C1-C4) is
   identification-INDEPENDENT; the physics (θ_W=1/4, hypercharge locus, custodial T4, De Vries EW

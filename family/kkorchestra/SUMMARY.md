@@ -43,7 +43,7 @@ form.
   `calc/` (historical sympy/numpy scripts and arrays); `tasks/` (agent
   prompts); `.claude/`; LaTeX build files; and about 200 further notes, mostly
   D6 wall-source audits and Connes-translation coverage ledgers. Their
-  conclusions are condensed in `notes/DeVries_Current_Source_Status_Audit.md`.
+  conclusions are condensed in [the D6 source data](notes/Relative_Gain_Source_Action_Admission_Test.md#d6-source-data).
 
 ## Goal and final conclusion
 
@@ -91,23 +91,17 @@ supply. The matrix itself stays underived.
    spectral statement P†P = J remains to derive. A weighted norm keeps c = 1
    when the same weight enters the baseline. At the algebraic level this
    answers the Hessian-formulation candidate (i) queued in
-   `../dvFable/notes/2026-06-12-kkfable-cross-import.md`.
+   [dvFable](../dvFable/SUMMARY.md#open-threads).
    *Bears on:* A1, D-kernel, D-filter (SUSY-QM origin: one first-order
    operator supplies both entries).
    `notes/Relative_Gain_Source_Action_Admission_Test.md`
 
-2. **Two independent normalization conditions.** In canonical variables the
-   block is [[0,αP†],[αP,−βPP†]] with P†P = x0·C₂(j). The De Vries form needs
-   β = α² (shape, c = 1) and α²·x0 = 1 (scale).
-   *Why:* the secular equation is nonlinear in J, so a common rescaling of
-   both Casimirs moves the W/Z ratio. Curator's check (awk): at the De Vries
-   point, d sin²θ/d ln x0 ≈ −0.070 and d sin²θ/d ln c ≈ −0.140. Staying
-   inside the pole error 0.00026 therefore needs x0 = 1 within about 0.4% and
-   c = 1 within about 0.2%. Round SO(3) symmetry fixes anisotropy and leaves
-   x0 = γ²/R_A² free.
-   *Bears on:* A1, D-kernel (the normalization scale Λ_J).
-   `notes/Scale_Absorption_Criterion_For_DeVries.md`,
-   `notes/Common_Scale_x0_Moduli_Obstruction.md`
+2. **Shape and scale.** With $P^\dagger P=x_0 C$ and positive $\beta$,
+   the common eigenvalue unit $\beta x_0$ leaves one shape
+   $r=\alpha^2/(\beta^2x_0)$. At fixed $\alpha$ the sensitivities to
+   $\ln x_0$ and $\ln c$ are −0.070 and −0.140. These probe the same
+   parameter. The geometric $x_0=\gamma^2/R_A^2$ still needs normalization.
+   See the [singular pair](notes/Relative_Gain_Source_Action_Admission_Test.md#singular-pair-scale-and-elimination).
 
 3. **A shift-free Casimir operator exists; geometric Dirac squares carry
    shifts.** The vertical Casimir gradient P = √x0·Σ_i J_i ⊗ e_i on V_j gives
@@ -118,7 +112,7 @@ supply. The matrix itself stays underived.
    *Why:* it narrows which operator can supply Σ_aa = J.
    *Bears on:* A1, D-kernel.
    `notes/Math_Problems_Golden_Rule_J_Candidates.md` (candidates A–H),
-   `archive/verification_20260531/T5.md` (verifier correction 1)
+   [the archived calculation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md) (verifier correction 1)
 
 4. **Geometric home for the assignment labels.** Under the U(2) isotropy the
    tangent space of X_{1,1} splits as m = m_0 ⊕ m_3. The SU(2)_L Casimir is 2
@@ -129,16 +123,16 @@ supply. The matrix itself stays underived.
    adjoint and Higgs doublet. The geometry fixes the labels; c, the shift and
    the W/Z channel map stay open.
    *Bears on:* A3, D-EW.
-   `archive/verification_20260531/T4.md`, `T5.md` part (c)
+   `archive/verification_20260531/T4.md`, [the C7 tests](wastebook.md)
 
 5. **Schur-complement form and branch bookkeeping.** Eliminating the second
-   channel at spectral parameter λ gives J/(λ + cJ) = λ. The positive root
+   channel at spectral parameter λ gives K/(λ + cK) = λ with K = α²J. The positive root
    obeys a²/(1 − c·a) = K; the negative-root magnitude obeys
    b²/(1 + c·b) = K.
    *Why:* it matches the Schur-complement target of physres5 §06c and keeps
    the vector and scalar branch formulas apart.
    *Bears on:* D-kernel, D-branch.
-   `notes/Boundary_Hessian_Schur_Complement_Derivation.md`
+   [the Schur equation](notes/Relative_Gain_Source_Action_Admission_Test.md#singular-pair-scale-and-elimination)
 
 6. **De Vries as a custodial refinement.** ρ = 1 (κ_c = κ_n from one m_3
    block) and c = 1 (β = α² from one sewing operator) are independent
@@ -148,7 +142,6 @@ supply. The matrix itself stays underived.
    *Why:* it separates the electroweak ray, which kkorchestra derives on the
    m_3 branch for all Wilking moduli, from the spectral ratio.
    *Bears on:* D-EW (ray admissibility), A3.
-   `notes/DeVries_Special_Custodial_Situation.md`,
    `out/M3_DOUBLET_CUSTODIAL_LECTURE.tex/.pdf`
 
 7. **Placement against the spectral Standard Model.** The block form overlaps
@@ -158,7 +151,7 @@ supply. The matrix itself stays underived.
    hep-th/0610241, arXiv:2001.02902, arXiv:1703.05279).
    *Why:* physres5 cannot import A1 from the NCG axioms.
    *Bears on:* A1.
-   `archive/verification_20260531/T5.md` part (b);
+   [the archived calculation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md) part (b);
    `out/CONNES_NCG_TRANSLATION_KK_PROGRAM.tex/.pdf` (the full translation; it
    names the missing object as a source-derived quadratic form on the
    retained second channel)
@@ -170,7 +163,7 @@ supply. The matrix itself stays underived.
    *Why:* a ready acceptance test for tower and Regge-type claims.
    *Bears on:* D-filter (branch scaling, Regge survival), App-E (the 10 → 11
    step).
-   `notes/MTheory_Style_Tower_Test_For_Extra_Dimension.md`
+   [fibre calculation](../kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse)
 
 9. **The D5–D6–D7 ladder.** Suspending the Hopf ladder S¹ ← S² → S³ over CP²
    gives D5 = M_5(n) = S(O(n)) ≅ S⁵/Z_n, D6 = the flag Y_6 = SU(3)/T², and
@@ -181,8 +174,7 @@ supply. The matrix itself stays underived.
    its D = 10 middle line. kkFable tests it and finds an electroweak
    alternation.
    *Bears on:* App-E.
-   `out/TRANSITION_1D3D_5D7D.md`, `out/D6_FERMION_BRIDGE.md`,
-   `notes/Higgs_Phase_Dimension_Dictionary_Conjecture.md`
+   [Hopf correspondence](#hopf-correspondence) and [D6 proposal](out/D6_FERMION_BRIDGE.md)
 
 10. **CSDR centralizer obstruction on the flag.** Coset-space dimensional
     reduction on SU(3)/T² with parent SU(3)_W leaves only C(T²) = T². The
@@ -200,19 +192,17 @@ supply. The matrix itself stays underived.
     condition, so a KK derivation of 0.2231 as a pole ratio must supply
     Δ_match.
     *Bears on:* A2, D-pole.
-    `wastebook.md`, `archive/verification_20260531/REPORT.md`, `T5.md`
+    [wastebook](wastebook.md)
     (C5-versus-C7 table)
 
 12. **Manton's G₂ CSDR baseline.** Six-dimensional Yang–Mills with gauge
     group G₂ on S² gives θ_W = 30°, λ/g² = 1/6 and m_H = m_Z from one action.
-    At the pole, M_W/M_Z = √3/2 misses by about 100σ and m_H misses by
-    32 GeV. G₂ enters here as a gauge group, with no holonomy content.
+    The 2026 running-width comparison misses the ratio by about 176σ and the Higgs mass by 32.34 GeV. G₂ enters here as a gauge group, with no holonomy content.
     *Why:* the standard example of a rigid common-source electroweak
     prediction, and of tree ratios failing at the pole. Its quantized version
     gives a threshold target and no De Vries operator.
     *Bears on:* A2, D-branch (scalar functional).
-    `notes/Electroweak_Manton_G2_Common_Source_Baseline.md`,
-    `notes/Electroweak_Quantized_Manton_DeVries_Small_Run.md`
+    [gauge and quartic comparison](out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md#gauge-and-quartic-comparison)
 
 13. **Lens endpoint and the charge lattice.** The deck group Z_n of the D5
     lens space supplies charge periods and flat characters. Z_5 cannot serve
@@ -220,7 +210,7 @@ supply. The matrix itself stays underived.
     kinetic normalization.
     *Why:* a concrete test for the physres5 embedding U(1)_geom → U(1)_em.
     *Bears on:* D-branch (α endpoint), App-E (D = 9 endpoint), §08.
-    `notes/D5_Lens_Weinberg_EM_Compatibility_Criterion.md`
+    [global form](../../manuscript/sections/08_global_form.tex)
 
 **Curator's note on the G₂ and Regge routes.** kkorchestra contains no
 G₂-holonomy and no Regge-trajectory analysis. Two standard facts, unused in the
@@ -242,7 +232,7 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
    an interface effective-action difference, a finite trace, a constraint or
    saddle action, or a determinant/gluing source. This is the central open
    problem. [A1, D-kernel]
-2. The scale condition α²·x0 = 1, derived from the same action. [D-kernel]
+2. The shape α²/(β²x₀) and the mass unit, derived from the same action. [D-kernel]
 3. The Dirac/Kostant shift table for the j = 1/2 and j = 1 sectors, showing
    that the shifts cancel or stay small. [A1]
 4. The D6 wall covariance A_B (or softness κ_B) in one trace convention: the
@@ -254,3 +244,29 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
    kkFable).
 8. A source-derived Higgs quartic: CSDR/Yang–Mills λ = g²/2 overshoots, and
    Manton's 1/6 misses m_H.
+
+## Hopf correspondence
+
+The product $S^2\times S^1$ and the Hopf bundle over $S^2$ have different
+Chern classes. The diagram $S^1\leftarrow S^2\rightarrow S^3$ records a
+boundary phase, an even-dimensional monopole problem and the total space.
+It compares bundle data. A continuous metric on a single bundle would
+preserve its topology. Over the common base CP² the corresponding spaces are
+
+| Low-dimensional transition | CP2-suspended transition |
+|---|---|
+| base point | `CP^2` |
+| `S^1` phase circle | `M_5(n)=S(O(n)) -> CP^2` |
+| `S^2=CP^1` monopole/projective phase | `Y_6=SU(3)/T^2`, an `S^2` bundle over `CP^2` |
+| `S^3=SU(2)` Hopf total space | `X_{1,1}`, an `SO(3)=S^3/Z_2` bundle over `CP^2` |
+| first Chern class of Hopf circle | `c_1(O(n))=nH` |
+| monopole harmonics on `S^2` | vertical `S^2=SO(3)/SO(2)` harmonics on `Y_6` |
+| even-dimensional index/monopole data on `S^2` | spin^c index and branch-defect data on `Y_6` |
+| restoring the Hopf circle | restoring `S^1=T^2/U(1)_{1,1}` to recover `X_{1,1}` |
+| circle boundary of a disk | `S(O(n))` as boundary of `D(O(n))` |
+
+This dictionary is kept here while the [D6 fermion bridge](out/D6_FERMION_BRIDGE.md)
+is under [index review](https://github.com/arivero/physres5/issues/16).
+The count of zero-mode components needs decomposition into gauge
+multiplets. The table assumes no relation between an index and the
+number of generations.

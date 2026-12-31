@@ -2,7 +2,7 @@
 
 Date: 2026-06-01.
 
-Scope: local review of `out/`, `docs/`, `CLAIMS.md`, `wastebook.md`, and the consolidated
+Scope: local review of `out/`, `docs/`, the original C1–C7 claims, `wastebook.md`, and the consolidated
 verification notes.  The aim is to separate grounded mathematics from the unresolved operator
 and action problems around the relation
 
@@ -432,9 +432,9 @@ is a single boundary/interface action whose square-root operator, signed Hessian
 flat-character choice, and custodial branch selection all use the same normalization.
 
 The action-level algebra is recorded in
-`notes/Boundary_Hessian_Schur_Complement_Derivation.md`: an unreduced block with mixed coefficient
+[the signed functional](Relative_Gain_Source_Action_Admission_Test.md#singular-pair-scale-and-elimination): an unreduced block with mixed coefficient
 `alpha` and quadratic coefficient `beta` gives `c=beta/alpha^2`, with `c=1` equivalent to
 `beta=alpha^2` after canonical normalization.
-The product-collar scalar test in `notes/Product_Collar_DtN_Normalization_Test.md` adds an
+The product-collar scalar test in [N9](../../IDEAS.md#3-closed-routes) adds an
 important limitation: ordinary DtN directly gives `<q,Lambda q>`, so the signed Hessian needs an
 extra boundary/interface variable.

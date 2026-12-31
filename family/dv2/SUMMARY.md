@@ -11,7 +11,7 @@ D-kernel, D-partner, D-filters) are as in `family/chats-regge-kk/SUMMARY.md`.
   copy.
 
 - **Working window.** 2026-05-25, from 12:14 to about 18:30 CEST, per
-  `loop/LOOP-LOG.md` (whose timestamps are partly out of order). A review
+  [the May log](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dv2/loop/LOOP-LOG.md) (whose timestamps are partly out of order). A review
   subagent added `OPUS_IDEAS.md` on 2026-07-01.
 
 - **Method.**
@@ -27,12 +27,12 @@ D-kernel, D-partner, D-filters) are as in `family/chats-regge-kk/SUMMARY.md`.
   - dv2 added `d10-superstring-kk-brane-symmetry.md` and ledger row C88 to
     its prior-work copy. Both are contained in
     `paper/d10-unified-boundary-current-vacuum.tex`, Part I.
-  - dvFable symlinks `AGENT.md`, `loop/`, `prior-work/`, `corpus/` and
+  - The upstream dvFable archive linked the working instructions and logs, `prior-work/`, `corpus/` and
     `references/`.
 
 ## Goal and final conclusion
 
-**Goal (AGENT.md).** Decide whether the de Vries relation has a physical
+**Original goal.** Decide whether the de Vries relation has a physical
 origin or is a coincidence, and write the answer up at Phys. Rev. D
 standard, as a test of LLM research on an open problem. The rule was
 solve-or-no-go. A later user "CORRECTION" made construction the default and
@@ -43,10 +43,10 @@ articles and a seven-milestone plan.
 
 1. **A(J) cannot be an elementary gauge mass matrix.** This is a positivity
    (PSD, Gram) argument, and both arms derived it independently.
-   AGENT.md itself calls this no-go circular as a verdict on the relation,
+   The original brief calls this no-go circular as a verdict on the relation,
    since it removes only one reading of the numbers.
 
-2. **The quadratic has a positive, unitary reformulation** as the
+2. **The positive root has a scalar reformulation** as the
    self-consistency (gap) equation `X = C/(X+C)`. There are three
    realizations:
    - a rainbow/NJL bubble;
@@ -64,8 +64,9 @@ articles and a seven-milestone plan.
    summary: "D10 boundary data are compatible with de Vries"; the route does
    not force it.
 
-4. **The pull grew with new data.** Against 2026 W-mass inputs the on-shell
-   pull is 1.45 to 1.56 sigma, up from the 0.42 sigma quoted at the start.
+4. **Mass scheme.** [Sec. III](../../manuscript/sections/03_pole_observable.tex)
+   gives 1.32 standard deviations with poles and 1.55 in the running-width
+   control. The historical comparison below used the direct mass ratio.
 
 ## Valuable ideas and results
 
@@ -100,7 +101,7 @@ articles and a seven-milestone plan.
      `mu^4 C delta(nu - mu^2 C)` and positive residue. The solution
      saturates, `0 < X_+ < 1`.
    - This is physres5's Schur-complement kernel with one closed channel.
-   - File: `paper/devries.tex`.
+   - See the [D10 derivation](paper/d10-new-advances-2026-05-25.tex).
    - *Bears on:* A1, D-kernel, D-filters.
 
 4. **The lock as one number.**
@@ -111,7 +112,7 @@ articles and a seven-milestone plan.
      `gamma = alpha`. The field-normalization-invariant form is
      `c_m = c_g Z_q^(1/2)`.
    - This is physres5's condition `Sigma_ha Sigma_ah = Sigma_aa`.
-   - File: `loop/milestone1-q-oscillator-coefficient-lock-2026-05-25.md`.
+   - See the [D10 derivation](paper/d10-new-advances-2026-05-25.tex).
    - *Bears on:* A1, D-kernel.
 
 5. **Wilson-contact bookkeeping.**
@@ -121,8 +122,7 @@ articles and a seven-milestone plan.
      retained image oscillator.
    - The Wilson second derivative is a connected two-current response, so
      it must not be added again as a 1PI contact.
-   - Files: `loop/milestone1-wilson-contact-residue-*`,
-     `loop/milestone1-connected-1pi-*`.
+   - See the [D10 derivation](paper/d10-new-advances-2026-05-25.tex).
    - *Bears on:* D-kernel.
 
 6. **Mixed Hom sector.**
@@ -140,7 +140,7 @@ articles and a seven-milestone plan.
    - If the boundary sees only the horizontal current, the Bailin-Love
      split (`beta = 0.328482`) gives `kappa = 0.75274` and
      `sin^2 = 0.24227`.
-   - File: `loop/milestone3-current-metric-execution-2026-05-25.md`.
+   - See the [D10 derivation](paper/d10-new-advances-2026-05-25.tex).
    - *Bears on:* A1, D-kernel.
 
 8. **Finite branch versus tower branch.**
@@ -158,7 +158,7 @@ articles and a seven-milestone plan.
    boundary-current oscillator supplies a propagating `Im A_j` pole.
    *Bears on:* D-kernel.
 
-10. **2026 phenomenology.**
+10. **Archived 2026 running-width comparison.**
     - Predicted `M_W = 80.3748 GeV`.
     - On-shell pull +1.56 sigma with the PDG-live W mass
       (80.3625 +- 0.0077) and +1.45 sigma with the CMS 2026 W mass
@@ -185,6 +185,36 @@ articles and a seven-milestone plan.
     - *Bears on:* D-kernel inputs.
 
 See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
+
+## Which operator is being tested?
+
+A Freund–Rubin vector reduction can have diagonal terms $L+c_i m^2$
+and mixing $d\,m\sqrt L$, with $L$ a nonnegative Hodge eigenvalue.
+The test for elementary Higgs or KK vectors is positivity of the Gram
+matrix in a positive kinetic metric. If the first diagonal entry vanishes,
+Cauchy–Schwarz forces the mixed entry to vanish. Congruence preserves
+inertia. An internal spin of one half is allowed: scalar harmonics on
+the [round three-sphere](../../calculations/squashed_s3_verdict.md) with
+radius two have eigenvalue $j(j+1)$ even for half-integer $j$. Their
+four-dimensional Lorentz spin is a separate datum.
+
+Derivative mixing with a Goldstone disappears from the transverse
+physical sector. In a stable interval problem the static reduction
+preserves positivity. A pole in the rational self-energy at $X=-J$
+requires an interpretation of its spectral variable before inferring
+a particle or a tachyon. Moving from running-width masses to complex
+poles changes the comparison but preserves the Gram argument.
+Composite currents and independently massive vectors require separate
+spectral and unitarity analyses.
+
+The orbit form $X_+=\beta^2$, $\beta^2/\sqrt{1-\beta^2}=\sqrt J$
+ensures $0<X_+<1$. A prediction would require a dynamical reason to
+equate that speed combination to the Casimir and a current map that
+fixes $g'/g$. In the seven conditions in the [D10 paper](paper/d10-new-advances-2026-05-25.tex)
+these are separate tasks. The restricted endpoint lattice in its source
+balance argument is under review in [#14](https://github.com/arivero/physres5/issues/14).
+The D10 construction and the earlier [vacuum calculation](paper/d10-unified-boundary-current-vacuum.tex)
+use those hypotheses throughout.
 
 ## Open threads
 

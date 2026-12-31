@@ -191,7 +191,7 @@ For \(j>0\), let \(q_j\in\Imop A_j\) and
 \end{equation}
 be the image projector.
 
-The positive image-channel quadratic form is
+Consider the following quadratic form with a positive image-channel kinetic term,
 \begin{equation}
 \begin{split}
   S_{\rm quad}^{(j)}
@@ -218,6 +218,30 @@ With \(X=B/\mu^2\), the pole equation is
   \label{eq:feshbach-fixed}
 \end{equation}
 which is \eqref{eq:xplus}.
+
+% Status: derived for this quadratic truncation.
+For \(C=J_j>0\) the same equation is stationarity of
+\[
+ {\cal V}_j(X)=\tfrac12 X^2-C\log(X+C),\qquad
+ {\cal V}'_j=X-C/(X+C).
+\]
+On \(X\ge0\), \({\cal V}''_j=1+C/(X+C)^2>0\). The coefficient of
+\(X^2\) is a normalization assumption. With a factor \(z>0\) in
+front of \(X^2/2\) the constant term of the monic secular equation
+becomes \(-C/z\). The point \(-C\) is a pole of the rational map.
+Its negative fixed point is \((-C-\sqrt{C^2+4C})/2\).
+
+In Hamiltonian variables take \(H_{PP}=0\), \(H_{QQ}=\mu^2C\) and
+\(H_{QP}=\mu^2 A_j\). Then
+\[
+ H_{\eff}(E)=\frac{\mu^4 C}{E-\mu^2 C},\qquad
+ \rho_j(\nu)=\mu^4 C\,\delta(\nu-\mu^2 C).
+\]
+The self-energy pole is at \(+\mu^2 C\). At \(E=-M_V^2\), the zero
+of \(E-H_{\eff}(E)\) yields \eqref{eq:feshbach-fixed}, with inverse
+residue \(1+\mu^4 C/(M_V^2+\mu^2 C)^2\). Positivity of this residue
+is a statement about the projected resolvent. A physical vector needs a
+stable action and a derivation of the map from \(E\) to its pole.
 
 \section{Canonical current metric}
 
@@ -249,6 +273,16 @@ current \(K_{a,\rm full}\).  The Bailin--Love split has
   =(1+\beta)L_{2,horiz}^2 .
   \label{eq:blsplit}
 \end{equation}
+Indeed, comparing \(g_2^2=3\kappa^2/(2b^{-2}+q^2c^{-2})\)
+with \(4\pi^2\kappa^2/L_2^2\), then putting
+\(b=\gamma\sqrt{2\beta}\), \(c=q\gamma\), gives
+\[
+ (L_{2,horiz}^2,L_{2,vert}^2)
+ =\frac{4\pi^2}{3\gamma^2}(\beta^{-1},1).
+\]
+The example \(\beta=0.328481702082924\) has horizontal and vertical
+fractions \(0.7527390091\) and \(0.2472609909\), respectively.
+The example specifies the parent geometry as input.
 If the endpoint image channel sees only the horizontal \(\CP^1\) current, then
 \begin{equation}
   \kappa_h=\frac{L_{2,horiz}^2}{L_{2,BL}^2}
@@ -505,6 +539,36 @@ Hom-mode potential.  The D8 DBI/WZ package supplies geometric brane norms and
 RR charge data, but no term identifying the mixed Hom mode with the mismatch
 \(\sqrt{J_j}y_j-p_j\).  With the current action, the Hom sector therefore has
 the generic ratio \eqref{eq:hom-r}.
+
+% Status: conditional tests of possible image fields.
+\subsection*{Source of the image pole}
+A candidate \(q_j=P_jq_j\) needs a positive kinetic term, the gap
+\(\mu^2J_j\), mixing \(\mu^2 A_j\) and the metric of the weak current.
+A spectral realization must isolate the same residue and gap, or bound
+the contribution of the rest of the spectrum. For a mixed field
+\(Z_y\|Dy_j\|^2+m_y^2\|y_j\|^2\) there is no algebraic mixing at
+\(y_j=0\). At a nonzero background the vector mass term is the Gram
+form of the vacuum orbit. A normal brane displacement has a stiffness
+set by the embedding and potential. Multiplying it by \(A_jp_j\)
+still leaves the need for an independent image field. The vertical
+Ramond--Ramond term contributes to the current length. A purely
+algebraic Hubbard--Stratonovich field gives a contact. A propagating
+auxiliary can represent a previously derived current correlator.
+
+A dynamical boundary rotor \(h(\tau)\in SU(2)\) illustrates the
+distinction between the gap and its residue:
+\[
+ S_{\rm rot}=\frac I2\int d\tau\,\|h^{-1}D_\tau h\|^2,\qquad
+ H_{\rm rot}=\frac{1}{2I}\sum_a R_aR_a.
+\]
+Using a spectral parameter of mass dimension two, \(1/(2I)=\mu^2\)
+gives the desired level \(\mu^2J_j\). Yet
+\(L^2(SU(2))=\bigoplus_{j=0,1/2,\ldots}V_j\otimes V_j^*\)
+contains the whole tower. The source must select the image
+\eqref{eq:proj} and give the vertex
+\(-\mu^2\langle q_j,A_jp_j\rangle+{\rm h.c.}\)
+with the open-channel contact terms controlled. A first-order endpoint
+Wilson loop alone yields ordered generator insertions.
 
 \section{Finite branch and tower branch}
 
@@ -908,7 +972,8 @@ completion of the current D8/O8 route.
 \begin{proposition}[Source-balance obstruction]
 For the current D8/O8 endpoint package on the selected product or flag
 topology, with closed \(H\), no NS5 source, rational WZ/K-theory charge
-detection, and only the tested product O4/O6 enlargement, the lower Bianchi
+detection, the restricted stack lattice \(N_i\in\{0,16,32\}\), and only the tested
+product O4/O6 enlargement, the lower Bianchi
 classes cannot vanish.
 \end{proposition}
 
@@ -927,6 +992,21 @@ D4 coefficient is \(1\) modulo \(8\), and the unequal endpoint D4 equation
 \(4M_i^2-3=4M_i\) has no integer solution.  Thus all tested cancellation
 routes fail under the stated assumptions.
 \end{proof}
+
+% Status: scope of the source test, conditional on the stack lattice.
+The stack lattice is an extra assumption. With unrestricted multiplicities
+the two rational charges alone allow \(20\) copies with \(M=1\) and
+\(12\) with \(M=-1\), giving \((Q_6,Q_4)=(4,1)\) in the displayed
+basis. One product package cancels these classes. The image constraints
+and the consistency of this assignment remain open.
+
+\paragraph{Scope and observables.}
+The following statement concerns the carrier \(M_4\times\CP^2\times\CP^1\),
+the probe \(M_4\times\CP^2\times S^1_Q\), Payen endpoint variables,
+\(H^0(\CP^1,\OO(2j))\), the stated DBI/WZ terms, and the tested
+image, Hom and rotor fields. The source alternatives are restricted to
+the preceding D8/O8, closed \(H\), K-theory and product O4/O6 cases.
+It makes no classification of other compactifications.
 
 \begin{proposition}
 Under the scoped assumptions above, the de Vries weak-angle relation is not
@@ -950,6 +1030,27 @@ therefore has no derived source/vacuum system from which to compute thresholds,
 scheme conversion, or branching.  Thus the de Vries number is compatible with
 the scoped route but is not a prediction of it.
 \end{proof}
+
+% Status: open requirements for one predictive vacuum.
+\paragraph{Conditions for a prediction.}
+The seven calculations have to use a common parameter point.
+\begin{enumerate}
+\item Obtain the density \(\rho_j\) above or an equivalent leading
+      spectral weight without tuning its normalization.
+\item Select \(0,1/2,1\) and their photon, charged and neutral currents
+      by one boundary rule. For a finite spectrum it must remove higher
+      spins. A tower requires a bound on their current overlaps.
+\item Compute both the KK and boundary image metrics and derive
+      \(\kappa_{\rm cur}=1\) in the same normalization.
+\item Determine the weak angle and absolute scales at one stationary
+      point without using the target values as inputs.
+\item Derive the local selector potential from the boundary action,
+      including \(v_Q\), the scalar quartic and the normalized Hessian.
+\item Check global charges, stability, extra gaps and consistency of
+      the same fields, metric and vacuum.
+\item Match the poles, residues and thresholds in the measured scheme.
+      The current comparison uses the real parts of complex poles.
+\end{enumerate}
 
 \section{Status of the construction}
 
@@ -1006,8 +1107,8 @@ CMS Collaboration,
 ``Search for a standard model-like Higgs boson in the mass range between 70 and
 110 GeV in the diphoton final state in proton-proton collisions at
 \(\sqrt{s}=13\,{\rm TeV}\),''
-Phys. Lett. B \textbf{793}, 320--347 (2019);
-CMS-HIG-20-002 public result page.
+Phys. Lett. B \textbf{860}, 139067 (2025),
+arXiv:2405.18149, CMS-HIG-20-002, CERN-EP-2024-088.
 
 \bibitem{PDG2025}
 Particle Data Group,

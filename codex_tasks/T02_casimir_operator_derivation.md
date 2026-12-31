@@ -6,13 +6,12 @@ Turn the mass-operator section into a derivation with explicit assumptions.
 
 ## Instructions
 
-1. Read `calculations/symbolic_devries_operator.md`.
-2. Expand `manuscript/sections/02_casimir_operator.tex`.
-3. Include the operator, characteristic polynomial, roots, branch product/sum identities, and high-spin asymptotics.
-4. State the exact role of Poincare Casimirs.
-5. Prove what can be proved. Label uniqueness claims carefully.
-6. Add an appendix derivation if needed.
-7. Run `make numbers`, `make manuscript`, and `make test`.
+1. Expand `manuscript/sections/02_casimir_operator.tex`.
+2. Include the operator, characteristic polynomial, roots, branch product/sum identities, and high-spin asymptotics.
+3. State the exact role of Poincare Casimirs.
+4. Prove what can be proved. Label uniqueness claims carefully.
+5. Add an appendix derivation if needed.
+6. Run `make numbers`, `make manuscript`, and `make test`.
 
 ## Done when
 

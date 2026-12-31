@@ -4,7 +4,7 @@ Proposed by a Fable subagent review of this repo on 2026-07-01.
 
 ## 1. Scheme-safe electroweak comparison pipeline with uncertainty propagation and coincidence statistics
 
-The repo's entire numerical layer is `calculations/devries_spectrum.py` (about 50 lines of seed arithmetic) plus `data/pdg_ew_inputs.yaml`, which is explicitly flagged as "project seeds... update from current electroweak source before final manuscript." Meanwhile `calculations/electroweak_pole_scheme.md` lists five unimplemented work items — Breit-Wigner-to-complex-pole conversion, uncertainty propagation from M_Z/M_W/widths with correlations, and separation of sin²θ_pole from MS-bar and effective angles — and Appendix D defines the matching remainder Δ_match that the manuscript never actually computes with errors. Opus would build a `calculations/pole_comparison.py` module that performs the pole-scheme conversions (the ~34 MeV Z-mass shift matters at the claimed 10⁻⁴ precision), propagates PDG uncertainties to a σ-level statement of Δ_match, and adds a look-elsewhere scan over alternative (J_W, J_Z) spin assignments to quantify how special the (3/4, 2) coincidence is — feeding source-audited numbers directly into Sec. 3 and Appendix B with tests under `calculations/tests/`.
+The [pole comparison](manuscript/sections/03_pole_observable.tex) now converts the running-width inputs, propagates the quoted errors and separates pole, running and effective angles. A future combination can supply correlated mass and width errors. The next statistical task is to price the choice of spin assignments, anchor and mass scheme over the historical search.
 
 **Size:** medium
 

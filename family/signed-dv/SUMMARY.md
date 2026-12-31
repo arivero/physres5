@@ -133,21 +133,21 @@ m_H²/M_Z² = (15√19 + 33√3 + 5√57 + 81)/128 = 1.885081 and
    problems:
    - The scan window (10⁻⁵ absolute on m_H²/M_Z²) is narrower than the dV
      formula's own residual of 3.1×10⁻⁵, so the formula under test fails the
-     scan's criterion.
+     scan's criterion. The archived Family C code assigns one hit by definition. Its Bayes factor cannot serve as a common-window comparison.
    - A window equal to the 1σ uncertainty of m_H²/M_Z² (3.3×10⁻³, from
      δm_H = 0.11 GeV) gives 5.3×10⁻⁴ for Family B and 9.1×10⁻⁴ for Family A.
      The Bayes factor then drops to about 1.9×10³.
    - No script computes the ≲10⁻⁴ figure. Neither figure includes a trials
      factor for the choice of κ, the slot map, or the target.
 4. **Manuscript status.** Critic 7 (cycle 22) issued GO for EPJ Plus; the
-   source file is `critique/cycle22_final_pass.md`. `FINAL_STATE.md` records
+   source file is `critique/cycle22_final_pass.md`. [archived final state](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/FINAL_STATE.md) records
    `run_checks.sh` exiting 0 in 43.8 s and a clean two-pass pdflatex build:
    16 pages, all 34 citation keys resolved. The curator reran the copies in
    this folder from a scratch mirror. `run_checks.sh` exits 0 in 43.6 s,
    `hans-extras/algebra/run_all_checks.py` reports 14/14 PASS, and
    `draft/fused_manuscript.tex` compiles to 16 pages with no warnings.
 5. **FCC-ee inconsistency.** The source `README.md` says ~8σ.
-   `EXECUTIVE_SUMMARY.md` says ~12σ and names the ATLAS central value
+   [archived executive summary](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/EXECUTIVE_SUMMARY.md) says ~12σ and names the ATLAS central value
    80.3665 GeV as its reference. The manuscript conclusion (§13) says ~10σ.
    Checks **[C4]** show which reference each figure fits:
    - Against ATLAS 80.3665 GeV the dV M_W sits 7.9 MeV high: 7.9σ at
@@ -182,7 +182,7 @@ Manuscript section numbers refer to `draft/fused_manuscript.tex`.
    and the determinant ratio both equal J_W/J_Z = 3/8. Also
    cos²θ_dV = (J_W/J_Z)·F_dyn, with F_dyn = [√(1+4/J_W) − 1]/[√(1+4/J_Z) − 1]
    **[C1]**.
-   *Targets:* A3, **D-assign/ray**. *Source:* `hans-extras/stress_tests.md`
+   *Targets:* A3, **D-assign/ray**. *Source:* [historical deformation tests](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/stress_tests.md)
    and the source note `notes/original_hidden_coupling_note.tex`.
    The ratio of the two A3 labels sits inside the pole quotient, and it equals
    the proposed κ. A derivation of A3 fixes 3/8 as J_W/J_Z. Using it as a σ₃
@@ -195,18 +195,22 @@ Manuscript section numbers refer to `draft/fused_manuscript.tex`.
    It is the explicit form of physres5's "auxiliary status" option. A
    partner-branch correction therefore costs one parameter and has no effect
    on sin²θ.
-5. **Two-state projector.** Every real traceless 2×2 perturbation
-   diagonalizes to σ₃.
-   *Targets:* **D-kernel**, **D-partner/α**. *Source:*
-   `hans-extras/mechanisms/two_state_projector.md`.
-   The σ₃ form carries content only after a source fixes the branch basis.
-   physres5 requires the same data for u±(J) = α±h_J + β±a_J and its inner
-   product.
+5. **Two-state projector.** A real symmetric perturbation
+   $a1+b\sigma_3+c\sigma_1$ has eigenvalues $a\pm\sqrt{b^2+c^2}$.
+   With $a=0$ any such perturbation can be diagonalized to a multiple
+   of $\sigma_3$. A source must select the basis and the inner product
+   of $u_\pm(J)$ independently, suppress the identity perturbation and
+   match a single hypercharge insertion to the full Casimir factor.
+   A doublet has $(T_R^3)^2=1/4$ and $C_F=3/4$. The [normalized
+   exchange](../../manuscript/sections/E_signed_currents.tex) supplies
+   the proposed ratio only at saturation. It assumes the projection
+   and the unit coefficient of the exchange energy.
+
 6. **Custodial-parent obstruction.** The quadratic has no g′ parameter, and
    the W/Z split comes from the J labels. The family x² + Cx − χC degenerates
    only by sending x₊ → 0. A regular parent equation needs an extra C_* and a
    chosen interpolation.
-   *Target:* **D-assign/ray**. *Source:* `hans-extras/stress_tests.md`;
+   *Target:* **D-assign/ray**. *Source:* [historical deformation tests](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/stress_tests.md);
    `algebra/explore_deformations.py`.
    This independently supports physres5's single-ray admissibility rule:
    custodial g′ → 0 limits need new structure outside the construction.
@@ -242,7 +246,7 @@ Manuscript section numbers refer to `draft/fused_manuscript.tex`.
 11. **Look-elsewhere machinery.**
     *Target:* **D-pole**. *Source:* `algebra/look_elsewhere.py` and
     `curator_checks.py` §9.
-    The script is a template for item 1 of physres5's `OPUS_IDEAS.md`, a scan
+    The script writes to standard output. To request a file, pass `--report PATH`. It is a template for item 1 of physres5's `OPUS_IDEAS.md`, a scan
     over alternative (J_W, J_Z). [C9] adds two lessons: set the window from
     the experimental σ, and count trials over the modelling choices.
 12. **Complex-pole re-anchoring [C7].** On physres5's M_Z,pole = 91.1538 GeV:
@@ -273,7 +277,14 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
   precision (`algebra/mw_tension_and_anchors.py`). The signed-dv higher-spin
   scan found no slot within 5 GeV of a known SM mass.
 
-**Submission blockers**, from `SUBMISSION_CHECKLIST.md` and critic 7:
+**Operator convention for the historical estimates.** Write
+$V(X)=-m^2X+\lambda X^2+c_H X^3/\Lambda^2$, $X=H^\dagger H$.
+At fixed $v,\lambda$ retune $m^2$ for $V'(v^2/2)=0$. Then
+$m_h^2=v^2 V''(v^2/2)=2\lambda v^2+3c_Hv^4/\Lambda^2$.
+The archived EFT numbers above use different conventions in the
+manuscript and script and need rematching before use.
+
+**Submission blockers**, from [archived submission checklist](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/SUBMISSION_CHECKLIST.md) and critic 7:
 
 1. Confirm the author block and affiliation, and add an ORCID. The block
    currently reads A. Rivero, EUPT, Universidad de Zaragoza, with an
@@ -299,7 +310,7 @@ The numbers come from `curator_checks.py`.
 7. The Table 1 predictions (80.3724, 176.1602 and 122.3879 GeV) disagree with
    the table's own ratios times M_Z = 91.1880 GeV, which give 80.3748,
    176.1617 and 122.3897 GeV **[C3]**. The W entry is off by 2.4 MeV, which
-   exceeds its quoted ±1.8 MeV. `EXECUTIVE_SUMMARY.md` repeats 80.3724.
+   exceeds its quoted ±1.8 MeV. [archived executive summary](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/EXECUTIVE_SUMMARY.md) repeats 80.3724.
 8. Fix M1 changed the displayed m_H to 125.20 ± 0.11 GeV, but the derived
    numbers still use the noteOpus value 125.25 ± 0.17 **[C5]**:
 
@@ -323,8 +334,8 @@ The numbers come from `curator_checks.py`.
 11. The look-elsewhere statistic has the three problems listed in §2, item 3.
 12. The Conclusions (§13) call the C_F/C_A form an "exact rewriting" of the
     (−1)^F spurion. §6.1, after fix M2, says the two differ by 3.4% in β.
-13. `SUBMISSION_CHECKLIST.md` still lists critic 7 as "(in-flight)", while
-    `FINAL_STATE.md` and the cycle-22 critique record GO.
+13. [archived submission checklist](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/SUBMISSION_CHECKLIST.md) still lists critic 7 as "(in-flight)", while
+    [archived final state](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/FINAL_STATE.md) and the cycle-22 critique record GO.
 14. Every comparison uses PDG Breit–Wigner (running-width) masses, and the
     text calls them pole masses. physres5's complex-pole inputs lower M_Z by
     34.1 MeV and M_W by 28.5 MeV. Item 12 of §3 gives the consequences.
@@ -359,7 +370,7 @@ The numbers come from `curator_checks.py`.
 writes nothing. Its inputs are:
 
 - PDG 2024 and PDG-Live 2026 values, as recorded in
-  `hans-extras/literature/experimental_inputs.md`;
+  [the original manuscript](draft/fused_manuscript.tex) and [input record](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/literature/experimental_inputs.md);
 - G_F = 1.1663788×10⁻⁵ GeV⁻²;
 - physres5's complex-pole M_Z = 91.1538 GeV and M_W = 80.3407 GeV, from
   `manuscript/sections/03_pole_observable.tex`.

@@ -36,14 +36,13 @@ Three families are scanned:
                assignment are fixed, there is *no* tuning. The
                combinatorial weight is 1.
 
-Outputs are written both to stdout and (as a clean markdown table) to
-``look_elsewhere_results.md`` alongside this file.
+Results go to stdout. Pass ``--report PATH`` to save a Markdown table.
 """
 
 from __future__ import annotations
 
+import argparse
 import math
-import os
 import time
 from dataclasses import dataclass
 from typing import Iterable
@@ -370,6 +369,9 @@ def write_markdown(
 # ---------------------------------------------------------------------------
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Compare three radical families.")
+    parser.add_argument("--report", metavar="PATH", help="optional Markdown output file")
+    args = parser.parse_args()
     # The full -100..100 sweep would be 201^4 ≈ 1.6e9 candidates per
     # (triple,denom) configuration, times ~660 configurations in
     # Family B → ~1e12 evaluations.  We use a tighter range that still
@@ -417,11 +419,9 @@ def main() -> None:
           f"{K:.3e}")
     print()
 
-    out_path = os.path.join(
-        os.path.dirname(__file__), "look_elsewhere_results.md"
-    )
-    write_markdown(out_path, famA, famB, famC, elapsed, coeff_range)
-    print(f"Wrote {out_path}")
+    if args.report:
+        write_markdown(args.report, famA, famB, famC, elapsed, coeff_range)
+        print(f"Wrote {args.report}")
     print(f"Wall time: {elapsed:.1f} s")
 
 

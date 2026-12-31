@@ -12,7 +12,7 @@ D-kernel, D-partner, D-filters) are as in `family/chats-regge-kk/SUMMARY.md`.
 - **Working dates.** 2026-06-11 13:31 to 2026-06-12 00:37. `OPUS_IDEAS.md`
   was added 2026-07-01.
 
-- **Symlinks into dv2**, which were not followed: `PRIOR-AGENT.md`,
+- **Symlinks into dv2**, which were not followed: [the dv2 brief](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dv2/AGENT.md),
   `loop-history/`, `prior-work/`, `corpus/`, `references/`. Their content is
   covered by `family/dv2/` and `family/chats-regge-kk/`. `CLAUDE.md` points
   to `AGENTS.md`.
@@ -31,41 +31,33 @@ D-kernel, D-partner, D-filters) are as in `family/chats-regge-kk/SUMMARY.md`.
 
 ## Goal and final conclusion
 
-**Goal.** `GOALS.md` (fixed 2026-06-11) pre-registers three terminal states:
+The [original registration](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/GOALS.md#L29-L80)
+is dated 11 June 2026 (upstream commit `e690851`). Its three possible
+outcomes were defined before the following comparisons.
 
-- **T1 FORCED**, with five conditions:
-  1. the principle can be stated without reference to the measured angle;
-  2. the lock is a theorem;
-  3. the channel assignment is an output;
-  4. the principle explains why Sugawara fails;
-  5. the result survives an adversarial round and predicts something it was
-     not fitted to.
+- **T1, derivation.** State a principle without using the measured angle.
+  Derive both $r=\gamma/\alpha=1$ and the unshifted $A^\dagger A=C$
+  with fixed residue. Identify the photon, W and Z with $j=0,1/2,1$
+  respectively, and explain why the Sugawara prescription yielding
+  0.3014 is excluded. Require a second reader with the roles reversed
+  and an independent consequence. Geometric realization is a further step.
+- **T2, impossibility.** The original criterion required an unrestricted
+  proof with independent adversarial and literature review. A restricted
+  calculation must identify the hypotheses and the remaining alternatives.
+- **T3, quantified coincidence.** Freeze the admitted mechanisms and
+  resolve each or retire it after two consecutive restricted outcomes.
+  Require two planning reviews with no new candidate. Before scoring,
+  enumerate the function form, equality of coefficients, choice of root,
+  spin pair, Casimir map and data convention. A search over mechanisms
+  alone misses the choice between a general quadratic and a diagonal one.
 
-- **T2**, an unrestricted no-go.
-
-- **T3**, a quantified coincidence backed by a pre-registered look-elsewhere
-  accounting.
-
-The gating question: is there a principle that forces the lock
-(`r = gamma/alpha = 1` with `A^dag A = C 1` and no level shift) and outputs
-the assignment `gamma: 0`, `W: 1/2`, `Z: 1`?
-
-**Final state.** No terminal state was reached. The candidate principles
-closed as follows:
-
-| Candidate | Principle | Verdict |
-|---|---|---|
-| (b') | open-channel compositeness, `Z = 0` | ruled out on entry: `Z^-1 = 1 + C/(X_+ + C)^2 > 1` |
-| (d) | 4D gauge/Stueckelberg invariance, locality, one scale | dropped after two failed rounds (iterations 1-2) |
-| (b) | Hubbard-Stratonovich origin of `V = X^2/2 - C log(X+C)` | ruled out: any such construction gives `X = GC/(X+C)` |
-| (h) | single trace-normalized Yang-Mills term (gauge-Higgs) | ruled out for the whole class (iteration 3) |
-| (c) | relativistic orbit `beta^2 gamma = sqrt C` (the 2005 construction) | interim: the arguing-against arm found it unforced and likely dead; the arguing-for arm never returned |
-| (i), (a), (e), (g) | Hessian functional; WZW map selection; exact duality; global-form channel selection | queued |
-
-Every closed class leaves the same free number: `g^2/alpha = 1`,
-equivalently `Sigma_j(0) = mu^2` in every channel. The 2026-07-01 review
-named T3 as the likely end state. The look-elsewhere engine T3 needs was
-never built.
+The frozen test used separate PDG 2026 running-width masses, excluded
+thresholds and Higgs data and examined half-integer pairs through $j=4$.
+Its stated window was 0.2232 ± 0.0002. A discrepancy of at least three
+standard deviations would require T1 to supply a scheme conversion or
+move the question to T3. The plan allowed rescoring only at the end.
+The project reached none of the three outcomes. See [the shared calculations](../IDEAS.md#3-closed-routes)
+N2, N3, N6, N12 and N14 for the classes tested.
 
 ## Valuable ideas and results
 
@@ -83,8 +75,9 @@ never built.
    The last row is my recomputation. The pull depends mainly on which W
    average is used. About three significant digits match. `(1/2, 1)` stays
    the only half-integer pair within 3 sigma for `j <= 4`.
-   Files: `notes/2026-06-11-empirical-scorecard.md`,
-   `calc/scorecard_2026.py`.
+   [Frozen calculation](calc/scorecard_2026.py). The updated [pole
+   comparison](../../manuscript/sections/03_pole_observable.tex) includes
+   the width errors and gives 0.2233064(1550), a 1.32σ difference.
 
 2. **One equation in three forms** (A1). The orbit form
    `X_+ = beta^2, beta^2 gamma = sqrt C`, the gap form `X = C/(X+C)` and the
@@ -107,37 +100,39 @@ never built.
 
    Generic values give `x^2 + J x - r^2 J = 0`.
 
-4. **Gauge invariance does not fix r** (A1, D-kernel).
-   - With only the fields `(p, Q)`, every local gauge-invariant quadratic
-     action gives `Gamma_P(B) = B R(B)`: the open channel stays massless.
-   - Adding the Goldstone gives a five-parameter invariant family through
-     the de Vries point, with pole polynomial `X^2 + C X - r^2 C`.
-   - Every such statement is unchanged under `A -> cA`, `C -> c^2 C`, so
-     symmetry cannot choose between the zero-mode map (0.2231) and the `L0`
-     map (0.3014).
+4. **Which field supplies the contact?** For a vector Q in the image
+   of A, take $\delta p=\partial\epsilon$ and
+   $\delta Q=C^{-1}A\partial\epsilon$. The invariant vector
+   $Q-C^{-1}Ap$ leaves one static square
+   $\kappa\mu^2\|A^\dagger Q-p\|^2/2$. Its canonical eigenvalues are
+   $0,\kappa\mu^2(1+C)$. A kinetic weight $Z_Q=z$ gives $r=\sqrt z$
+   in the rescaled mixing-to-gap ratio. A separate Goldstone allows
+   independent invariant mixing and the polynomial $X^2+CX-r^2C$.
+   In the frame where Q transforms and the displacement fixes all mixing,
+   the required extra mass coefficient would be
+   $-\kappa(C+1)/(\kappa C+1)$. The inert-Q frame has a larger set of operators.
+   The vector supplies a resolvent, the scalar a Proca contact, and
+   the tested two-form gives $C f(C)$. A vector exchange plus a
+   compensator is a separate choice of Lorentz content.
 
-5. **The square root has to come from a resolvent** (D-kernel).
-   - `X_+(C)` is not a rational function of `C`, because `C(C+4)` is not a
-     perfect square.
-   - So a mechanism that matches for all `C` must contain a resolvent (a
-     Schur complement). A rational kernel fitted at `C = 3/4` and `C = 2`
-     would be over-fitting.
+5. **Scope of the rational-function argument.** A scalar rational function
+   of $C$ cannot reproduce the square root on the tower (N6). An eigenvalue
+   of a matrix polynomial can contain the radical. Eliminating a finite
+   set of modes can also leave a momentum-dependent resolvent. The
+   [positive chain](../../notes/positive_finite_chain.md) realizes the
+   desired pole in a joint limit.
 
-6. **Single-trace Gram theorem** (D-kernel, physres5 Secs. 6c-6g).
-   - For every internal background, a single Yang-Mills trace gives the
-     transverse kernel `B + D^dag D`.
-   - So the static Schur complement is at least zero, the couplings obey
-     the cone `gamma^2 C <= s(alpha C + m_0^2)`, and the spectrum is a
-     plain sum with no genuine resolvent.
-   - The coefficients are fixed, but they land in the Manton class of
-     rational angles (SU(3) 3/4, O(5) 1/2, G2 1/4).
-   - The algebraic `C` sits in the vertex and a Laplacian eigenvalue in the
-     gap: `C - q^2` on `S2` with flux, giving controls 0.2968/0.3170; `4C`
-     on `S3`. So in a geometric reduction `Sigma_aa` and
-     `Sigma_ha Sigma_ah` come from different operators.
-   - An interval/CHM or G2 route built on one Yang-Mills trace therefore
-     needs brane-localized or loop terms, and those bring the free number
-     back.
+6. **Single-trace assumption.** With geometric $j$ and one trace, the
+   transverse operator is $B+D^\dagger D$. In the stated finite
+   reduction positivity gives $\gamma^2 C\le s(\alpha C+m_0^2)$.
+   A vertex can carry $C$ while a flux Laplacian gives $C-q^2$ on the
+   sphere (angle controls 0.2968 and 0.3170) or $4C$ on a unit
+   three-sphere. Extending this statement to an infinite chain requires
+   [#15](https://github.com/arivero/physres5/issues/15).
+   The alternatives are a loop or self-consistent pole equation (E1),
+   a gravitational mixing term (E2), localized operators (E3), and a
+   noncompact group requiring a positive physical kinetic metric (E4).
+   A mechanical spin label requires its own mapping to gauge currents.
 
 7. **Curator's note: the determinant obstruction** (my translation of the
    bound above into physres5 notation; D-kernel, D-pole).
@@ -166,19 +161,29 @@ never built.
    residues below one.
 
 10. **The orbit reading, audited** (A1, D-filters).
+    - The original prescription uses $L=\gamma m_0\beta c r=\hbar\sqrt C$,
+      $T_r=h/(m_0c^2)$ and equal radii across channels so that $M_j\propto\beta_j$.
+      The third assumption sets the common scale. See the [archived orbit
+      sources](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-forcing-candidates-ledger.md#L108-L131).
     - The period weight is the lock: `T = k h/(m_0 c^2)` gives
       `gamma beta^2 = sqrt C/k`. Variants give 0.2231, 0.2077 (proper-time
       clock), 0.1198 and 0.3571.
     - A rigidly rotating string gives the Regge form `J = E^2/(2 pi sigma)`.
     - At a common radius, the central force needed differs between the two
       channels by a factor 1.853.
-    - Half-integer orbital angular momentum at `j = 1/2` is forbidden.
+    - Single-valued scalar orbital wavefunctions have integer angular momentum.
 
-11. **Quadratic-shape inventory.**
-    - `X^2 + c_1 X - c_2 = 0` appears everywhere: sphere harmonics, AdS
-      masses, the Poincare-Casimir form.
-    - The de Vries content is the single condition `c_1 = c_2`.
-    - Useful for pricing look-elsewhere in T3.
+11. **Quadratic shapes.** Use $X^2+c_1X-c_2=0$. Sphere harmonics
+    give $(d-1,\lambda)$ for the angular index. In the AdS mass-dimension
+    equation the coefficients are $(-d,m^2L^2)$. Conformal weight
+    inversion gives other pairs. A two-channel gap gives
+    $(\delta+\lambda C,\gamma^2 C)$. For the KK matrix with entries
+    $L+c_i m^2$ and $dm\sqrt L$, take the negative trace and negative
+    determinant. The Poincaré form $M^4-C_2M^2+C_1C_2=0$ gives
+    $X^2-KX+K=0$ with $X=M^2/C_1$, $K=C_2/C_1$. Here the equality of
+    coefficients comes from the assumed product $C_1C_2$. A test of
+    Bracken–Green or King characteristic identities would need this
+    product fixed by the algebra itself.
 
 12. **The sister run agrees** (A1, A3).
     - kkFable isolated the same two postulates by its own route.
@@ -196,18 +201,19 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 
 ## Open threads
 
-- **(i) Hessian formulation.** A first-order operator whose second
-  variation is `[[0, D^dag],[D, -c D^dag D]]` with `c = 1` forced. As a
-  saddle Hessian it escapes the positivity bound. Test: find a class of
-  functionals that fixes `c`, or show `c` stays free (OPUS_IDEAS item 1).
-  *Bears on:* A1, D-filters.
-
-- **(g) Global form and line operators.** Does any global form allow
-  `j = 3/2` while keeping the assignment? *Bears on:* A3, D-assign,
-  physres5 Sec. 8.
-
-- **(a)** WZW map selection at level 2; **(e)** an exact duality that
-  pins `r = 1`.
+- **(i) Hessian.** The [energy difference](../kkorchestra/notes/Relative_Gain_Source_Action_Admission_Test.md)
+  gives the signed block with a common norm. [The three-sphere calculation](../../calculations/s3_uniqueness.md)
+  leaves one dimensionless coupling. Determine whether a physical functional selects its unit value.
+- **(g) Global form.** Determine whether the line lattice and centre parity
+  allow $j=3/2$ while retaining the photon and the two positive assignments.
+  The decomposition $1/2\otimes1/2=0\oplus1$ alone leaves this question open.
+- **(a) Boundary currents.** Classify the boundary mass operators of
+  $SU(2)_2$ under boundary-state consistency. Compare $J_0\cdot J_0$,
+  $L_0$ and mixtures. If both weights survive, the truncation fixes
+  only the set of channels.
+- **(e) Composite W.** Exhibit a duality frame and an exact identity
+  that fixes both the map and $r=1$. Hidden local symmetry, the
+  Abbott–Farhi and Suzuki models and higher-spin duality are comparison cases.
 
 - **Loop-level Hosotani dynamics.** Would need to derive `g^2/alpha = 1`.
 

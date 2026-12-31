@@ -1,6 +1,6 @@
 # The (c1, c2)-quadratic family X^2 + c1 X - c2 = 0: occurrences and the
 # de Vries diagonal. Verifies the normalizations behind
-# notes/2026-06-11-quadratic-shape-inventory.md. Exit 0 = all verified.
+# the quadratic shapes in ../SUMMARY.md, item 11. Exit 0 = all verified.
 import sympy as sp
 
 X, C, c1, c2, K = sp.symbols('X C c_1 c_2 K', real=True)

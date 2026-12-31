@@ -6,8 +6,8 @@ Curated for physres5 on 2026-09-23. The source repository was read and left unch
 distinguishes the negative eigenvalue, the curvature of the canonical
 potential and a pole mass. The quoted 122.39 GeV is the square root of
 the magnitude of a quadratic coefficient. The curvature mass for that
-coefficient is 173.1 GeV. The archived model files preserve the original
-reading.
+coefficient is 173.1 GeV. The corrected [extended draft](model/paper/main.tex) states the
+curvature separately.
 
 Numbers were recomputed during curation with M_Z = 91.1876 GeV, M_W = 80.3692 GeV, m_H = 125.20 GeV, v = 246.21965 GeV (from G_F) and m_t = 172.7 GeV.
 The 17 copied scripts were run from a scratch copy on 2026-09-23 and all exit with code 0. seeds.py carries 12 assertions; most others print results and end with one exit status; L_gauge.py, L_scalar.py and recast_91GeV.py contain no check.
@@ -25,7 +25,7 @@ This is Q(J) with μ = m₀, J = C₂(R) and λ± = x±(J). The golden papers ca
 - Source: `/home/codexssh/weak`, git, 34 commits. Content commits run 2026-05-16 04:53 → 14:41 (last content commit `5823d99`); `9a9e025` (2026-09-23) committed the agent notes, criticism files, chat transcripts, UFO model, reference PDFs, validation scripts and OPUS_IDEAS.md.
 - The [original collection](https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/) preserves the May derivations, early alternatives and critiques. The retained articles are [the short model](PAPER.tex) and [the extended model](model/paper/main.tex). The historical target tables use the supplied mass anchors. Use [the current comparison](../../manuscript/sections/E_signed_currents.tex) for complex poles.
 - Relation to physres5: the seed is A1 with the A3 assignment. weak sets λ₊(2)m₀² = M_W², λ₊(3)m₀² = M_Z², |λ₋(2)|m₀² = m²_{h,bare}, and in main.tex |λ₋(3)|m₀² − Δ = v²/2. physres5 reads the same objects as a kinematical pole-spectrum statement; weak tries to realize them as a particle model.
-- Relation to golden/golden2 (2026-05-26): same matrix in mass variables, same m₀, same j = 3/2 value 96.5 GeV. The eigenvalue |λ₋(2)|^½ m₀ = 122.39 GeV is m_{h,bare} here and v/2 in golden2; golden §63 and weak's rank-1 spurion treat the same 122.4 → 125.2 GeV gap.
+- Relation to golden/golden2 (2026-05-26): same matrix in mass variables, same m₀, same j = 3/2 value 96.5 GeV. The eigenvalue |λ₋(2)|^½ m₀ = 122.39 GeV is m_{h,bare} here and v/2 in golden2; [The golden matching program](../golden/golden.md#5-open-calculations) and the weak model’s rank-one spurion treat the same 122.4 → 125.2 GeV gap.
 
 ## 2. Manuscripts
 

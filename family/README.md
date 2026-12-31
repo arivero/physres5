@@ -17,7 +17,7 @@ closed route. The links in that table point to the evidence before consolidation
 | [kkorchestra](kkorchestra/SUMMARY.md) | [Relative gain](kkorchestra/notes/Relative_Gain_Source_Action_Admission_Test.md), [custodial lecture](kkorchestra/out/M3_DOUBLET_CUSTODIAL_LECTURE.tex), [reduction](kkorchestra/out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md) | A two-channel Hessian, its normalization and geometric tests. |
 | [kkFable](kkFable/SUMMARY.md) | [Matter representations](kkFable/notes/2026-06-11-option-b-hypercharge-locus-and-matter.md) and [ladder](kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md) | Charge selection, tensor modes and metric dependence of flux energies. |
 | [signed-dv](signed-dv/SUMMARY.md) | [Signed spectrum](signed-dv/draft/fused_manuscript.tex) and [current pole comparison](../manuscript/sections/E_signed_currents.tex) | Opposite shifts, scalar normalization and the observable sum. |
-| [golden](golden/SUMMARY.md) | [The quantized quartic](golden/SUMMARY.md) | Two original scale choices, proposed tests and corrections. |
+| [golden](golden/golden.md) | [The quantized quartic](golden/golden.md) | Two original scale choices, proposed tests and corrections. |
 | [weak](weak/SUMMARY.md) | [Scalar seed](weak/PAPER.tex) and [extended model](weak/model/paper/main.tex) | Potential curvature, mixing and parameter count. Use the corrected normalization in the summary. |
 
 ## Using the archive

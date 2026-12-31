@@ -82,7 +82,7 @@ Source names are the folder names under `family/`.
 - **Stationarity.** Set u = x². Test whether the zeros of dV/du on
   0 < u < 1 consist of x₊(J) and whether the derivative changes from
   negative to positive there. For V = Au³ + BJu² − CJu with A > 0,
-  equality for all J gives 2B = 3A and C = 3A (golden §68). A positive
+  equality for all J gives 2B = 3A and C = 3A ([golden §68](https://github.com/arivero/physres5/blob/743c8caa9434f3014fc7f58d06d09e92a652eaa9/family/golden/golden/quantized_quartic_superstrings_kaluza_klein.tex#L1666-L1670)). A positive
   factor in dV/du preserves the test. For instance V = u + J/u + J ln u
   gives dV/du = (u² + Ju − J)/u². [A1, D-kernel]
 - **Number field.** sin²θ = (19 − 3√19 + 3√3 − √57)/16 lies in ℚ(√3, √19)
@@ -331,7 +331,7 @@ Each result applies under the assumptions in its row. Follow the proof links to 
 - physres6's process lessons: state a derived result as a result, cap
   referee passes at two, measure progress by a derived result, an accurate
   ledger and a compiling paper.
-- Known errors in sibling drafts are tabled in `golden/SUMMARY.md` §6.1,
+- Known errors in sibling drafts are tabled in [the quartic comparison](golden/golden.md#7-corrections-to-the-original-drafts),
   `weak/SUMMARY.md` §6.1, `signed-dv/SUMMARY.md` §5 items 6–14,
   `physres6/SUMMARY.md` (open referee items) and `marathon/SUMMARY.md`
   (open threads). Reuse their numbers only with those corrections.
@@ -356,14 +356,14 @@ Each result applies under the assumptions in its row. Follow the proof links to 
    indefinite ingredient that Sec. 3 requires.
 5. Test the stationary point on 0 < u < 1 (§1) in a concrete reduction, e.g. 6D
    Einstein–Maxwell on M₄ × S², or a fixed-J Legendre transform of a DBI +
-   Wess–Zumino brane (golden §68).
+   Wess–Zumino brane ([golden §68](https://github.com/arivero/physres5/blob/743c8caa9434f3014fc7f58d06d09e92a652eaa9/family/golden/golden/quantized_quartic_superstrings_kaluza_klein.tex#L1666-L1670)).
 6. The running-α inversion Q* with Jegerlehner's Δα_had (arXiv:0807.4206);
    it measures the scale tie's offset in v (physres6 `OPUS_IDEAS` #2).
 7. A LEP 2 recast for pair-produced narrow neutral states at 96–104 GeV and
    an FCC-ee scan up to 106.58 GeV (marathon).
 8. Partner-branch dynamics: a bound-state or anti-bound-state origin of the
    negative root (signed-dv referee), a mechanism for the rank-1 scalar
-   shift (weak, golden §63), and tree-level matching onto O_H and O_HD to
+   shift (weak, [golden matching](golden/golden.md#5-open-calculations)), and tree-level matching onto O_H and O_HD to
    test κ = C_F/C_A (signed-dv `OPUS_IDEAS` #1).
 9. Lean formalization of Sec. 1 (physres5 `OPUS_IDEAS.md` #2).
 10. Global form and line operators: whether any global form admits j = 3/2

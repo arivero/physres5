@@ -34,6 +34,12 @@ At $x=1.8377$ the minimum for the positive sign becomes a maximum
 ([#13](https://github.com/arivero/physres5/issues/13)). A formal opposite
 bulk charge in C293 needs a brane realization ([#14](https://github.com/arivero/physres5/issues/14)).
 
+In the historical length convention, $g_i=C/L_i$ for an orthogonal
+generator of length $L_i$. The two diagonal lengths are $L_2,L_Y$,
+their normalized overlap is $\chi$, and the photon direction has
+length $L_Q$. The inversion below uses tree formulas with historical
+running-width inputs as diagnostics. It requires separate pole matching.
+
 Write $L=L_Y^2\begin{pmatrix}u&\chi\sqrt u\\\chi\sqrt u&1\end{pmatrix}$,
 $u=L_2^2/L_Y^2$, $D=1+u+2\chi\sqrt u$ and $L_Q^2=D L_Y^2$.
 For $R=x_+(3/4)/x_+(2)$ the neutral condition is

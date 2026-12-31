@@ -26,6 +26,59 @@ questions about the archived arguments.
 The weak-current assignment, physical exchange, scalar potential and full
 matching remain in [the open ledger](OPEN_ISSUES.md).
 
+## December errata
+
+[#22](https://github.com/arivero/physres5/issues/22) records the source locations.
+The [localization section](manuscript/sections/06d_g2_localization.tex)
+now points to the current appendix. The earlier numbering is explained
+below. The chain issue states are separated from the open calculations.
+[IDEAS](family/IDEAS.md) records the updated W input, both scan ranges
+in N16 and the 105.95 GeV radion estimate. The [quartic study](family/golden/golden.md)
+separates the representation count from its density. The [orbit note](context/prtalks_source_notes.md#orbit-quadratic)
+uses the fourth power of the speed.
+
+The family summaries document the [triality convention](family/kkFable/SUMMARY.md),
+[flat-chain pole condition](family/marathon/SUMMARY.md) and
+[fixed-vacuum scalar operator](family/signed-dv/SUMMARY.md#5-open-threads).
+The [D10 paper](family/dv2/paper/d10-new-advances-2026-05-25.tex)
+distinguishes the negative root from the pole of the rational map.
+The six files under #11 preserve their original conventions for review.
+
+## Chain studies
+
+GitHub records [#2](https://github.com/arivero/physres5/issues/2),
+[#3](https://github.com/arivero/physres5/issues/3) and
+[#4](https://github.com/arivero/physres5/issues/4) as completed.
+[#8](https://github.com/arivero/physres5/issues/8) and
+[#9](https://github.com/arivero/physres5/issues/9) were closed as
+`not_planned`. Their physical questions remain unresolved. The following
+entries preserve the previous scope and remaining tests at closure.
+
+- **A pole ratio from the action (GitHub #9).** Appendix C gives the sharp minimum of the photon tower strength for a common lepton profile preserving the tree angle product. With one link, the measured neutral spectrum and photon replica residue predict different W masses for that product and for ideal delocalization. Both tests require a profile law. Without it a continuous deformation at fixed neutral data, fine-structure constant and Fermi constant moves the W mass. Derive a law for the lepton mixings and relative shifts, remove an independent input and retain a second consequence through radiative matching.
+
+- **Joint Higgs and current test (GitHub #8).** The finite-pole calculation in Appendix C bounds the tree ratio for fixed shifts even with larger weak links. A retuned two-site effective potential gives a stationary aligned scalar with unit W coupling. It requires a shifted charged mass term and an independently adjusted current profile. Vectorlike lepton partners and effective link operators realize this profile in the chiral limit. Include lepton Yukawa couplings and match the extra photon residue, the charged current, the neutral couplings, the scalar interactions and the complex poles to one loop. Test whether any symmetry fixes the alignment and current profile. The earlier registered values use Standard Model loops. The radial construction in Appendix C adds a real triplet and three Abelian links. It predicts a vanishing tree \(W'Wh\) vertex and a lower bound on the extra bosonic diphoton amplitude when all charged scalars lie above pair threshold. Decide whether the angular couplings permit a spectrum compatible with charged decays, the full partial-wave constraints and measured Higgs signal strengths. Include the heavy fermions, the relative discrete charge and the lepton profile in the same radiative comparison.
+
+- **Equal-hopping selector (GitHub #3).** A diagonal electroweak product gauge group realizes every homogeneous twist with primitive unit link charges. In the finite chain the metric-corrected ratio of total endpoint current strengths equals the bulk hopping ratio raised to the number of links. Fixed nonzero photon charge and subexponentially growing strengths at the two interior ends force equal hopping in the length-independent family. Universality alone allows geometric site couplings. A regular compact interval supplies the growth bound, and a flat bulk selects equal hopping exactly. At fixed proper length the ordinary continuum limit sends each fixed bulk mass to zero in lattice units and produces the static boundary stiffness proportional to the bulk mass times its hyperbolic tangent. Derive a physical scaling and current probes that retain the assigned shifts and decouple the added poles. A uniform perturbative bound on every site conflicts with the infinite-chain limit. See Appendix C and [the derivation](notes/electroweak_chain_sources.md).
+
+- **Absolute scale tie (GitHub #4).** The W/Z ratio and a W-mass measurement
+  excluded from the predictions test the angular relation through
+  \(\Delta\bar r\); with Standard Model loops the de Vries W mass exceeds the
+  SM prediction by \(16.8\pm4.8\) MeV.  The mixed term of order \(\alpha^2\alpha_s\) (2026) lowers this to \(13.7\) MeV.
+  The physres6 scale tie \(\zeta=1\) needs the source model's matching scale,
+  photon-generator normalization and the separate thresholds
+  \(\delta_e=0.012917\), \(\delta_\mu=0.023013\).  Until they are computed,
+  \(\zeta\) is a free parameter.  Sec. XVI, `sec:status-scale-tie`.
+- **Positive-chain source data (GitHub #2).** A replicated electroweak link theory now supplies a photon generator, site currents and positive transverse gauge kernels. With aligned canonical interior scalars and a common link operator, matching both assigned shifts and the tree neutral-current angle excludes a single weak irrep and requires a scalar component with electric charge magnitude at least three. A doublet plus a hypercharge-three-halves quartet realizes the target at a specified positive VEV ratio. The weak angle, absolute shift, VEV ratio, link scales and kinetic hierarchy remain source inputs. With canonical scalars, bifundamental weak links and no scalar at site zero the chain has \(\kappa_W\le0.537\), and \(\kappa_W\le0.873\) for any interior content of isospin up to \(5/2\); the measured average \(1.023\pm0.026\) excludes both at tree level. The bound is \(\kappa_W^2\le\sum_ks_kC_kA_k\), the mean of group factor times squared W amplitude over the shares of \(M_W^2\). The source therefore needs an addition: (i) a field at site zero, either a doublet with at least \(0.92\) of \(M_W^2\) and interior shifts that restore the ratio, or a septet \((3,2)\) with \(0.042\); (ii) larger group factors, such as weak links in \((3/2,3/2)\) or interior isospin three; (iii) a noncanonical metric, such as one modulus of all VEVs with decay constant \(F\simeq v=246\) GeV. In each case the potential that makes the 125 GeV state the required combination is open. Tree unitarity of the quartet bounds the squared coupling of an interior site by \(2.9\), which with leptons at site zero moves the leptonic angle to at least \(0.253\). The decoupled chain is therefore strongly coupled at its interior sites, and its tree-level results need a nonperturbative justification or leptons spread over the chain. The registered W mass and leptonic angle (Secs. III and XVI) assume Standard Model loops, hence \(\kappa_W\simeq1\), and wait for that source. The charge-three scalar has \(m\le574\) GeV. **Target for a saved parameter:** the chain exchanges the custodial relation for the de Vries relation, so its number of free inputs equals that of the Standard Model. A source that keeps both has to fix \(g'^2/g^2=1/C_*-1=0.28717\), protect \(M_W^2=c_\theta^2M_Z^2\) by a custodial symmetry of the interior, and add a correction equivalent to \(T=0.038\pm0.011\). No decoupled interior can fix \(g'/g\): its effect on the vector sector is the single ratio \(\Sigma_W/\Sigma_Z\), independent of both couplings. The value \(1/C_*-1\) is irrational, which excludes the known tree-level mechanisms as an exact origin. Derive these data from a vacuum and establish scalar and quantum pole matching. See Appendix C and [the derivation](notes/electroweak_chain_sources.md).
+
+## Reading the earlier ledger
+
+The O-numbered entries below use the historical Appendix D targets
+0–X. See the [full definitions before f9ff569](https://github.com/arivero/physres5/blob/c3c801df05ce021bd5f4c8bedbc440ba1b1468f5/manuscript/sections/D_theorem_targets.tex)
+and [long PDF](manuscript/mainlargo.pdf). In the current edition Appendix C
+contains the condensed targets and chain calculations. Appendix D treats
+signed branches and neutral currents. The [report archive](reviews/README.md)
+explains the historical closure criteria.
+
 ## O1. Derive the W/Z assignment
 
 **Closed in Loop 53.**

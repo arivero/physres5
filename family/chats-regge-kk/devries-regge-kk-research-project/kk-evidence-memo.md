@@ -73,7 +73,7 @@ If several truncations exist, select first by exact de Vries compatibility,
 then by Regge/string compatibility, then by weaker Casimir-product compatibility.
 ```
 
-This supports [moduli-space-triage.md](moduli-space-triage.md), but it does not prove the de Vries point.
+This leaves selection of the de Vries point as an additional hypothesis.
 
 ### 4. A Source-Backed D=11 Standard-Model-Like Parent Exists
 
@@ -131,7 +131,7 @@ Regge priority should favor an SU(2) current-algebra or group-manifold interface
 not an arbitrary smooth Sigma2 inserted between S3 and S1.
 ```
 
-This supports the `SU(2)_2` direction in [rns-k6-action-candidate.md](rns-k6-action-candidate.md), but it also warns that a heterotic/group-manifold formulation may be more natural than a minimal Type IIA RNS ansatz.
+The proposed level-two current sector still requires a choice of string construction and a derivation of the current normalization.
 
 ### 8. The Electroweak Gauge Boson Route Must Be Declared
 
@@ -347,7 +347,7 @@ v,M_W,M_Z,U(1)_{\rm em}\quad\hbox{at the D=9 boundary}.
 
 1. Read enough of D'Auria/Fre to extract the exact `M^{pqr}` metric/coset data and the scalar/vector/form eigenvalue formulas.
 2. Use the local Weinberg PDF to refine the `D=9` alpha convention checks beyond the abstract-level rms rule.
-3. Use the local Bailin/Love PDF and [the coupling calculation](#couplings-on-the-einstein-family) to constrain the `M^{pqr}` labels; the next problem is the selector, not source acquisition.
+3. Use the local Bailin/Love PDF and [the coupling calculation](#couplings-on-the-einstein-family) to constrain the `M^{pqr}` labels. Derive a selection rule for those labels.
 4. Inspect Witten's realistic-KK obstruction before making any claim about fermions/chirality.
 5. Decide whether the `D=10` interface is Type IIA from the M-circle or heterotic/group-manifold from the Duff-Nilsson-Pope-Warner construction.
 6. Use the Appelquist-Chodos-Freund book index when accessible; the Archive metadata is local, but the full index/OCR is not.

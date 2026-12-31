@@ -76,10 +76,11 @@ threshold window.
    exhibited, and dv2 later showed the D8/O8 source package fails global
    source balance.
 
-Net result for physres5: A1 has a precise conditional origin (the
-single-portal Schur completion), and the only missing input is the
-coefficient lock. dv2 and dvFable sharpen that lock and test candidate
-principles against it.
+The retained signed form is conditional on the coefficient and the
+common metric. A physical implementation also needs a globally
+consistent source, the current assignment and pole matching. The
+extension of the endpoint charge calculation to further stack
+multiplicities is under [review](https://github.com/arivero/physres5/issues/14).
 
 ## Valuable ideas and results
 

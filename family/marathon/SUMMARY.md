@@ -204,11 +204,14 @@ branch scaling, Regge intercept survival, SUSY-QM origin.
   All agree to within last-digit rounding. The precise values are
   m_W = 80.37444 (printed as 80.3745) and a CDF pull of −6.16σ (printed as
   −6.1σ).
-- **The flat chain, more sharply than Remark 1.** Take the semi-infinite chain
-  with diagonal (0, −J, −J, …) and hopping √J. For J > 1 it has exactly one
-  isolated boundary state, at λ = 1 (mass M∞, the accumulation point). For
-  J < 1 it has none. Analytically the decay ratio is 1/√J, and a numerical run
-  at N = 3000 confirms it. The flat chain never produces λ₊, at any J.
+- **Correction to Remark 1.** A decaying or outgoing mode with tail
+  $v_n\propto t^n$ must satisfy $\lambda=\sqrt J\,t$ at the endpoint
+  and $\lambda=-J+\sqrt J(t+1/t)$ in the bulk. Hence $t=1/\sqrt J$
+  and $\lambda=1$ for $J>0$. It is normalizable precisely for $J>1$.
+  The two physical values of $\lambda_+$ lie in the band and satisfy
+  no outgoing pole equation. The phrase “embedded resonance” in the
+  archived paper should read “point in the continuous band”. See
+  [N8](../IDEAS.md#3-closed-routes).
 - **Link to physres6.** physres6's scale tie v = √2·M₋(2) is this paper's
   v = (1+√3)·m_Z. By Lemma 1, the two negative-branch identifications give
   different values of α: 1/α = 135.29 under v/√2 and 130.60 under v/2.

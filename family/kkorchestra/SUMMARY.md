@@ -78,7 +78,7 @@ Hessian, whose electroweak reading gives sin²θ = 0.2231013223.
 
 Net result: X_{1,1} gives the De Vries labels a geometric home and gives
 ρ = 1, and the project produced a precise list of what a source action must
-supply. The matrix itself stays underived.
+supply. The energy difference below gives the matrix algebraically. Its physical source remains open.
 
 ## Valuable ideas and results
 
@@ -87,8 +87,7 @@ supply. The matrix itself stays underived.
    has Hessian [[0,P†],[P,−PP†]]. On a singular pair with P†P = J this is
    [[0,√J],[√J,−J]].
    *Why:* the baseline subtraction removes the q–q entry (Σ_hh = 0), and one
-   norm makes the diagonal the square of the off-diagonal (c = 1). Only the
-   spectral statement P†P = J remains to derive. A weighted norm keeps c = 1
+   norm makes the diagonal the square of the off-diagonal (c = 1). The source must select both the observable and the relation P†P = J. A weighted norm keeps c = 1
    when the same weight enters the baseline. At the algebraic level this
    answers the Hessian-formulation candidate (i) queued in
    [dvFable](../dvFable/SUMMARY.md#open-threads).
@@ -99,8 +98,7 @@ supply. The matrix itself stays underived.
 2. **Shape and scale.** With $P^\dagger P=x_0 C$ and positive $\beta$,
    the common eigenvalue unit $\beta x_0$ leaves one shape
    $r=\alpha^2/(\beta^2x_0)$. At fixed $\alpha$ the sensitivities to
-   $\ln x_0$ and $\ln c$ are −0.070 and −0.140. These probe the same
-   parameter. The geometric $x_0=\gamma^2/R_A^2$ still needs normalization.
+   $\ln x_0$ and $\ln c$ are −0.070 and −0.140. Since $c=\beta/\alpha^2$, at fixed $\alpha$ we have $d\ln r=-d\ln x_0-2d\ln c$. The geometric $x_0=\gamma^2/R_A^2$ still needs normalization.
    See the [singular pair](notes/Relative_Gain_Source_Action_Admission_Test.md#singular-pair-scale-and-elimination).
 
 3. **A shift-free Casimir operator exists; geometric Dirac squares carry

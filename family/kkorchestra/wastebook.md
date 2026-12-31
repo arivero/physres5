@@ -130,7 +130,7 @@ Consolidated synthesis over subtasks T1–T6 (+ independent verifiers). Report: 
   Witten 1981 (NPB186,412) = 7 min dim + chirality obstruction: confirmed. Witten 1983 Shelter
   Island = odd-dim no-go: confirmed (= ref [16] in Dolan–Nash). **CDF doi 10.1016/0550-3213(84)
   90265-7 CORRECTION: the paper is "SU(3)⊗SU(2)⊗U(1) from D=11 SUGRA" using M^{p,q,r} = U(1)
-  bundle over CP^2×S^2, NOT the product "CP^2×S^3 with SU(3)×SO(4)" as the initial C6 formulation states.**
+  bundle over CP^2×S^2. This corrects the product and isometry assignment of the initial C6 formulation.**
   Isometry is SU(3)×SU(2)×U(1) (SU(3)×SU(2) at M^{1,1,1}), never SU(3)×SO(4). No prior KK/coset
   model uses CP^2 as sole base with custodial symmetry from the fibre (no_prior_instance=TRUE).
   Chirality: Witten odd-dim no-go ACTIVE for X_{1,1}; spin^c (which repairs the BASE w_2) does

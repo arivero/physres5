@@ -10,7 +10,7 @@ Tags: **A1** the Casimir matrix Q(J) = μ²[[0,√J],[√J,−J]]; **A2** pole
 placement; **A3** the ordered assignment (J_W, J_Z) = (3/4, 2); **D-pole**,
 **D-assign**, **D-kernel**, **D-partner**, **D-filters** for the five
 subsections of `manuscript/sections/D_theorem_targets.tex`; **App-E**
-dimensional interpolation; **§7** flavour boundary; **§8** global form.
+dimensional interpolation in the [historical layout](../manuscript/mainlargo.pdf); **§7** flavour boundary; **§8** global form.
 Source names are the folder names under `family/`.
 
 ## 0. Actions for the manuscript
@@ -165,7 +165,7 @@ Each result applies under the assumptions in its row. Follow the proof links to 
 | N14 | Compositeness Z = 0, and a Hubbard–Stratonovich origin of the saddle | Z⁻¹ = 1 + C/(x₊ + C)² > 1 for the single-pole resolvent; a Hubbard–Stratonovich field carries its own coupling, r² = G | [dvFable 2026-06-11-forcing-candidates-ledger L84-101](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-forcing-candidates-ledger.md#L84-L101) |
 | | **Normalizations and fits** | | |
 | N15 | Other Casimir maps | sin²θ = 0.3014 (Sugawara L₀), 0.2670 (diagonal J + 1/4 with mixing √J, as for spinors on S²), 0.2423 (horizontal current), 0.088 (both entries 4J + 1) | [chats-regge-kk d10-current-action-normalization-gate L284-427](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/d10-current-action-normalization-gate.md#L284-L427); [chats-regge-kk claudeFinal L1736-1748](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex#L1736-L1748); [golden SUMMARY L134-136](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L134-L136) |
-| N16 | Choosing M^{pqr} labels by proximity | The 31 December triage reports 8114, 765 and 81 coprime label sets with relative errors in g_Y²/g₂² within 10⁻³, 10⁻⁴ and 10⁻⁵ (p,q ≤ 80, r ≤ 1000, n ≤ 6). A charge selection rule remains open ([#21](https://github.com/arivero/physres5/issues/21)). | [chats-regge-kk mpqr-weak-angle-scan L98-128](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/mpqr-weak-angle-scan.md#L98-L128) |
+| N16 | Choosing M^{pqr} labels by proximity | The small scan (p,q ≤ 30, r ≤ 300, n ≤ 3) counts 138 distinct q/p shapes within 10⁻³. The 31 December triage reports 8114, 765 and 81 coprime label sets with relative errors in g_Y²/g₂² within 10⁻³, 10⁻⁴ and 10⁻⁵ (p,q ≤ 80, r ≤ 1000, n ≤ 6). A charge selection rule remains open ([#21](https://github.com/arivero/physres5/issues/21)). | [chats-regge-kk mpqr-weak-angle-scan L98-128](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/mpqr-weak-angle-scan.md#L98-L128) |
 | N17 | Point-evaluation row for the hypercharge length | 1/α = 1886.7, a factor 13.77 off | [chats-regge-kk codexVersion L3677-3790](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex#L3677-L3790) |
 | N18 | Hodge step equation with the KLT volume metric | needs a metric ratio 6.19; the metric supplies 0.296 to 2.667 | [chats-regge-kk codexVersion L2308-2446](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex#L2308-L2446) |
 | | **Strings and branes** | | |
@@ -241,6 +241,10 @@ Each result applies under the assumptions in its row. Follow the proof links to 
   coincidences (signed-dv C7).
 
 ## 6. Partner branch, scalar functional and α (D-partner)
+
+With the historical $(v,M_Z)=(246.21965,91.1876)$ GeV, the separate
+radion estimate $\sqrt{v M_Z/2}$ is 105.95 GeV. The archived 107 GeV
+rounding obscures its difference from the 106.58 GeV neutral anchor.
 
 - **Candidate F_sc.** |x₋(3/4)| ↔ m_H² and |x₋(2)| ↔ v²/2 (signed-dv;
   golden2 reads them as v/2 and v/√2; weak reads the first as the bare

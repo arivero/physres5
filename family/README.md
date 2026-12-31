@@ -35,6 +35,9 @@ preserves earlier drafts, reports and file manifests. For example, use
 `git show f1d01bc:family/dv2/SUMMARY.md` for its original file list. Some
 source notes cited by those projects were never imported. Their references
 identify provenance and require independent verification before use.
+Earlier PDF editions of the Claude draft, the PRL letter and supplement,
+and the dv2 self-consistency draft are historical copies. Their TeX sources
+are available at the pre-triage revision linked above.
 The active [manuscript](../manuscript/main.pdf) now places the chain tests
 in Appendix C and the signed branches in Appendix D. Older project labels
 refer to the [earlier layout](../manuscript/mainlargo.pdf).

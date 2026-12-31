@@ -200,9 +200,7 @@ named group-action or boundary operator
   -> mu_r and shifts are computed independently.
 ```
 
-Together with the KK covariant-derivative normalization result, this gives a coherent route:
-ordinary KK symmetry can protect the dimensionless group-action multiplier, while a relative
-source can protect the signed coefficient.
+This algebra is conditional. A physical KK source must supply both the group-action multiplier and the observable whose variation fixes the signed coefficient.
 
 ## Counterargument
 

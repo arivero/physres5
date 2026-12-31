@@ -16,13 +16,13 @@ targets); App-E (dimensional interpolation); §08 (global form).
   `OPUS_IDEAS.md` (2026-07-01) holds three follow-up proposals from a later
   review.
 - **Siblings:** successor of `kkorchestra` (see `../kkorchestra/SUMMARY.md`).
-  It symlinks that workspace read-only: `CLAIMS.md`, `wastebook.md`, `docs/`,
+  The original workspace linked the initial claims, `wastebook.md`, `docs/`,
   `sources/`, `archive/`, `tasks/`, plus `prior-notes/`, `prior-out/`,
   `calc-history/`, `PRIOR-AGENTS.md` and `PRIOR-NOTES-INDEX.md`. Only
   `notes/`, `out/`, `sources-local/`, the charter and `OPUS_IDEAS.md` were
   authored here, and no symlink was followed or copied. The sibling `dvFable`
   imports kkFable's results in
-  `../dvFable/notes/2026-06-12-kkfable-cross-import.md`: the c = 1 lock, the
+  [its comparison of the two projects](../dvFable/SUMMARY.md): the c = 1 lock, the
   bare-Casimir objection, the N5 assignment obstruction, the N3 free-modulus
   angle, and the didactic paper as a style model.
 - **Method:** pencil-and-paper derivations under the inherited no-Python
@@ -50,6 +50,12 @@ $U(1)_{1,1}=Z(U(2))\subset S(U(2)\times U(1))\subset SU(3)$.
 The vertical $\mathfrak m_0$ and base $\mathfrak m_3$ have metric
 parameters $x_1,x_2$, with $t=x_1/x_2-1$. Use $I$ for fibre spin and
 $J=j(j+1)$ for the secular invariant.
+
+**Triality convention.** The updated [matter calculation](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
+uses $6Y\equiv 2t(\lambda)+3(2I_w)\pmod 6$ with its choice of colour
+triplet. In this convention the negative triality sign in the archived
+option B verdicts, line 28, must be reversed. The unchanged historical
+N5 pointer to T5 refers to [this calculation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md).
 
 **Scope.** The isometry algebra has rank three. The isotropy circle has
 zero right Killing field. The elementary function and Dirac tests cover

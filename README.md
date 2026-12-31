@@ -1,6 +1,6 @@
 # DeVries String agentic manuscript project
 
-This repository is a Codex-ready research workspace for turning the current DeVries String paper into a complete manuscript of up to 50 pages. The [GPT-6 model assignments](AGENTS.md#agent-models) cover analytical calculations, source audits, manuscript expansion, LaTeX compilation, independent referees, conceptual review and editing.
+This repository develops the DeVries String manuscript. Start with the [main PDF](manuscript/main.pdf), [open questions](OPEN_ISSUES.md) and [family index](family/README.md). The [GPT-6 model assignments](AGENTS.md#agent-models) cover analytical calculations, source audits, manuscript expansion, LaTeX compilation, independent referees, conceptual review and editing.
 
 ## Spin and the two negative branches
 
@@ -60,6 +60,14 @@ With leptons at the boundary site, the chain fixes $\sin^2\theta\thinspace M_W^2
 [Charged poles from neutral current data](manuscript/sections/D_theorem_targets.tex#L641) ([issue 9](https://github.com/arivero/physres5/issues/9)) gives a chiral lepton realization and the minimum total photon replica strength for a fixed tree angle product. For two sites, ideal delocalization and the unshifted product predict different W poles from the same neutral data. A continuous deformation of the unrestricted model moves the pole at fixed calibration. A dynamical law for the shifts and profile and the radiative matching remain open.
 
 The massive replicas of the chain supply the vector of a 16-state supersymmetry multiplet ([note](notes/vector_poles_and_multiplets.md), [issue #7](https://github.com/arivero/physres5/issues/7); status: derived at tree level for the free chain, elementary). Their couplings to the boundary currents obey $\sum e_k^2M_k^2=(1+\delta)\thinspace e^2\mu^2$ and vanish in the de Vries limit. The negative root has no residue in a positive chain.
+
+## Reading the project history
+
+The [family index](family/README.md) links each result to its current
+source, including the [combined quartic study](family/golden/golden.md).
+The [review archive](reviews/README.md) gives the commits for earlier
+reports. [The closed ledger](CLOSED_ISSUES.md#chain-studies) separates
+completed studies from unresolved questions retired on GitHub.
 
 ## Repository layout
 

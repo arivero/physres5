@@ -4,6 +4,19 @@ This ledger preserves issues moved out of `OPEN_ISSUES.md` after referee and
 advisor review.  Closure records cite the manuscript state and residual theorem
 targets that remain active elsewhere.
 
+## Signed branches and scalar normalization, 31 December 2026
+
+The [calculation](manuscript/sections/E_signed_currents.tex) and
+[dated comparison](reviews/signed-branch-tests-2026-12-31.md) settle three
+questions about the archived arguments.
+
+- [#12](https://github.com/arivero/physres5/issues/12). The single mixing leaves one field after elimination. The difference of two quadratic energies gives the retained signed form. With a free mass scale the ratio sees one shape parameter. The [stationarity test](family/IDEAS.md) applies to the zeros of the derivative on the physical interval.
+- [#18](https://github.com/arivero/physres5/issues/18). The Fermi scale is an observable defined from the QED-corrected lifetime. The pole-based split, the independent sum, a bounded count of 32 correlated choices and the conditional Higgs value for future comparison are recorded. No global significance or dynamical coefficient is inferred.
+- [#19](https://github.com/arivero/physres5/issues/19). The [weak model summary](family/weak/SUMMARY.md) records the zero diagonal as an assumption, computes the radial curvature in the stated normalization and specifies the rank-one hypothesis behind the projector. A higher-rank change can retain the zero entry and rotate the eigenvectors.
+
+The weak-current assignment, physical exchange, scalar potential and full
+matching remain in [the open ledger](OPEN_ISSUES.md).
+
 ## O1. Derive the W/Z assignment
 
 **Closed in Loop 53.**

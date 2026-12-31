@@ -1,5 +1,15 @@
 # signed-dv family: signed de Broglie–de Vries roots and the κ = 3/8 correction
 
+**Pole comparison, 31 December 2026.** The [dated tests](../../reviews/signed-branch-tests-2026-12-31.md)
+use the 2026 Z pole and the observable Fermi scale. They give
+κ_H = 0.3720 ± 0.0149 and κ_F = 0.37631 ± 0.00072 with W derived from
+the positive roots. The second difference from 3/8 is 1.82 standard
+deviations. The [calculation](../../manuscript/sections/E_signed_currents.tex)
+derives 3/8 as the maximum for a specified normalized exchange. It also
+separates the identification with observables from an identification
+with parameters in the scalar potential. The project verdicts below
+use their original anchors.
+
 ## Publication status (2026-09-24): journal submission paused
 
 Journal submission of this manuscript is paused. Agent-assisted submissions

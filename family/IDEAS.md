@@ -50,13 +50,10 @@ Source names are the folder names under `family/`.
      scheme, the tower extension, the negative-branch matches.
    Count the kernel, the quartic and κ = 3/8 as **one** coincidence
    (marathon Theorems 1–2; signed-dv Vieta identity).
-4. **State one derived result as a result.** The relative-gain Hessian
-   (kkorchestra) and the single-portal Schur completion (chats-regge-kk) are
-   the family's only positive construction of A1 (Sec. 2 below). It reduces
-   A1 to one spectral statement, P†P = J with no shift, plus the choice of
-   gain functional. It fits a short subsection before the theorem targets,
-   in line with physres6's lesson that derived results stay outside the
-   target list.
+4. **Derive the signed form.** The [spin and current calculation](../manuscript/sections/E_signed_currents.tex)
+   uses the kkorchestra difference of energies with P†P = J. Both
+   amplitudes remain in the variation. The single-portal calculation
+   in chats-regge-kk requires an additional diagonal term (§2).
 5. **Write the obstructions into the route sections (6c–6g) and App. D.**
    The determinant obstruction, the single-trace Gram theorem, the resolvent
    requirement and the Hodge positivity bound (Sec. 3 below) each remove a
@@ -83,10 +80,12 @@ Source names are the folder names under `family/`.
   zero-frequency Schur reduction of [[0,√J],[√J,−(J+X)]], so nested
   decimation with uniform rungs (√J, J) ends at λ₊ (marathon). The Schur
   complement reads J/(λ + cJ) = λ (kkorchestra). [A1, D-kernel]
-- **Stationarity form.** V(x) = x⁶/6 + Jx⁴/4 − Jx²/2 has the positive roots
-  as its nonzero extrema; a reduced potential Ax⁶ + BJx⁴ − CJx² reproduces
-  the relation exactly when 2B = 3A and C = 3A, a pass/fail test for any
-  reduction (golden §68). [A1, D-kernel]
+- **Stationarity.** Set u = x². Test whether the zeros of dV/du on
+  0 < u < 1 consist of x₊(J) and whether the derivative changes from
+  negative to positive there. For V = Au³ + BJu² − CJu with A > 0,
+  equality for all J gives 2B = 3A and C = 3A (golden §68). A positive
+  factor in dV/du preserves the test. For instance V = u + J/u + J ln u
+  gives dV/du = (u² + Ju − J)/u². [A1, D-kernel]
 - **Number field.** sin²θ = (19 − 3√19 + 3√3 − √57)/16 lies in ℚ(√3, √19)
   and has minimal polynomial 64x⁴ − 304x³ + 414x² − 190x + 25 (the golden
   quartic). Its four roots are the branch combinations
@@ -103,33 +102,28 @@ Source names are the folder names under `family/`.
 
 ## 2. The coefficient lock: constructions of A1 and the one free number
 
-Six projects isolated the same free number in different notation:
-r = γ/α = 1 (dv2), g²/α = 1 (dvFable), β = α² (kkorchestra), c = 1
-(chats-regge-kk), a/b = 1 (weak), and the operator-norm lock g = 1
-(marathon). dvFable states the full set once:
+Assume the zero entry, a common canonical metric and P†P = x₀J with
+no shift. For mixing αP and diagonal −βPP†, dividing the eigenvalue by
+βx₀ gives x² + Jx − rJ = 0, with r = α²/(β²x₀). Only r enters the pole
+ratio. At r = 1 the derivative of sin²θ with respect to ln r is about
+0.070. Varying x₀ or β at fixed α probes the same parameter. The two
+conditions β = α² and α²x₀ = 1 also specify a mass unit. A separate
+constraint on the unit requires an independent scale measurement.
 
-- **B1** induced gap: Σ_haΣ_ah = Σ_aa, i.e. r = 1;
-- **B2** minimal portal: Σ_hh = 0;
-- **B3** the same kinetic normalization in every channel;
-- the bare Casimir map Σ_aa = J with no level shift, and the scale
-  condition α²x₀ = 1 (kkorchestra).
+**Quadratic forms.**
 
-Generic values give x² + Jx − r²J = 0. Sensitivity at the de Vries point:
-d sin²θ/d ln x₀ ≈ −0.070 and d sin²θ/d ln c ≈ −0.140, so staying inside the
-pole error needs x₀ = 1 within 0.4% and c = 1 within 0.2% (kkorchestra
-curator check); the m_H match needs a/b = 1 within 6×10⁻⁴ (weak).
-
-**Positive constructions.** Three notations for one object:
-
-1. Single-portal Schur completion H_j = [[0, A†],[A, −AA†]] on
-   V_j ⊕ Im A_j with A†A = J (chats-regge-kk; PRL Supplemental Sec. III).
+1. The single-portal block H_j = [[0, A†],[A, −AA†]] on
+   V_j ⊕ Im A_j with A†A = J is an algebraic construction
+   (chats-regge-kk, PRL supplement). A mixing αA and diagonal −g²
+   give x² + g²x − α²J = 0. Eliminating the second field leaves one
+   field, so the claimed retained block needs another interaction.
 2. Relative-gain Hessian: the gain E(q,0) − E(q,p) with
    E = ½‖q − P†p‖² has Hessian [[0,P†],[P,−PP†]]; the baseline
    subtraction gives Σ_hh = 0 and one norm gives c = 1 (kkorchestra).
 3. Single displacement square αμ²‖A†Q − p‖² − αμ²‖p‖², which forces γ = α
    (dv2, milestone 1).
 
-Each moves the lock into the choice of functional. On the round S³ of radius
+The last two forms impose the normalization through a functional. On the round S³ of radius
 R the second form holds exactly at every level with P† = δ and scalar
 harmonics as the h channel, whose Laplacian is the Casimir j(j+1) with no
 shift when c = R/2 (`calculations/squashed_s3_verdict.md`). Supporting pieces:
@@ -279,10 +273,16 @@ within 10⁻³ (chats-regge-kk).
   x₊(2)], a trace identity over both blocks. It holds at −0.9σ on the
   Breit–Wigner anchor and about ±0.3σ on physres5's complex-pole anchor
   (signed-dv); weak found the same identity to 4–5×10⁻⁴.
-- **Rank-1 scalar shift.** Lifting the doublet partner root to m_H with M_W
-  fixed requires δM² = −ΔP₋ along the tachyonic eigenvector; a
-  trace-preserving shift moves M_W to 84.60 GeV (weak). golden §63 states
-  the same lock as a loop condition on the W/Z bracket.
+- **Rank-one scalar shift.** A Hermitian rank-one change at fixed positive
+  eigenvalue must be proportional to P₋. The determinant at that eigenvalue
+  is the original level spacing times the perturbation's positive diagonal
+  entry, up to sign. Its vanishing forces a rank-one change to kill the
+  positive state. Higher rank allows rotations. Eigenvalues p, −n admit
+  the block [[0, √(pn)], [√(pn), p−n]] for any p,n > 0.
+- **Observable test, 31 December 2026.** The [spin calculation](../manuscript/sections/E_signed_currents.tex)
+  obtains κ ≤ 3/8 for normalized exchange between two singlets. The
+  pole-based sum residual is −8.07 ± 27.60 GeV². A canonical potential
+  with quadratic coefficient −n gives a radial mass squared of 2n.
 - **Auxiliary status made explicit.** P_J(x) + λ(x − x₊) moves x₋ and holds
   sin²θ exactly (signed-dv, hans).
 - **α.** The scale tie v = √2·M₋(2) is v = (1+√3)M_Z, 1.18% high, and gives
@@ -375,7 +375,7 @@ within 10⁻³ (chats-regge-kk).
    of the order parameter to the isometry current; de Vries is g = 1.
 4. The CHM interval kernel (physres5 `OPUS_IDEAS.md` #3), built with the
    indefinite ingredient that Sec. 3 requires.
-5. The coefficient test 2B = 3A, C = 3A on a concrete reduction: 6D
+5. Test the stationary point on 0 < u < 1 (§1) in a concrete reduction, e.g. 6D
    Einstein–Maxwell on M₄ × S², or a fixed-J Legendre transform of a DBI +
    Wess–Zumino brane (golden §68).
 6. The running-α inversion Q* with Jegerlehner's Δα_had (arXiv:0807.4206);

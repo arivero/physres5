@@ -1,6 +1,14 @@
 # weak: Casimir-locked seesaw for the electroweak bosons
 
 Curated for physres5 on 2026-09-23. The source repository was read and left unchanged.
+
+**Correction of 31 December 2026.** The [signed-branch derivation](../../manuscript/sections/E_signed_currents.tex)
+distinguishes the negative eigenvalue, the curvature of the canonical
+potential and a pole mass. The quoted 122.39 GeV is the square root of
+the magnitude of a quadratic coefficient. The curvature mass for that
+coefficient is 173.1 GeV. The archived model files preserve the original
+reading.
+
 Numbers were recomputed during curation with M_Z = 91.1876 GeV, M_W = 80.3692 GeV, m_H = 125.20 GeV, v = 246.21965 GeV (from G_F) and m_t = 172.7 GeV.
 The 17 copied scripts were run from a scratch copy on 2026-09-23 and all exit with code 0. seeds.py carries 12 assertions; most others print results and end with one exit status; L_gauge.py, L_scalar.py and recast_91GeV.py contain no check.
 
@@ -40,19 +48,27 @@ The fourth draft, `model/paper/main.tex`, carries the most results and was edite
 
 **Conclusion stated by the authors.** A "numerically suggestive ansatz". Its genuine outputs are M_Z from M_W (−6.8×10⁻⁵, the de Vries quotient) and m_{h,bare} = 122.38 GeV. Δ = (26.42 GeV)² is fitted to m_H. The √C₂ entry and b = 1 remain postulates, the Wigner–Eckart route is excluded, the triplet half of the bidirectional spurion has no mechanism, and the step from scalar eigenvalues to vector masses lacks a derivation.
 
-**Curator's conclusion.** For physres5 this is the most direct test bed of A1 and A3 as a particle model. Its lasting results are the list of failed field-theory routes to the entry condition Σ_ha Σ_ah = J, the reformulation that moves J into the channel metric, the rank-1 structure of any scalar-side shift, and the negative-branch sum rule as an F_sc candidate.
+**Curator's conclusion.** The particle model tests A1 and A3. It records
+failed routes to Σ_ha Σ_ah = J, moves J into the channel metric and
+proposes a rank-one shift and a sum of the two negative magnitudes.
 
 ## 4. Valuable ideas and results
 
-1. **A1 with conventions and postulates separated.** Three structural conditions fix the texture: det < 0; a trace polynomial in C₂ without constant term; a protected zero in the (1,1) slot. The off-diagonal coefficient a is absorbed into m₀ by the kinetic normalization of the protected field, b = 1 is a postulate, and the m_H match needs a/b = 1 to 6×10⁻⁴ (PHASE_1 §2; PAPER.tex §2; main.tex §3; robustness.py).
+1. **A1 assumptions.** The zero in the (1,1) entry is a postulate.
+   The signed diagonal −bJ and mixing a√J then leave the shape
+   (a/b)² after a common mass rescaling. The archived tolerance on a/b
+   applies to the direct eigenvalue identification (PHASE_1 §2).
    *Reason:* an explicit accounting of which parts of A1 are convention and which carry content.
    *Bears on:* A1, D-kernel.
 
-2. **No-go list for the off-diagonal √C₂.** Σ_hh = 0 follows from a ℤ₂ or chiral protection and Σ_aa = J from Φ†T^aT^aΦ. Σ_ha Σ_ah = J has no single-operator renormalizable origin.
+2. **Symmetry tests.** A parity S → −S preserves S² and forbids SΦ for
+   even Φ. A constant shift of S also forbids the nonderivative mixing.
+   The sign and coefficient of Φ†TᵃTᵃΦ are independent choices.
    An adjoint-spurion contraction saturates at j² < j(j+1) (ratio √(j/(j+1)) = 0.577 for the doublet, 0.707 for the triplet); a Hosotani Wilson line gives weight²; loops and heavy-field lifts give C₂.
    The singlet–doublet matrix element of any SU(2) generator vanishes because 1 ⊗ ½ contains no singlet; the axial generator of the SO(4) bidoublet gives Σ|⟨1|T_A|3⟩|² = 3 against the required 2, and every (j, j) parent gives 4j(j+1) ≠ 2.
-   Only the non-analytic operator S√(Φ†T^aT^aΦ) or a representation-dependent coupling reproduces √C₂ (LAGRANGIAN.md L1–L5; LAGRANGIAN_PC.md; PAPER.tex §6(a)).
-   *Reason:* closes the natural field-theory routes to the physres5 entry condition and points to first-order operators whose square gives the block, the D-SUSYQM route.
+   The listed tests in LAGRANGIAN.md L1–L5, LAGRANGIAN_PC.md and PAPER.tex
+   §6(a) leave room for a tensor of modes Dq = (Tᵃq)ₐ with D†D = C₂.
+   This gives the mixing on its image. A physical gauge realization remains open.
    *Bears on:* D-kernel, D-SUSYQM, A1.
 
 3. **The Casimir can live in the channel metric.** Writing the second field as φ = φ̃/√J (its kinetic term then carries 1/J) turns the seed into the J-independent golden-ratio matrix G = μ²[[0, 1], [1, −1]] with channel metric K = diag(1, 1/J); det(G − xK) = 0 is x² + Jx − J = 0 (LAGRANGIAN.md §3; LAGRANGIAN_PC.md §4 item 3 writes the rescaled matrix as C₂·[[0, 1], [1, −1]], which is incorrect; the congruence was verified during curation).
@@ -65,9 +81,13 @@ The fourth draft, `model/paper/main.tex`, carries the most results and was edite
    *Reason:* a first look-elsewhere table for A3 and two rejected selection rules.
    *Bears on:* A3, D-assign.
 
-5. **Rank-1 structure of the scalar-side shift.** Lifting the doublet negative root to m_H with M_W fixed requires δM² = −Δ P₋, with P₋ the projector on the tachyonic eigenvector; for J = 3/4, P₋ = [[½ − √57/38, −2√19/19], [−2√19/19, ½ + √57/38]].
+5. **Rank-one shift.** Fixing the whole positive eigenstate, or
+   restricting to rank one at fixed positive eigenvalue, gives δM² = −Δ P₋.
+   For J = 3/4, P₋ = [[½ − √57/38, −2√19/19], [−2√19/19, ½ + √57/38]].
    A trace-preserving shift moves M_W to 84.60 GeV and a determinant-preserving one to 78.47 GeV; Δ = 698 GeV² = (26.42 GeV)² (PHASE_3 §1; PAPER.tex §4.2).
-   *Reason:* fixes the algebraic form of any scalar-side Δ_match that leaves the physres5 vector datum untouched; golden §63 states the same lock as a loop condition.
+   A general symmetric change can rotate the positive eigenstate at fixed
+   eigenvalue. The [construction](../IDEAS.md#6-partner-branch-scalar-functional-and-α-d-partner)
+   gives an example retaining the zero entry.
    *Bears on:* D-partner, D-pole.
 
 6. **Negative-branch sum rule.** m_H² + v²/2 = μ²(|x₋(3/4)| + |x₋(2)|) holds to 4.1×10⁻⁴ with μ from M_W and 5.4×10⁻⁴ with μ from M_Z (19–25 GeV² out of 45 987 GeV²) (main.tex §7).
@@ -99,7 +119,12 @@ The fourth draft, `model/paper/main.tex`, carries the most results and was edite
 
 1. **Scalar eigenvalues identified with gauge-boson masses by postulate** (criticism.md #1). With the paper's own Lagrangian, M_W = gv/2 comes from |D_μH|² with free g and g′; the triplet eigenvalue has no route to the Z mass, and a triplet VEV large enough to matter would break ρ = 1. codexModel.tex abandons the identification for this reason. *Bears on:* D-pole, D-assign: physres5 must supply the map from a kernel eigenvalue to a vector pole on the admissible vacuum ray.
 
-2. **Higgs formula inserted after the Lagrangian** with free quartics (criticism.md #2). The later Q2 computation shows m²_{h,bare} = m₀²|λ₋(2)| at tree level in canonical normalization and needs λ_h^eff = 0.247 for the observed v, four times the composite-Higgs estimate 0.06 (main.tex §12, Q2). *Bears on:* D-partner.
+2. **Higgs curvature** (criticism.md #2, main.tex §12, Q2). Set
+   n = m₀²|λ₋(2)| in the archive's dimension notation. For canonical
+   V = −nφ²/2 + λφ⁴/4, stationarity requires λv² = n and V″(v) = 2n.
+   The quoted λ ≃ 0.247 fixes the vacuum for that n. Interpreting n as
+   the physical squared mass would require halving the quadratic
+   coefficient and rematching the quartic. *Bears on:* D-partner.
 
 3. **Counting and circularity** (criticism.md #3, criticism2.md #2, ADVERSARIAL #2–3): M_W is an anchor, Δ is fitted, and an early draft claimed ten-digit agreement for sin²θ_W. The Standard Model already predicts M_W from (M_Z, G_F, α) at the sub-permille level through Δr.
 

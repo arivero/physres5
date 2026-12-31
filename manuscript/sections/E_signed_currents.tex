@@ -1,0 +1,510 @@
+\section{Spin, signed branches and neutral currents}
+\label{app:signed-currents}
+% Status: derived for a reduced quadratic functional and a specified exchange.
+% The identification with electroweak observables and the source matching are open.
+
+A single internal spin action gives both blocks of Eq.~\eqref{eq:QJ}.
+The signed extension of the de Vries relation \cite{SignedArchive}
+proposes opposite shifts of their negative eigenvalues. We derive
+$3/8$ as the maximum coefficient for one normalized exchange and test
+the sum of the magnitudes independently of that exchange.
+
+\subsection{One internal action and its limits}
+
+Let $V=\mathbb C^2$. Apply the same $U\in SU(2)$ to $V$ and by conjugation
+to $\operatorname{End}_0 V$, the traceless matrices. With the ordinary and
+Hilbert--Schmidt metrics, respectively, the Hermitian generators are
+$t_a=\sigma_a/2$ and $[t_a,\cdot]$. The Pauli identity
+$\sum_a\sigma_a X\sigma_a=2\operatorname{tr}(X)1-X$ gives
+\begin{equation}
+ \sum_a t_a^2=\tfrac34 1,\qquad
+ \sum_a[t_a,[t_a,X]]=2X-\operatorname{tr}(X)1 .
+ \label{eq:shared-spin}
+\end{equation}
+These spaces occur for a doublet and its traceless current. Write $T_a$
+for their joint generators, $Dq=(T_aq)_a$ and $C=D^\dagger D$.
+Use $p\in\operatorname{im}D$, with the product metric on its three
+components. Consider the signed quadratic functional
+\begin{equation}
+ {\cal B}=\mu^2\big(\|q\|^2-\|q-D^\dagger p\|^2\big).
+ \label{eq:signed-functional}
+\end{equation}
+For $Cw=Jw$, $\|w\|=1$, the orthonormal pair $(w,0),(0,Dw/\sqrt J)$
+reduces its Hermitian form to $Q(J)$. The same norm in the two squares
+cancels the first diagonal entry. The mixed and last entries follow from
+one occurrence and two occurrences of $D$, respectively.
+This implements the difference of quadratic energies in
+Ref.~\cite{SpinArchive}. Both amplitudes are retained.
+
+The choice of functional has physical content. The parity $q\mapsto-q$
+allows $\|q\|^2$ and forbids the mixing for even $p$. A single mixing
+$2\alpha\operatorname{Re}\langle p,Dq\rangle-g_0^2\|p\|^2$
+has polynomial $x^2+g_0^2 x-\alpha^2J$. Eliminating $p$ leaves only
+$\alpha^2\|Dq\|^2/g_0^2$. A term $-DD^\dagger$ in a retained block
+requires separate justification. More generally, take
+$D_0=\sqrt{x_0}D$, off-diagonal $\alpha D_0$ and lower diagonal
+$-\beta D_0D_0^\dagger$. Measuring the eigenvalue in units of $\beta x_0>0$
+gives $x^2+Jx-rJ=0$ with $r=\alpha^2/(\beta^2x_0)$.
+A free overall mass leaves one shape parameter. Equation~\eqref{eq:signed-functional}
+sets $r=1$ and assumes the zero entry.
+
+There are two obstructions to using this functional directly for vectors.
+Both massive vectors have spatial spin one. Under the weak group the
+gauge fields before breaking transform as $\mathbf3\oplus\mathbf1$.
+They have Casimirs $2,0$, including $2$ for the charged generators.
+Also $\det Q(J)=-\mu^4 J<0$. A stable quadratic vector mass form with
+positive kinetic metric has nonnegative eigenvalues. Minimizing it over
+heavy fields preserves positivity. Equation~\eqref{eq:signed-functional}
+describes a difference of responses.
+If the two positive values are assigned to a single-doublet tree theory,
+$W^2<Z^2$ for nonzero hypercharge coupling and
+$x_+'=(1-x_+)/(2x_++J)>0$ fix the order. The coupling of the doublet
+channel to the charged pole remains a hypothesis.
+
+\subsection{A normalized exchange on the negative modes}
+% Status: conditional construction and obstruction within specified classes.
+
+Order the channels by $J_i=(2,3/4)$. Put $B_i=Q(J_i)/\mu^2$ and use the
+unit eigenvectors of Eq.~\eqref{eq:branch-eigenvector}. Their projectors are
+\begin{equation}
+ P_{i-}=\frac{x_+(J_i)1-B_i}{\sqrt{J_i(J_i+4)}},\qquad
+ P_{i+}=1-P_{i-}.
+ \label{eq:normalized-negative}
+\end{equation}
+A Hermitian insertion annihilating the positive subspace acts within
+the negative subspace. For one copy of each spin, invariance then
+gives $d_i P_{i-}$ per block, with the identity on the spin indices.
+Even fixing just the positive eigenvalue suffices if the change per
+block is Hermitian of rank one. In the eigenbasis the determinant at
+the old positive eigenvalue changes by the signed level spacing times
+the positive diagonal entry of the perturbation. That entry must
+vanish, hence so must its row and column for rank one. A common
+change of the off-diagonal coefficient cannot yield $d_1=-d_2\ne0$.
+Its required change divided by $\sqrt{J_i}$ is
+$-d_i/\sqrt{J_i(J_i+4)}$, with opposite signs in the two blocks.
+A common constant matrix in the channel basis also fails, since it
+would annihilate two linearly independent positive vectors.
+Holding just the two eigenvalues in a block fixed allows arbitrary
+unitary rotations. For example, eigenvalues $p_0,-n_0$ with
+$p_0,n_0>0$ admit a zero first entry, off-diagonal $\sqrt{p_0n_0}$
+and last entry $p_0-n_0$. Varying $n_0$ here rotates the positive state.
+
+Consider a tower with a real symmetric insertion of entries
+$r_1(J),\sqrt J r_2(J),r_3(J)$ with rational functions $r_i$,
+annihilation of $(\sqrt J,x_+)^t$ implies
+$r_1+r_2 x_+=Jr_2+r_3 x_+=0$.
+At infinitely many distinct positive $J$ this forces all three
+functions to vanish. Otherwise $x_+$ would agree with a rational
+function at infinitely many points, making $J(J+4)$ a rational
+square by the secular equation. The zeros at $0,-4$ have odd order.
+For just two levels real coefficients permit interpolation. With
+rational coefficients even one of the specified levels forces a
+zero insertion there, since $x_+$ is irrational at each level.
+
+For a concrete alternative, perform the exchange on two spin singlets.
+In each $V_j\otimes V_j^*$ take $e_i=1_{V_j}/\sqrt{2j+1}$, the
+identity matrix normalized in the Hilbert--Schmidt metric.
+The internal generators act by left multiplication on the first
+factor. Their squared norm on $e_i$ is $J_i$ even though the
+\emph{diagonal} action leaves $e_i$ invariant. The second factor is
+a spectator for the spin kernel. Contracting the generator index in
+$D$ uses the adjoint metric. Thus $De_i$ is also invariant under the
+diagonal action including that index. The exchange preserves this
+diagonal symmetry. An intertwiner between the original triplet and
+doublet would vanish by Eq.~\eqref{eq:shared-spin}.
+
+On the two singlets the singular values of $D/\|D\|_{\rm op}$ form
+$L=\operatorname{diag}(\sqrt{J_i/2})$. Couple the two unit images
+$De_i/\sqrt{J_i}$ by a Hermitian exchange of norm at most one.
+The resulting matrix on the singlets and the unperturbed positive
+spectrum are
+\begin{equation}
+ T=L\begin{pmatrix}0&u\\ u^*&0\end{pmatrix}L,\quad
+ |u|\le1,\qquad X=\mu^2\operatorname{diag}_i x_+(J_i).
+\end{equation}
+Let $\Psi_i$ be the two amplitudes on $(e_i,0),(0,De_i/\sqrt{J_i})$.
+Set $N_i=\|P_{i-}\Psi_i\|^2$ and $N=\operatorname{diag}(N_1,N_2)$.
+Define the insertion as the derivative of the exchange energy
+$\|[T,X]\|_{\rm HS}^2/4$ along $N$,
+\begin{align}
+ \delta{\cal B}
+ &=\tfrac12\operatorname{Re}\operatorname{tr}
+      \big([T,X]^\dagger[T,N]\big)\nonumber\\
+ &=\kappa(X_1-X_2)(N_1-N_2),\qquad
+ \kappa=\frac{J_1J_2}{2^2}|u|^2=\frac38|u|^2 .
+ \label{eq:exchange-bound}
+\end{align}
+Here $X_i=X_{ii}$. The insertion on the signed operator is
+$+dP_{1-}\oplus(-dP_{2-})$, $d=\kappa(X_1-X_2)$.
+The negative \emph{magnitudes} change by $(-d,+d)$.
+All positive eigenvectors and their overlaps are unchanged exactly.
+Both the seed and the shift scale as $\mu^2$ along a common vacuum
+ray with $\mu\propto v$.
+
+Complete exchange ($|u|=1$) saturates the bound in
+Eq.~\eqref{eq:exchange-bound}. The numerical factor comes from the
+two normalized gradient norms. Selecting the two levels, the negative
+projection, the exchange energy with unit coefficient and complete
+exchange are additional assumptions. An overall Wilson coefficient
+would rescale the bound. The cancellation concerns one magnitude per
+channel. Extending the same shifts to whole multiplets of multiplicity
+one changes the signed trace by $(3-2)d$.
+A hypercharge insertion alone uses $(t_3)^2=1/4$ on a doublet. For
+example, in a one-doublet tree theory a scalar interaction
+$c_Y g'^2 H^\dagger H (N_1-N_2)$ gives $\kappa=2c_Y$ when
+$X_1-X_2=g'^2v^2/4$. In this effective theory $c_Y$ is an independent
+Wilson coefficient, with $3/16$ required for the proposed shift.
+
+\subsection{The sum and the splitting}
+% Status: derived tests of the conjectured observable map. Input errors only.
+
+Let $Z^2=\operatorname{Re}s_{p,Z}$, $W^2=\operatorname{Re}s_{p,W}$ and
+$F^2=1/(2\sqrt2 G_F)$. This $F$ denotes a measured low-energy scale,
+distinct from a modulus decay constant. Put
+\begin{equation}
+ \begin{gathered}
+ b=\sqrt3-1,\quad a=(\sqrt{57}-3)/8,\quad C_*=a/b,\\
+ k=2+\sqrt3,\qquad A=\frac{\sqrt{57}+3}{8(\sqrt3-1)} .
+ \end{gathered}
+\end{equation}
+With $\mu^2=Z^2/b$, the unperturbed negative magnitudes are
+$kZ^2,AZ^2$. The hypothesis identifying the two corrected magnitudes
+with observables is
+\begin{equation}
+ F^2=kZ^2-d,\qquad m_H^2=AZ^2+d .
+ \label{eq:signed-observables}
+\end{equation}
+It gives a test for \emph{every} opposite insertion, including zero,
+\begin{equation}
+ \mathcal R=F^2+m_H^2-(k+A)Z^2=0 .
+ \label{eq:split-free}
+\end{equation}
+This equality uses one copy of each branch. The identification in
+Eq.~\eqref{eq:signed-observables} is needed even for the sum.
+
+Use the 2026 mass and width inputs of Sec.~\ref{sec:current-wz-input}
+and Eq.~\eqref{eq:bw-pole-mass-width}. We use the listed Higgs mass
+$125.13(11)\GeV$ as the narrow-state pole estimate and
+$G_F=1.1663785(6)\times10^{-5}\GeV^{-2}$
+\cite{PDGListings2026,PDGHiggs2026,PDGElectroweak2026}.
+The Fermi-theory QED correction is included in extracting $G_F$ from
+the muon lifetime. The definition of $F$ needs no running vacuum
+expectation value. The earlier reference input in
+Sec.~\ref{sec:pole-absolute-normalization} changes $\mathcal R$ by
+$-0.0052\GeV^2$.
+
+For independent input errors write $\sigma_{Y^2}=2Y\sigma_Y$ and
+$\sigma_{F^2}=F^2\sigma_{G_F}/G_F$. Then
+\begin{align}
+ \sigma_{\mathcal R}^2
+ &=\sigma_{F^2}^2+\sigma_{m_H^2}^2+(k+A)^2\sigma_{Z^2}^2,\nonumber\\
+ \mathcal R&=(-8.07\pm27.60)\GeV^2,\nonumber\\
+ m_{H,\mathrm{sum}}&=\sqrt{(k+A)Z^2-F^2}
+                   =125.1622(81)\GeV .
+ \label{eq:sum-result}
+\end{align}
+The residual is $-0.29$ standard deviations. This test is independent
+of both $W$ and $\kappa$.
+
+For the split put $D_W=Z^2-W^2$. The two inferred coefficients are
+\begin{equation}
+ \kappa_F=\frac{kZ^2-F^2}{D_W},\qquad
+ \kappa_H=\frac{m_H^2-AZ^2}{D_W}.
+ \label{eq:two-inferred}
+\end{equation}
+Their difference $\kappa_H-\kappa_F=\mathcal R/D_W$ repeats the sum test.
+For the internal spectrum $D_W=(1-C_*)Z^2$.
+A separate diagnostic inserts the measured $W$ only in $D_W$ and
+keeps the same $Z$ anchor. It relaxes the positive-root relation.
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+ & $W=\sqrt{C_*}Z$ & $W$ measured\\
+\midrule
+$W$ (GeV) & $80.3446(18)$ & $80.3340(78)$\\
+$\kappa_F$ & $0.37631(72)$ & $0.37596(71)$\\
+$\kappa_H$ & $0.3720(149)$ & $0.3716(148)$\\
+$F_{3/8}$ (GeV) & $174.1106(38)$ & $174.1087(38)$\\
+$m_{H,3/8}$ (GeV) & $125.1525(27)$ & $125.1551(37)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first column $Z^2$ is the only vector input. In the second the
+derivatives of $d$ with respect to $(Z^2,W^2)$ are $(\kappa,-\kappa)$.
+Thus the common $Z$ error enters each row once. The two columns share
+data. For $F=174.10360(4)\GeV$ the first column exceeds the measurement
+by $1.82$ standard deviations at complete exchange. Equivalently, if
+Eq.~\eqref{eq:signed-observables} is exact and $D_W>0$, saturation
+gives the largest allowed charged pole in this class,
+\begin{equation}
+ W\le\sqrt{Z^2-\tfrac83(kZ^2-F^2)}=80.304(20)\GeV .
+ \label{eq:signed-w-upper}
+\end{equation}
+This bound assumes the observed $kZ^2-F^2>0$. It uses the proposed
+Fermi identification. A neutral-current reconstruction below tests
+a different assumption.
+
+\subsection{What the scalar potential predicts}
+% Status: derived for a canonical single radial field.
+
+For Eq.~\eqref{eq:higgs-potential} write $X_H=H^\dagger H=\phi^2/2$
+along a canonical neutral ray. With $m^2<0$ and $\lambda>0$,
+\begin{equation}
+ V'(\phi)=\phi(m^2+\lambda\phi^2),\quad
+ v^2=-m^2/\lambda,\quad V''(v)=-2m^2.
+ \label{eq:signed-curvature}
+\end{equation}
+Consequently setting $m^2=-AZ^2$ gives $173.02\GeV$ at tree level.
+Using $m^2=-(AZ^2+d)$ with complete exchange and $W^2=C_*Z^2$
+gives $176.99\GeV$. Both tree values exceed the measured Higgs mass
+under the canonical one-field assumption.
+In the archived scalar model \cite{SignedArchive} the corresponding
+unshifted magnitude $122.39\GeV$ uses a different anchor. Its canonical
+curvature mass is $\sqrt2$ times that number.
+
+A potential with a specified minimum $F_0^2=v^2/2$ can instead be
+written as $\lambda(X_H-F_0^2)^2$. Varying $\lambda$ at fixed $F_0$
+leaves all tree vector masses and residues unchanged and gives
+$m_{h,\mathrm{curv}}^2=4\lambda F_0^2$.
+The two magnitude assignments would require
+$\lambda=(AZ^2+d)/[4(kZ^2-d)]$ at tree level, about $0.12917$
+for complete exchange. The signed functional supplies no such
+quartic. The classical recombination direction of
+Ref.~\cite{ChargedRecombination} is flat. Its lifting potential,
+radial normalization and curvature-to-pole correction are required
+for a Higgs prediction.
+
+\subsection{Reconstruction from a neutral source}
+% Status: derived for two canonical neutral poles and a single charged pole.
+
+Here $M_\pm^2$ denote two positive neutral squared masses. Use
+Eq.~(17) of Ref.~\cite{NeutralTransition} for the difference of the
+component sources of a weak doublet, $J_3=1$, $J_a=J_b=0$. The source
+sees a photon of residue $e^2$ and the $Z_0$ direction in the massive
+plane. For a real mass matrix with orthonormal eigenvectors $n_i$,
+\begin{gather}
+ {\cal M}^2=\begin{pmatrix}z_0&\omega z_0\\
+                  \omega z_0&M_0^2+\omega^2z_0\end{pmatrix},
+ \quad R_i=g_2^2(1-s_g^2)n_{i,1}^2,\nonumber\\
+ s_g^2=e^2/g_2^2,\qquad
+ S=e^2+R_-+R_+,\quad S_1=\sum_{i=\pm}R_iM_i^2 .
+\end{gather}
+Completeness gives $S=g_2^2$ and
+$S_1=g_2^2(1-s_g^2)z_0$. With only doublet condensates,
+$W^2=(1-s_g^2)z_0=g_2^2v^2/4$. The first two moments give
+\begin{align}
+ W_{\rm res}^2&=\frac{R_-M_-^2+R_+M_+^2}{e^2+R_-+R_+},
+ \qquad F_0^2=\frac{2S_1}{S^2},\label{eq:reconstructed-w}\\
+ \omega^2&=\frac{R_-R_+(M_+^2-M_-^2)^2}{S_1^2} .
+ \label{eq:reconstructed-variance}
+\end{align}
+The second equation follows from
+$[({\cal M}^2)^2]_{11}-z_0^2=\omega^2z_0^2$.
+This tests the mixing independently of the first moment.
+The photon must be retained in $S$. A single $Z$ line shape and the
+electric charge leave $R_+$, $M_+$ and the projection onto this
+source undetermined. Neither column of the preceding table constitutes
+a measurement of these residues. Radiative self-energies, continuum
+weight or additional charged exchange require new matching.
+
+Identify $Z^2=M_-^2$ at tree level. The first moment gives a useful
+sign test,
+\begin{equation}
+ \frac{W_{\rm res}^2}{Z^2}=1-s_g^2+h,\qquad
+ h=\frac{R_+}{S}\left(\frac{M_+^2}{M_-^2}-1\right)\ge0 .
+ \label{eq:heavy-residue-shift}
+\end{equation}
+In particular the de Vries ratio requires $s_g^2=1-C_*+h$.
+The neutral data alone give a joint tree test. Writing
+$c_{\rm res}=S_1/(S M_-^2)$, one would need
+\begin{equation}
+ c_{\rm res}=C_*,\qquad
+ \frac{2c_{\rm res}}{S}=k-\kappa(1-c_{\rm res})
+ \label{eq:residue-scale}
+\end{equation}
+if the shifted magnitude fixes $F_0^2$. The second condition follows
+by dividing the expression for $F_0^2$ in
+Eq.~\eqref{eq:reconstructed-w} by $M_-^2$. Eliminating $S$ gives
+\begin{equation}
+ e^2=\frac{2C_*(1-C_*+h)}{k-\kappa(1-C_*)}.
+ \label{eq:neutral-charge-test}
+\end{equation}
+Thus the neutral data test an absolute charge as well as a mass ratio.
+
+For inverse squared couplings $K_i$, $K_Q=K_2+K_Y$ and
+$s_g^2=K_2/K_Q$. The plane of Ref.~\cite{NeutralTransition} has
+$K_Y=3K_2+8K_3/3$. The quadric of Ref.~\cite{ChargedRecombination}
+has $K_Y=13K_2/3+4K_3/3$. Only the latter gives
+\begin{equation}
+ \frac{W_{\rm res}^2}{Z^2}
+ =\frac{13}{16}+\frac{\alpha}{4\alpha_3}+h>\frac{13}{16},
+ \qquad \frac{\alpha}{\alpha_3}=\frac{K_3}{K_Q}>0 .
+ \label{eq:signed-quadric}
+\end{equation}
+Hence $W_{\rm res}>82.16\GeV$ at the specified $Z$. Since $C_*<0.78$,
+the quadric fails the first test for every nonnegative $h$.
+Even allowing a variable $W$ in the splitting, Eqs.~\eqref{eq:exchange-bound}
+and \eqref{eq:signed-quadric} imply
+$F^2>(k-9/128)Z^2$ and $m_H^2<(A+9/128)Z^2$ under the magnitude
+map. The limiting values are $174.43\GeV$ and $124.71\GeV$ at the
+central $Z$ input. These are tree restrictions on the quadric and
+this insertion.
+
+\subsection{Independent matching and what the spectrum leaves free}
+% Status: tree matching and restricted heavy thresholds derived. Full model open.
+
+Take the kinetic coefficients, normalized doublet vacuum $v$, and
+lepton charges as source inputs. Define
+$\alpha_0=1/(4\pi K_Q)$, $G_0=1/(\sqrt2 v^2)$ and
+\begin{equation}
+ \alpha(0)=\frac{\alpha_0}{1+\delta_e},\qquad
+ G_F=G_0(1+\delta_\mu).
+ \label{eq:signed-matching}
+\end{equation}
+At tree level the massless residue gives $1/K_Q$. For standard light
+lepton currents a single charged exchange gives
+$G_F/\sqrt2=g_2^2/(8W^2)=1/(2v^2)$. Equivalently
+$G_0=S^2/(4\sqrt2 S_1)$. The extra neutral vector
+contributes $(\delta_e,\delta_\mu)=(0,0)$ at this order. The regular
+part of its neutral exchange cannot change a photon residue or mediate
+the flavour-diagonal charged currents of muon decay. At this order the
+effective correction to the angle product in
+Eq.~\eqref{eq:pole-hepfit-drbar} is nevertheless $-h/s_g^2$. The
+factor $1-W^2/Z^2=s_g^2-h$ distinguishes it from a charge threshold.
+
+There is a test independent of the scalar identification.
+Absorb any momentum-independent kinetic corrections into
+the $K_i$ used in the pole matrix and in both current amplitudes.
+Use $\delta_e,\delta_\mu$ for the remaining matching terms in this
+convention. Since $s_g^2 W^2=\pi\alpha_0/(\sqrt2 G_0)$,
+the target $W^2=C_*Z^2$ requires
+\begin{align}
+ (1+\delta_e)(1+\delta_\mu)
+ &=(1+\Delta\bar r_{\rm req})
+    \left(1+\frac{h}{1-C_*}\right),\nonumber\\
+ 1+\Delta\bar r_{\rm req}
+ &=\frac{\sqrt2 G_F C_*(1-C_*)Z^2}{\pi\alpha(0)} .
+ \label{eq:residue-matching}
+\end{align}
+If these kinetic terms exhaust the corrections, the first line has
+left side one. It would require
+$h=-(1-C_*)\Delta\bar r_{\rm req}/(1+\Delta\bar r_{\rm req})
+=-0.00780$, in conflict with Eq.~\eqref{eq:heavy-residue-shift}.
+This excludes a common constant kinetic renormalization as the sole
+remedy, even with arbitrary coefficients. Momentum dependence and
+additional charged-current amplitudes lie outside this argument.
+
+One calculable contribution beyond tree level comes from the
+vectorlike spectrum. To display this term separately we now use the
+kinetic coefficients \emph{before} the pair correction as reference
+inputs in Eq.~\eqref{eq:signed-matching}. Assume complete chiral
+supermultiplet pairs with gauge-invariant masses $m_i$ above the
+weak scale and below a fixed scale $\Lambda$. Take degenerate masses
+within each pair, no direct lepton or Higgs Yukawa couplings for
+these pairs and fixed renormalized $v$. Work below the extra
+Abelian threshold with the three Standard Model gauge factors.
+Define $L_D,L_d$ by summing $\ln(\Lambda/m_i)/(8\pi^2)$ over,
+respectively, colourless doublet pairs of $|Y|=1/2$ and colour
+triplet weak-singlet pairs of $|Y|=1/3$. The index of one chiral
+multiplet enters the one-loop gauge coefficient with unit weight
+\cite{MartinVaughn}. Each fundamental contributes $1/2$, and the
+Abelian index is the sum of $Y^2$ over components. Integrating
+$dK_i/d\ln Q=-b_i/(8\pi^2)$ gives the changes due to these pairs,
+\begin{gather}
+ \delta K_2=L_D,\quad \delta K_3=L_d,\quad
+ \delta K_Y=L_D+\tfrac23 L_d,\nonumber\\
+ \delta_e^{\rm pairs}=\frac{2L_D+2L_d/3}{K_Q^{(0)}},\qquad
+ \delta_\mu^{\rm pairs}=0,\label{eq:pair-shifts}\\
+ \delta\!\left(K_Y-\tfrac{13}3 K_2-\tfrac43 K_3\right)
+ =-\tfrac{10}3 L_D-\tfrac23 L_d .
+ \label{eq:pair-delta}
+\end{gather}
+Here $K_Q^{(0)}$ is the reference value before adding these logarithms.
+The pair correction to the inverse charged propagator in connection
+units is proportional to momentum squared. It vanishes at zero
+momentum, explaining the second result in Eq.~\eqref{eq:pair-shifts}.
+These expressions isolate the leading gauge logarithms. A count of
+modes at two different vacua cannot specify the sums.
+
+There is a mass-independent consequence. If the quadric relation
+holds at the reference point and these pair terms are the only
+changes, put $t=\delta_e^{\rm pairs}$. Positivity of the logs gives
+$L_D\le t K_Q^{(0)}/2$. Thus
+\begin{equation}
+ s_g^2<\frac{3/16+t/2}{1+t},\qquad
+ t>\frac{1-C_*-3/16}{C_*-1/2}=0.12857\ldots
+ \label{eq:minimum-pair-charge}
+\end{equation}
+where the second inequality is necessary to reach $C_*$ even at
+$h=0$. The ratios use the one-loop evolution of inverse couplings.
+Finite thresholds, further running or new operators would change
+the test.
+
+For an independent muon-decay contribution, suppose two distinct
+light lepton doublets and a charged scalar singlet of mass $m_S$
+survive, with interaction
+$yS^+(\nu_e\mu-e\nu_\mu)+{\rm h.c.}$ in left-handed spinors.
+Tree exchange gives the cross term in
+$|y|^2|\nu_e\mu-e\nu_\mu|^2/m_S^2$. A Fierz rearrangement adds
+$|y|^2/(2m_S^2)$ to the magnitude $2\sqrt2 G_0$ of the charged
+left-current coefficient. Hence
+\begin{equation}
+ \delta_\mu^{S}=\frac{|y|^2 v^2}{4m_S^2},\qquad
+ \delta_e^{S}=0\quad\text{at tree level}.
+ \label{eq:leptonic-variation}
+\end{equation}
+In the flavour-summed convention of Ref.~\cite{FelklSinglet},
+$y=2y_h^{e\mu}$. The hypercharges allow this coupling.
+The compact example has one net chiral family and gives no such
+two-flavour coupling calculation. Varying $y$ preserves the vector
+spectrum and changes the muon rate. Varying the heavy masses in
+Eq.~\eqref{eq:pair-shifts} changes the charge matching. The specified
+spin action leaves both variations free. Full matching needs the heavy
+spectrum, matching scale, kinetic metrics, lepton profiles and
+couplings, and the finite propagator, vertex and box contributions
+after subtraction of Fermi-theory QED \cite{PDGElectroweak2026,Dubovyk2026}.
+
+\emph{Comparison with required shifts.}
+If the negative magnitude is a source value $F_0^2=B Z^2$ with
+$B=k-\kappa(1-C_*)$, the one-doublet, one-neutral-pole tree hypothesis
+gives
+\begin{equation}
+ \alpha_0=\frac{C_*(1-C_*)}{2\pi B},\qquad
+ G_0=\frac{1}{2\sqrt2 B Z^2}.
+\end{equation}
+Using $\alpha(0)^{-1}=137.035999177$ as in
+Sec.~\ref{sec:pole-absolute-normalization} and inverting
+Eq.~\eqref{eq:signed-matching} gives
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+Source condition & required $\delta_e$ & required $\delta_\mu$\\
+\midrule
+$B=k$ & $0.012917$ & $0.023013$\\
+$B=k-\tfrac38(1-C_*)$ & $0.036145$ & $0.000080$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two rows have the same product
+$(1+\delta_e)(1+\delta_\mu)=1.036228$ up to rounding. These are
+inverse constraints. In a two-pole model obeying
+Eq.~\eqref{eq:neutral-charge-test} the required $1+\delta_e$ is
+multiplied by $1+h/(1-C_*)$. If either tabulated reference charge were imposed
+on the quadric, the pair contributions alone could not supply the
+kinetic change in Eq.~\eqref{eq:minimum-pair-charge} within that
+charge budget. The actual quadric action fixes neither reference
+charge absolutely.
+
+Finally suppose the positive branches already match the poles and
+write $m_H^2=AZ^2+d+\Delta_H$ for a source-to-pole correction.
+If the insertion fixes $F_0^2=kZ^2-d$, Eq.~\eqref{eq:signed-matching}
+gives
+\begin{equation}
+ \mathcal R=\Delta_H-F_0^2\frac{\delta_\mu}{1+\delta_\mu}.
+ \label{eq:sum-matched}
+\end{equation}
+The observable sum test is independent of the assumed split.
+Promoting the same sum to a relation among source parameters requires
+control of both matching terms.

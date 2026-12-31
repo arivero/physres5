@@ -192,25 +192,7 @@ never built.
     physres5's Appendix D acceptance criterion. Condition 4 is the most
     useful: a valid principle must explain why Sugawara fails.
 
-## Negative results worth keeping
-
-- Candidates (b'), (b), (d) and (h) are closed, as tabled above.
-
-- **The orbit reading (c)** is at best a mnemonic for the gap form. No
-  published action derives the period condition.
-
-- **Geometric map selection** is answered negatively by the vertex/gap
-  split.
-
-- **Withdrawn claims:**
-  - "kappa = 1 from the canonical `X^2/2` norm";
-  - "0.42 sigma";
-  - dv2's "conditional gauge pass" (it was only internal covariance);
-  - dv2's three in-loop articles, labelled "displacement activity" in the
-    goals.
-
-- **Correction:** Manton's SU(3) value is `sin^2 = 3/4`; 1/4 belongs to G2.
-  This affects dv2 `AGENT.md`, `claudeFinal.tex` and the PRL.
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -238,39 +220,3 @@ never built.
 
 - **Iteration 4's arguing-for output is missing.** The geometric embedding
   and the paper wait for a terminal state.
-
-## Manifest of copied files
-
-All files are byte-identical copies; none was edited. The scripts need
-SymPy and NumPy; all eight exited 0 when re-run on 2026-09-23.
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `README.md` | 2097 | mission and layout (symlink paths refer to dv2) |
-| `GOALS.md` | 9863 | goal tree, terminal standards, anti-goals, protocol |
-| `notes/LOG.md` | 15586 | loop log, iterations 0-4 |
-| `notes/2026-06-11-empirical-scorecard.md` | 2897 | frozen datum |
-| `notes/2026-06-11-forcing-candidates-ledger.md` | 14052 | candidate ledger |
-| `notes/2026-06-11-iter1-gauge-lock-verdict.md` | 6171 | iteration 1 |
-| `notes/2026-06-11-iter2-boundary-verdict.md` | 4992 | iteration 2 |
-| `notes/2026-06-12-iter3-ghu-verdict.md` | 5411 | iteration 3 |
-| `notes/2026-06-11-quadratic-shape-inventory.md` | 3714 | `(c1,c2)` family |
-| `notes/2026-06-12-kkfable-cross-import.md` | 4481 | sister-run import |
-| `calc/devries_core.py` | 2766 | forms, values, residues, Sugawara control |
-| `calc/scorecard_2026.py` | 3615 | pulls, pole shift, uniqueness |
-| `calc/iter1_gauge_lock.py` | 7740 | iteration 1, arguing-for algebra |
-| `calc/iter1_adversary_checks.py` | 5259 | iteration 1, arguing-against algebra |
-| `calc/iter2_boundary_checks.py` | 3329 | KSRF, CDD, bootstrap |
-| `calc/iter3_checks.py` | 5834 | Gram theorem, Manton and monopole controls |
-| `calc/iter4_orbit_checks.py` | 3945 | orbit weights |
-| `calc/quadratic_shape_family.py` | 2724 | shape inventory |
-
-Total 0.10 MB (18 files).
-
-**Not copied:** `AGENTS.md`, `OPUS_IDEAS.md`, the 16 loop PROMPT/OUT agent
-logs, and the symlinks.
-
-Mentions of `PRIOR-AGENT.md` and `loop-history/` now correspond to
-`family/dv2/AGENT.md` and `family/dv2/loop/` (a subset). References to
-`loop/OUT-*` are dangling. There are no absolute paths, emails or tokens.
-

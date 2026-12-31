@@ -1,7 +1,6 @@
 # physres6: a PRL spin-off on electroweak couplings fixed by Kaluza–Klein moduli
 
-Curated 2026-09-23 for the physres5 family archive. Copied files are unchanged
-from the source; the manifest lists sizes and hashes.
+Curated 2026-09-23 for the physres5 family archive.
 
 Shorthand. physres5 assumptions: **A1** the 2×2 Casimir matrix
 [[0,√J],[√J,−J]]; **A2** pole placement; **A3** the ordered assignment
@@ -185,32 +184,12 @@ M_W = 80.3692, M_Z = 91.1880 and v = 246.22 GeV.
   identification. Taking the other one (v/2, off by −0.58%) as exact gives
   g² = x₊(3/4)/|x₋(3/4)| = 0.43127 and 1/α = 130.60.
 
-## Negative results worth keeping
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
-- **D = 10 "forced by chirality".** Both referees showed that the
-  D = 11 → 10 → 9 interpolation is an analogy, for four reasons:
-  - spacetime dimension is an integer;
-  - no interpolating field is exhibited;
-  - Witten's D = 11 no-go says nothing about chirality for this construction at
-    D = 10;
-  - five internal dimensions is only a lower bound for SU(3)×U(1).
+## Open threads
 
-  The body now calls it motivation, but the abstract still says "forces".
-  Bears on physres5 Appendix E (O10).
-- **Hodge and S² routes.** Q(J) cannot be a Hodge Laplacian, by positivity. S²
-  cannot host the kernel either: as a symmetric space it gives a pure Casimir
-  with no negative diagonal, and it carries integer l only.
 - **Scale tie underived.** The derivation attempt ended PARTIAL. It reduces
   exactly to g² = x₊(3/4)·x₊(2) and goes no further.
-- **Additive Regge label.** J = n + j contradicts the Casimir J = j(j+1) that
-  reproduces 3/4, 2 and 15/4.
-- **Charged reading of the 96.5 GeV slot.** One state cannot be both the neutral
-  γγ excess (spin 0 or 2 by Landau–Yang) and a charged chiral charge-4/3 state.
-  The Letter dropped the charged reading, though `devries_spectrum.py` still
-  prints "chiral 4/3?".
-- **String reading of the negative branch.** The step "M₋² ∝ J, hence a string
-  or D1" used the Casimir as the axis. Against spin, M₋ grows linearly and
-  M₋/√s grows too, so the branch is space-filling and matches no string law.
 - **"The order parameter is the stabilizer".** Bucci (hep-ph/0403012) and
   Haba–Oda (arXiv:1102.1970) establish a link between electroweak breaking and
   radion stabilization. The claim that the order parameter is the complete
@@ -220,8 +199,6 @@ M_W = 80.3692, M_Z = 91.1880 and v = 246.22 GeV.
   1/α(1 GeV) ≈ 134.8–135.3. The scale that returns 135.3 is set by the hadronic
   vacuum polarization, which is the least certain input, so the Letter can claim
   only a low-energy band.
-
-## Open threads
 
 - **Referee items still open in the final `main.tex`:**
   - the abstract says chirality "forces" D = 10;
@@ -257,77 +234,3 @@ M_W = 80.3692, M_Z = 91.1880 and v = 246.22 GeV.
 - **Physics identifications.** The identity of the 96.54 GeV slot is open
   (physres5 O18). The scale tie also has two readings: a top Yukawa y_t ≈ 1 in
   physres6 and a Higgs quartic λ_h ≈ 1 in Rivero 2006.
-
-## Left out of the copy
-
-- **Third-party material.** `references/pdfs/` holds 35 MB of third-party papers
-  and `context/source_fragments/` holds 8 MB of text extracted from them. Cite
-  these instead:
-  - Rivero, hep-ph/0606171;
-  - Witten, Nucl. Phys. B186 (1981) 412;
-  - Henkel–Lauret, arXiv:2605.05406;
-  - Duff–Nilsson–Pope, arXiv:2502.07710 and Phys. Rept. 130 (1986) 1;
-  - Breitenlohner–Freedman, Ann. Phys. 144 (1982) 249;
-  - Hosotani, Phys. Lett. B126 (1983) 309;
-  - Salam–Strathdee, Ann. Phys. 141 (1982) 316;
-  - Bucci, hep-ph/0403012;
-  - Haba–Oda, arXiv:1102.1970;
-  - Csáki–Hubisz–Meade, hep-ph/0510275;
-  - Jegerlehner, arXiv:0807.4206;
-  - Biekötter et al., arXiv:2306.03889;
-  - Martin–Robertson, arXiv:1907.02500;
-  - Lauret, arXiv:1604.02471;
-  - Da Silva, arXiv:2411.03525.
-- **`context/inherited/`:** older snapshots of physres5's own files.
-- **`reviews/codex_review.md`:** a raw Codex CLI session log. It makes three
-  points:
-  1. the operator was chosen, and nothing yet shows it to be the
-     radion-stabilization operator of a controlled chiral D = 10
-     compactification;
-  2. the gap is a reduced action in which one normalized modulus sector fixes
-     the radius and also yields the gauge normalization, the scale tie and the
-     (3/4, 2) assignment;
-  3. the fix is a derived-versus-assigned box, which became Table I.
-- **Process documents** (`PLAN.md`, `OPUS_IDEAS.md`, `AGENTS.md`), folded into
-  this summary. The lessons physres6 drew from physres5 are worth keeping:
-  - state a derived result as a result, outside the theorem-target list;
-  - cap referee passes at two;
-  - measure progress by a derived result, an accurate ledger and a compiling
-    paper.
-- **Files identical to physres5's own copies:**
-  `calculations/negative_branch_higgs_scale.md`,
-  `calculations/electroweak_pole_scheme.md`, `context/style_policy.md`, the
-  scripts, and `calculations/tests/test_devries_spectrum.py`. The test file was
-  also left out because it fails at import and would fail any pytest run that
-  discovers it inside physres5.
-- **Build and tooling files:** `main.aux`, `.bbl`, `.blg`, `.log`, `.out`,
-  `mainNotes.bib`, `__pycache__`, `.pytest_cache` and the `Makefile`.
-
-## Manifest
-
-Every file is copied unchanged from the same relative path in
-`/home/codexssh/physres6/`. The hash column gives the first 12 hex digits of
-SHA-256. `manuscript/` builds with pdflatex and bibtex (revtex4-2), and
-`python3 calculations/devries_spectrum.py` reproduces the Letter's numbers.
-
-| File | Bytes | SHA-256 | Content |
-|---|---:|---|---|
-| `manuscript/main.tex` | 15208 | 428057b3a0e0 | Final Letter source |
-| `manuscript/main.pdf` | 271977 | cf27e68ec4c7 | Built Letter, 3 pages |
-| `manuscript/macros.tex` | 271 | 524785d9dab9 | Macros needed by `main.tex` |
-| `manuscript/references.bib` | 8702 | 33c1da6e2ae3 | Bibliography |
-| `context/claims_ledger.md` | 2885 | c5f987e1561b | 25-row claims ledger |
-| `calculations/devries_spectrum.py` | 3682 | aff0327d54d3 | Verification script (`make numbers`) |
-| `calculations/kk_fixing_concept.md` | 5926 | 6e893772ecdf | Mechanism note; partial Q(J) derivation |
-| `calculations/kk_free_thoughts.md` | 3987 | b8260e279114 | S³ fingerprint, flux reading, Higgs = radion |
-| `calculations/alpha_derivation_attempt.md` | 2392 | 4368b8b84a9f | Scale-tie reduction (PARTIAL) |
-| `calculations/reciprocal_invariant.md` | 2200 | ec75e3c0a3d5 | tr Q⁻¹ = 1/μ²; sign reduction |
-| `calculations/branch_duality.md` | 3170 | 28849cf765af | x → −J/x; corrected brane scaling |
-| `calculations/squashed_s3_attempt.md` | 2558 | 340d7b53d07c | S³/Berger route; positivity obstruction |
-| `reviews/referee_A.md` | 18428 | 0cff31fd8d88 | Referee A: major revision |
-| `reviews/referee_B.md` | 19485 | 730dcd02f95e | Referee B: KK and string physics |
-| `reviews/advisor.md` | 13882 | 45a6c15026e0 | Advisor: BF framing, Berger S³ computation |
-| `reviews/reference_audit.md` | 13824 | e169efe426ce | Citation-by-citation audit |
-
-Total: 16 files, 388,577 bytes.
-

@@ -27,7 +27,6 @@ review is one of those institutions, and holding back agent output of modest
 importance is our small share of that pacing. The essay itself does not
 discuss journals; the application to them is ours.
 
-
 Curated on 2026-09-23 for physres5 from two sibling projects. Both projects
 read the negative roots of the physres5 secular equation x² + Jx − J = 0 at
 J = 3/4 and J = 2 as Higgs-sector mass slots. They also test a proposed
@@ -257,62 +256,15 @@ Manuscript section numbers refer to `draft/fused_manuscript.tex`.
     the projects reported. Any import of their numbers should use this anchor.
     The coefficient is still not derived.
 
-## 4. Negative results worth keeping
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
-- **No framework fixes κ.**
-  - Custodial EFT and HEFT leave κ as a free Wilson coefficient.
-  - Minimal composite Higgs (SO(5)/SO(4)) gives a gauge Coleman–Weinberg term
-    with multiplicity 3g² + g′² and strong-sector integrals.
-  - Quiver and deconstructed models tie κ to site couplings and link masses.
-  - SUSY D-terms give a hypercharge normalization of 1/8, and their SU(2)_L
-    D-term survives g′ → 0.
-  - Gauge Reggeization carries C_F/C_A in the trajectory functions of
-    high-energy amplitudes, which is a different observable.
-  - String and D-brane models reduce to the same EFT matching.
+## 5. Open threads
 
-  Sources: `hans-extras/mechanisms/scorecard.md`, `referee_report.md`,
-  `hans-extras/referee_report.md`.
-- **Conditional no-go (hans).** Assume the SM gauge group and the SM
-  hypercharge normalization. Custodial breaking then enters through the single
-  gauged generator T_R³. At order g′² the available group factors are
-  (T_R³)² = 1/4, Tr_F/Tr_adj = 1/4 and Y_H²/2 = 1/8. C_F/C_A = 3/8 sums all
-  three generators. Reaching 3/8 needs a UV threshold, an exotic charge, or a
-  chosen Wilson coefficient. `hans-extras/mechanisms/conditional_no_go.md`
-  lists the assumptions.
-- **Paired exotic D-term.** V_D = (g′²/2)(q_H|H|² + q_S|S₊|² − q_S|S₋|²)²
-  gives an exactly traceless split with κ = 2q_H q_S = q_S. The target needs
-  q_S = 3/8, and that charge fails every standard embedding:
-  - It sits off the 1/6 hypercharge lattice: (3/8)/(1/6) = 9/4.
-  - No SU(5) tensor weight through rank 8 equals ±3/8.
-  - No embedding Y = T_R³ + X through j_R = 4, with X on the 1/6 lattice,
-    gives 3/8.
-  - The fields carry electric charges ±3/8 as singlets, or 7/8 and −1/8 as
-    doublets.
-
-  Hidden-U(1) kinetic mixing reaches q_eff = 3/8 only through a continuous
-  mixing parameter.
-- **GUT 3/8.** Minimal SU(5) gives sin²θ_W = (3/5)/(1 + 3/5) = 3/8 as a
-  unification boundary value. C_F/C_A = (3/4)/2 is a weak-scale Casimir
-  quotient. The two share a rational number and differ in group theory.
-  physres5's scheme map lists the GUT boundary value as a comparison class,
-  so this warning applies there as well.
-- **Size.** The target (3/8)(M_Z² − M_W²) = (3/32)g′²v² ≈ 696 GeV² is
-  tree-sized.
-  - The SM one-loop gauge Coleman–Weinberg term gives −32.7 GeV²: opposite
-    sign and about 20× smaller.
-  - The top loop gives about −1100 GeV² at Λ = m_t.
-  - A one-loop origin needs a finite coefficient A = 2π² (full C_F) or 6π²
-    (single generator).
-  - A quadratic threshold needs M ≈ 1.1–1.9 TeV, and its sign depends on the
-    model.
-- **SMEFT viability map (soft no-go).** O_H hosts the size at
+- **SMEFT scales in the archived comparison.** O_H hosts the size at
   c_H/Λ² ≈ 0.095 TeV⁻², about 2% of the κ_λ bound. O_H□ needs 15× its bound.
   The T parameter excludes O_HD by a factor of 73. The g′²v² form requires
   Λ ≈ 2.3 TeV for c_H = 1. The projects found no UV completion with
   c_H ∝ g′².
-- **One identity counted three times.** The signed trace ratio, the
-  determinant ratio and C_F/C_A all equal J_W/J_Z by Vieta: the roots at each J
-  sum to −J and multiply to −J. Early drafts presented them as three results.
 - **Snapshot dependence.** κ_H falls from 0.3751 to 0.3656 when m_H moves from
   125.20 to 125.13 GeV. δm_H = 0.11 GeV alone spans κ_H ± 0.015. The quoted
   10⁻⁵ agreement therefore describes one central value.
@@ -320,18 +272,6 @@ Manuscript section numbers refer to `draft/fused_manuscript.tex`.
   Anchoring on M_W or m_H in place of M_Z reproduces the other slots at similar
   precision (`algebra/mw_tension_and_anchors.py`). The signed-dv higher-spin
   scan found no slot within 5 GeV of a known SM mass.
-- **v-slot scheme.** No standard vev definition lands on M_F = 174.175 GeV.
-  The candidates were v from G_F, v√(1 − Δr), and MS-bar at m_t. The 25 GeV²
-  residual is about 1.9% of Δr·v²/2 ≈ 1100–1330 GeV²
-  (`algebra/running_mass_results.md`).
-- **Other checks.**
-  - CDF II (M_W = 80.4335 ± 0.0094 GeV) would exclude the positive-branch M_W
-    at about 6σ.
-  - No single MS-bar scale reproduces both sectors (manuscript §8).
-  - De Vries's auxiliary formula tan θ = β₁⁴ misses the Casimir value of r_W
-    by 8×10⁻⁶. It is a near-identity in surds (manuscript App. A).
-
-## 5. Open threads
 
 **Submission blockers**, from `SUBMISSION_CHECKLIST.md` and critic 7:
 
@@ -435,118 +375,3 @@ writes nothing. Its inputs are:
 | C7 | anchor dependence | §3 item 12. Sum-rule residual −25.0 / −42.5 GeV² on the Breit–Wigner anchor and +9.4 / −8.1 GeV² on the complex-pole anchor, for m_H = 125.20 / 125.13 |
 | C8 | α endpoint | 1/α = 135.29 uncorrected, 132.26 corrected; 1/α_Gμ = 132.10 |
 | C9 | look-elsewhere recount | window 10⁻⁵: A 2.76×10⁻⁶, B 1.56×10⁻⁶ (reproduces the script). Window = dV residual 3.1×10⁻⁵: A 8.5×10⁻⁶, B 5.1×10⁻⁶. Window = 1σ (3.3×10⁻³): A 9.1×10⁻⁴, B 5.3×10⁻⁴ |
-
-## 7. Manifest
-
-The folder totals about 0.87 MB, including this file. Copies are verbatim and
-keep the source-relative layout, so links inside the copied notes (`draft/…`,
-`algebra/…`, `mechanisms/…`) resolve wherever the target was copied.
-
-**signed-dv**, copied from `/home/codexssh/signed-dv-custodial-project/` with
-the same relative paths:
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `draft/fused_manuscript.tex` | 86,648 | canonical EPJ Plus manuscript: noteOpus spine plus signed-dv §6.1, §6.2, §11, §12 |
-| `draft/fused_manuscript.pdf` | 509,842 | compiled 16-page PDF, built 2026-05-14 03:39 after the last .tex edit |
-| `draft/figs/spectrum.pdf` | 23,435 | Fig. 1, the signed spectrum for s = ½ to 3 |
-| `draft/figs/make_spectrum.py` | 3,495 | figure generator; line 147 writes to an absolute path inside the source project |
-| `run_checks.sh` | 1,310 | runs the 12 scripts below in about 45 s; rewrites the timing line of `algebra/look_elsewhere_results.md` |
-| `algebra/verify_signed_roots.py` | 2,887 | exact roots, trace and determinant identities, corrected slots |
-| `algebra/explore_deformations.py` | 12,351 | deformation catalogue: η, η_s, on-shell subtraction, Regge intercept, spurions, custodial parent, σ₃ |
-| `algebra/oneloop_gauge_higgs.py` | 4,806 | SM one-loop Coleman–Weinberg gauge term (−32.7 GeV²) |
-| `algebra/scalar_scale_identification.py` | 3,734 | corrected slots compared with m_H and v/√2 |
-| `algebra/precision_decomposition.py` | 4,866 | trace/traceless split of the physical shifts (κ_t = 0.3818, ε_s ≈ −12 GeV²) |
-| `algebra/oneloop_top_higgs.py` | 5,689 | top-loop δm_H² and Δρ |
-| `algebra/higher_spin_slots.py` | 2,982 | slots for s = 0 to 3 |
-| `algebra/closed_form_predictions.py` | 4,574 | closed-form radicals for m_H²/M_Z² and (v/√2)²/M_Z² |
-| `algebra/smeft_nogo.py` | 6,931 | SMEFT viability map |
-| `algebra/mw_tension_and_anchors.py` | 4,191 | CDF tension and anchor independence |
-| `algebra/running_mass_scheme.py` | 10,213 | vev-scheme dependence of the v/√2 slot |
-| `algebra/running_mass_results.md` | 2,737 | results of the scheme script |
-| `algebra/look_elsewhere.py` | 15,476 | look-elsewhere scan, Families A, B and C |
-| `algebra/look_elsewhere_results.md` | 3,644 | results of the look-elsewhere scan |
-| `final_recommendation.md` | 4,001 | cycle-17 status and contents of the merged paper |
-| `FINAL_STATE.md` | 2,425 | end-to-end verification record |
-| `referee_report.md` | 6,666 | cycle-10 referee report |
-| `EXECUTIVE_SUMMARY.md` | 4,029 | one-page summary, including the ~12σ statement flagged above |
-| `SUBMISSION_CHECKLIST.md` | 3,025 | EPJ Plus checklist with author and ORCID placeholders |
-
-**hans-extras**, copied from `/home/codexssh/hans/signed_dbdevries/` with the
-same relative paths:
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `algebra/custodial_rep_charge_scan.py` | 1,669 | Y = T_R³ + X scan through j_R = 4 |
-| `algebra/su5_weight_lattice_scan.py` | 1,715 | SU(5) tensor weights through rank 8 |
-| `algebra/two_state_projector_scan.py` | 3,582 | σ₃ basis and single-generator traces |
-| `algebra/deformation_scan.py` | 4,303 | on-shell-subtracted deformation |
-| `algebra/paired_dterm_model.py` | 2,018 | paired exotic D-term |
-| `algebra/kinetic_mixing_charge_shift.py` | 1,611 | kinetic mixing for q_eff = 3/8 |
-| `algebra/charge_lattice_check.py` | 2,305 | Y = 3/8 against the SM and SU(5) lattices |
-| `algebra/effective_operator_matching.py` | 2,676 | matching that gives c_Y = 3/16 |
-| `algebra/gut_hypercharge_normalization.py` | 1,809 | SU(5) sin²θ_W = 3/8 check |
-| `algebra/loop_threshold_estimates.py` | 2,915 | loop, threshold and D-term sizes |
-| `algebra/negative_sector_fit.py` | 3,464 | κ_H, κ_F and the trace leak for two input sets |
-| `algebra/current_input_comparison.py` | 1,950 | historical versus current inputs |
-| `algebra/verify_spectrum.py` | 3,605 | exact spectrum |
-| `algebra/weak_angle_comparison.py` | 1,809 | positive-branch angle against on-shell inputs |
-| `algebra/run_all_checks.py` | 1,510 | runs every script in its folder (14/14 PASS here) |
-| `algebra/README.md` | 2,948 | script index; its two sister scripts are `../../algebra/explore_deformations.py` and `../../algebra/verify_signed_roots.py` in this folder |
-| `final_recommendation.md` | 9,825 | ranked mechanisms and per-cycle updates |
-| `referee_report.md` | 12,262 | referee answers, mechanism by mechanism |
-| `stress_tests.md` | 4,602 | gauge, scheme and custodial-parent stress tests |
-| `mechanisms/conditional_no_go.md` | 2,471 | the conditional no-go |
-| `mechanisms/scorecard.md` | 3,127 | mechanism scorecard |
-| `mechanisms/two_state_projector.md` | 2,504 | projector and T_R³ obstruction |
-| `mechanisms/minimal_negative_sector_eft.md` | 2,389 | EFT with c_Y = 3/16 |
-| `mechanisms/paired_exotic_dterm.md` | 2,357 | D-term construction |
-| `mechanisms/kinetic_mixing.md` | 1,523 | kinetic-mixing escape route |
-| `mechanisms/charge_quantization.md` | 1,445 | charge-lattice check |
-| `mechanisms/custodial_rep_charge_scan.md` | 1,117 | custodial charge scan |
-| `mechanisms/su5_rep_scan.md` | 1,160 | SU(5) scan |
-| `mechanisms/gut_hypercharge.md` | 1,966 | GUT 3/8 comparison |
-| `mechanisms/loop_thresholds.md` | 2,650 | size estimates |
-| `phenomenology/negative_sector_fit.md` | 1,911 | κ drift between input sets |
-| `literature/experimental_inputs.md` | 2,357 | PDG 2024 and PDG-Live 2026 inputs with URLs |
-
-**Curator files:** `SUMMARY.md` (this file) and `curator_checks.py`
-(11,484 bytes).
-
-**Left in the sources.**
-
-signed-dv:
-- `notes/rivero_noteOpus.{tex,pdf,txt}`: A. Rivero's May 2026 note, an input
-  whose content forms the manuscript spine.
-- `notes/original_hidden_coupling_note.{tex,pdf}`: an input note "prepared
-  from a working conversation". §3 item 3 restates its F_dyn identity.
-- `exploration_log.md`: the cycle narrative.
-- `critique/`: eight critic reports, summarized in `SUBMISSION_CHECKLIST.md`
-  and `FINAL_STATE.md`.
-- `mechanisms/`: expanded copies of the hans analyses plus the six
-  prompt-mandated surveys.
-- `literature/` and `bibliography/seed_references.bib`: the manuscript
-  carries its own inline bibliography.
-- `draft/prd_signed_root_draft.*` and `draft/relation_to_prior_numerology.tex`:
-  superseded pre-fusion drafts.
-- `draft/cover_letter_template.md`, `prompt.md` and `README.md`.
-- `checks_output.txt`: output from 02:33, before the last cycles; regenerate
-  it with `run_checks.sh`.
-- `OPUS_IDEAS.md`: its proposals appear in §5.
-- LaTeX build files and `__pycache__/`.
-
-hans:
-- `sister_project_import/`: verbatim copies of early signed-dv files.
-- `algebra/explore_deformations_extended.py` and
-  `algebra/verify_signed_roots_extended.py`: byte-identical to the signed-dv
-  scripts copied above.
-- `draft/main.{tex,pdf}` and build files: the hans note, whose content the
-  copied notes cover.
-- `research_cycles.md` and `sister_project_synthesis.md`.
-- The six prompt-mandated mechanism surveys.
-- `phenomenology/lee_sister_assessment.md`,
-  `phenomenology/scheme_sister_assessment.md` and
-  `phenomenology/weak_angle_comparison.md`: restatements of signed-dv results.
-- The bibliographies under `literature/`.
-- `project_prompt.md`, `README.md`, `OPUS_IDEAS.md` and
-  `notes/original_hidden_coupling_note.*`.

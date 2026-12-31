@@ -4,7 +4,7 @@ This file collects, once each, the results that the ten sibling folders in
 `family/` contribute to physres5. Several of them were found independently by
 two to six projects; each entry lists every source, so a repeated discovery
 shows up as one idea with several witnesses. The per-project detail, the
-numbers and the file paths are in each folder's `SUMMARY.md`.
+numbers and the file paths are in the [family index](README.md).
 
 Tags: **A1** the Casimir matrix Q(J) = μ²[[0,√J],[√J,−J]]; **A2** pole
 placement; **A3** the ordered assignment (J_W, J_Z) = (3/4, 2); **D-pole**,
@@ -15,13 +15,13 @@ Source names are the folder names under `family/`.
 
 ## 0. Actions for the manuscript
 
-1. **Update the W input (Sec. 3, eq. `spole-current-input`).** pdgLive 2026
+1. **W input (Sec. III, eq. `spole-current-input`).** pdgLive 2026
    lists M_W = 80.3625 ± 0.0077 GeV (the average excludes CDF 2022) and
    Γ_W = 2.14 ± 0.05 GeV; both lines were read from pdglive.lbl.gov on
    2026-09-23. With physres5's own Breit–Wigner-to-pole conversion and
    M_Z = 91.1879 ± 0.0020 GeV this gives s²_pole = 0.2233064 ± 0.0001550,
-   and the de Vries value 0.2231013 sits at **+1.32σ**. The current text uses
-   PDG 2025 (80.3692 ± 0.0133) and gets 0.2231768 ± 0.0002608, +0.29σ; the
+   and the de Vries value 0.2231013 sits at **+1.32σ**. The earlier comparison used
+   PDG 2025 (80.3692 ± 0.0133) and gave 0.2231768 ± 0.0002608, +0.29σ; the
    same script reproduces that number exactly. dv2, dvFable, signed-dv
    (hans) and marathon recorded the 2026 value independently; CMS 2026 alone
    (80.3602 ± 0.0099) gives +1.27σ. PDG-Live 2026 also lists
@@ -143,80 +143,59 @@ shift when c = R/2 (`calculations/squashed_s3_verdict.md`). Supporting pieces:
   D†D = j(j+1) is a second postulate of the same rank as c = 1
   (kkorchestra, kkFable). [A1]
 
-## 3. Obstructions and dead routes
+## 3. Closed routes
 
-**Positivity family.** These remove every route whose kernel is the static
-Schur complement of a positive operator:
+Each result applies under the assumptions in its row. Follow the proof links to the [pre-triage baseline](https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e) at `f1d01bc`. Open issues mark limits on the scope of a calculation. The results in #12, #18 and #19 are updated in [Appendix D](../manuscript/sections/E_signed_currents.tex).
 
-- A(J) has a zero diagonal entry and a nonzero off-diagonal, so it fails to
-  be positive semidefinite; its (1,1) signature survives positive kinetic
-  redefinitions, so Q(J) is a reduced kernel, Hessian or pre-Goldstone
-  object (dv2).
-- det K_J(0) = −J < 0; the static Schur complement of a positive source
-  (unitary bulk, invertible heavy sector, non-negative boundary terms) has
-  determinant ≥ 0 (dvFable curator note). Shifting λ by a constant restores
-  positivity and changes the predicted ratio.
-- No stable positive boundary, defect or mismatch energy has the block as
-  its full Hessian (kkorchestra).
-- The Hodge Laplacian is non-negative, so the −J entry needs a curvature
-  term (Weitzenböck on a squashed Berger S³) or a Wilson-line potential
-  (physres6).
-
-A surviving route needs one indefinite ingredient: a tachyonic boundary
-mass, a wrong-sign kinetic term, a constraint, saddle or auxiliary reading,
-or a pole map in which λ is not the mass-squared of a positive operator.
-
-**Gauge-theory reductions.**
-
-- Single-trace Gram theorem: one trace-normalized Yang–Mills term gives the
-  transverse kernel B + D†D for every background; its Schur complement is
-  ≥ 0, the spectrum is a plain sum, and the fixed coefficients land on the
-  Manton rational angles (SU(3) 3/4, O(5) 1/2, G₂ 1/4). In geometric
-  reductions Σ_aa and Σ_haΣ_ah come from different operators (dvFable,
-  iteration 3). Interval/CHM and G₂ routes therefore need brane-localized or
-  loop terms, which bring the free number back.
-- Standard gauge-Higgs unification on S² gives a Goldstone and a separate
-  scalar with no Schur block (dv2).
-- The ordinary KK vacuum Hessian has no retained second channel
-  (kkorchestra); single-field KK on S² gives x = J/(1+J) (golden2); the flat
-  semi-infinite chain never produces λ₊ (marathon).
-- No single renormalizable operator yields √C₂: an adjoint spurion
-  saturates at j², Wigner–Eckart gives 0 for the doublet and 3 against 2 for
-  the triplet (weak).
-- X₊(C) is irrational in C, so a mechanism valid for all C must contain a
-  resolvent; a rational kernel fitted at 3/4 and 2 over-fits (dvFable).
-
-**Principles that leave r free.** Local gauge invariance (a five-parameter
-invariant family through the de Vries point), KSRF I and II, CDD
-exclusion, bootstrap closure (dvFable); symmetry alone (kkorchestra); the
-NCG order-one condition, inner fluctuations and KO signs (kkorchestra T5).
-
-**Wrong normalizations.** Sugawara L₀ gives 0.3014, the Weitzenböck-shifted
-curl 0.2670, the horizontal-only current 0.2423 (chats-regge-kk, dv2); S²
-spinor harmonics give J + ¼ (golden); orthogonal projection erases the
-J-dependence; Dirichlet-to-Neumann data supply √J and leave c free
-(kkorchestra).
-
-**String and brane routes.** D8/O8 source balance fails on CP² × CP¹ and
-the flag manifold, and the D10 boundary-current route ends in a scoped
-theorem: compatible with de Vries, forcing nothing (dv2). A Regge-trajectory
-reading of the finite two-root block fails (chats-regge-kk); the negative
-branch grows like s against spin, matching no string law (physres6); the
-Myers radius grows without saturating (golden2).
-
-**Carriers.** Option B on X_{1,1} (colour on the base) is dead: no
-dynamical hypercharge boson, no elementary Higgs doublet, no e_R, and the
-chirality no-go (kkFable). Across two simple factors the weak angle is a
-free modulus (kkFable N3). The D = 10 flag rung carries no electroweak gauge
-bosons (kkorchestra CSDR centralizer; kkFable ladder).
-
-**The κ = 3/8 correction.** No surveyed framework fixes κ; a conditional
-no-go limits single-generator custodial breaking; the D-term charge 3/8
-sits off the hypercharge lattice; the GUT 3/8 is a different group-theory
-number (signed-dv, hans).
-
-**Statistics.** Integer fits in the M^{pqr} family are dense: 138 hits
-within 10⁻³ (chats-regge-kk).
+| ID | Route | Calculation and scope | Evidence at `f1d01bc` |
+|---|---|---|---|
+| | **Kernel** | | |
+| N1 | The block as the full Hessian of a positive system: elementary mass matrix, boundary or defect energy, static Schur complement, Hodge Laplacian | det = −J < 0, and those have det ≥ 0. One indefinite ingredient is required | [kkorchestra Positive_Local_Source_Relative_Gain_Audit L22-49](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Positive_Local_Source_Relative_Gain_Audit.md#L22-L49); [dvFable SUMMARY L70-194](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/SUMMARY.md#L70-L194); [physres6 SUMMARY L200-202](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/SUMMARY.md#L200-L202) |
+| N2 | Single-trace compact Yang–Mills reduction at tree level | For the finite static block B + D†D, a positive heavy block gives a nonnegative Schur complement. The examples give 3/4 (SU(3)), 1/2 (O(5)), 1/4 (G₂). Infinite chains, loops and brane terms require separate analysis ([#15](https://github.com/arivero/physres5/issues/15)). | [dvFable 2026-06-12-iter3-ghu-verdict L14-70](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-12-iter3-ghu-verdict.md#L14-L70) |
+| N3 | Gauge invariance, no-CDD, bootstrap closure and KSRF as selectors of γ/α = 1 | With the Goldstone included, X² + CX − r²C is invariant for a continuous r. KSRF II adds vector dominance. | [dvFable 2026-06-11-iter1-gauge-lock-verdict L15-41](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-iter1-gauge-lock-verdict.md#L15-L41); [dvFable 2026-06-11-iter2-boundary-verdict L31-57](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-iter2-boundary-verdict.md#L31-L57) |
+| N4 | Symmetry of the mismatch variables alone | an image stiffness τ_h is allowed, so c = (τ_m + τ_h)/τ_m² stays free | [kkorchestra Symmetry_Only_Coefficient_NoGo L33-85](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Symmetry_Only_Coefficient_NoGo.md#L33-L85) |
+| N5 | Order-one condition, inner fluctuations and KO signs of a spectral triple | none contains c, although the off-diagonal block is natural there; D†D = j(j+1) without shift is a second assumption | [kkorchestra T5 L145-166](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md#L145-L166); [kkorchestra T5 L346-356](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md#L346-L356) |
+| N6 | Rational scalar response in C | The discriminant C(C+4) has two simple zeros. A rational function cannot equal x₊ on the tower. Interpolation at C = 3/4 and 2 remains possible. | [dvFable 2026-06-11-iter1-gauge-lock-verdict L52-57](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-iter1-gauge-lock-verdict.md#L52-L57); [positive_finite_chain L98-148](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/notes/positive_finite_chain.md#L98-L148) |
+| N7 | Ordinary Kaluza–Klein vacuum Hessian, a single field on S², gauge–Higgs on S² | the vector matrix is positive with no second channel; one field with linear back-reaction gives x = J/(1+J) and sin²θ = 5/14; gauge–Higgs gives the √J mixing and a scalar at +J in place of −J | [kkorchestra Physics_First_KK_Lagrangian_Hessian_Audit L37-94](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Physics_First_KK_Lagrangian_Hessian_Audit.md#L37-L94); [golden SUMMARY L131-132](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L131-L132); [chats-regge-kk claudeFinal L1848-1864](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex#L1848-L1864) |
+| N8 | Flat semi-infinite chain with the indicated boundary | The only bound state has λ = 1 for J > 1. This restriction leaves the shifted positive chain of the main text open. | [marathon SUMMARY L208-221](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/marathon/SUMMARY.md#L208-L221) |
+| N9 | Dirichlet-to-Neumann boundary energy | √(x₀J) on a half-cylinder, times coth or tanh of T√(x₀J) on a finite collar; positive, and c stays free | [kkorchestra Product_Collar_DtN_Normalization_Test L18-146](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Product_Collar_DtN_Normalization_Test.md#L18-L146) |
+| N10 | Eliminating the second channel by projection | a closed-range projection has spectrum {0, 1}; with a unit diagonal the block gives λ² + λ − J = 0 | [kkorchestra Projection_Gain_Spectral_Obstruction L78-151](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/notes/Projection_Gain_Spectral_Obstruction.md#L78-L151) |
+| N11 | Mixing by a single adjoint spurion with a singlet S | The squared norm is at most j², a Wilson line gives a weight squared, and the axial SO(4) example gives 3 in place of 2. A tensor of generator images lies outside these tests ([#19](https://github.com/arivero/physres5/issues/19)). | [weak LAGRANGIAN L51-260](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/LAGRANGIAN.md#L51-L260); [weak LAGRANGIAN_PC L54-164](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/LAGRANGIAN_PC.md#L54-L164) |
+| N12 | The 2005 orbit, β²γ = √C, as a derivation | weight 1 in the period condition is the lock itself; a covariant clock gives 0.2077 and Zitterbewegung 0.1198. One reviewer only | [dvFable LOG L234-253](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/LOG.md#L234-L253) |
+| N13 | Englert torsion or the round S⁷ spectrum to fix c | the three-form of an isolated S³ is closed; on S⁷ the mixing is 6 for transverse vectors and 12 for the scalar block | [chats-regge-kk claudeFinal L1538-1593](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex#L1538-L1593) |
+| N14 | Compositeness Z = 0, and a Hubbard–Stratonovich origin of the saddle | Z⁻¹ = 1 + C/(x₊ + C)² > 1 for the single-pole resolvent; a Hubbard–Stratonovich field carries its own coupling, r² = G | [dvFable 2026-06-11-forcing-candidates-ledger L84-101](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dvFable/notes/2026-06-11-forcing-candidates-ledger.md#L84-L101) |
+| | **Normalizations and fits** | | |
+| N15 | Other Casimir maps | sin²θ = 0.3014 (Sugawara L₀), 0.2670 (diagonal J + 1/4 with mixing √J, as for spinors on S²), 0.2423 (horizontal current), 0.088 (both entries 4J + 1) | [chats-regge-kk d10-current-action-normalization-gate L284-427](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/d10-current-action-normalization-gate.md#L284-L427); [chats-regge-kk claudeFinal L1736-1748](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex#L1736-L1748); [golden SUMMARY L134-136](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L134-L136) |
+| N16 | Choosing M^{pqr} labels by proximity | The 31 December triage reports 8114, 765 and 81 coprime label sets with relative errors in g_Y²/g₂² within 10⁻³, 10⁻⁴ and 10⁻⁵ (p,q ≤ 80, r ≤ 1000, n ≤ 6). A charge selection rule remains open ([#21](https://github.com/arivero/physres5/issues/21)). | [chats-regge-kk mpqr-weak-angle-scan L98-128](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/mpqr-weak-angle-scan.md#L98-L128) |
+| N17 | Point-evaluation row for the hypercharge length | 1/α = 1886.7, a factor 13.77 off | [chats-regge-kk codexVersion L3677-3790](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex#L3677-L3790) |
+| N18 | Hodge step equation with the KLT volume metric | needs a metric ratio 6.19; the metric supplies 0.296 to 2.667 | [chats-regge-kk codexVersion L2308-2446](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex#L2308-L2446) |
+| | **Strings and branes** | | |
+| N19 | D8/O8 endpoints on CP² × CP¹ and the flag manifold | The tested endpoints leave at least one unit of h². The O4/O6 extension assumes N₈ ∈ 16ℤ, under review in [#14](https://github.com/arivero/physres5/issues/14). | [dv2 d10-new-advances-2026-05-25 L753-929](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dv2/paper/d10-new-advances-2026-05-25.tex#L753-L929) |
+| N20 | D10 boundary-current route | compatible with the relation and forces nothing; ρ, τ and m_H stay free | [dv2 d10-new-advances-2026-05-25 L649-751](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dv2/paper/d10-new-advances-2026-05-25.tex#L649-L751); [dv2 d10-new-advances-2026-05-25 L931-952](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/dv2/paper/d10-new-advances-2026-05-25.tex#L931-L952) |
+| N21 | A Regge trajectory in either branch | M₊ saturates and M₋ grows like the spin; neither has M² linear in spin | [physres6 SUMMARY L211-213](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/SUMMARY.md#L211-L213); [golden SUMMARY L76-80](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L76-L80) |
+| N22 | Myers polarization and fuzzy spheres | at fixed flux the radius grows as √(N²−1) without saturation | [golden quartic_strings_kk L1350-1360](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/golden2/quartic_strings_kk.md#L1350-L1360); [golden SUMMARY L146](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L146) |
+| N23 | Spectral-triple estimate of μ/v | a schematic saddle condition gives 0.3315 against √3/4 = 0.4330 | [golden quartic_strings_kk L1227-1256](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/golden2/quartic_strings_kk.md#L1227-L1256); [golden SUMMARY L141](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L141) |
+| | **Carriers** | | |
+| N24 | Colour on the base of X₁,₁, untwisted function scalars (provisional) | The isometry algebra lacks hypercharge. The j = 1/2 functions carry colour and j = 1 is a weak triplet. Ordinary KK modes are Betti neutral. Twisted and tensor modes remain under review ([#11](https://github.com/arivero/physres5/issues/11)). | [kkFable OPTION-B-VERDICTS L36-77](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/OPTION-B-VERDICTS.md#L36-L77); [kkFable 2026-06-11-option-b-u1y-origin L33-158](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-u1y-origin.md#L33-L158); [kkFable 2026-06-11-option-b-devries-assignment L44-66](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-devries-assignment.md#L44-L66) |
+| N25 | The tested M¹¹¹ and S⁵ × S² replacements (provisional) | Rank 4 is possible. The p = q sector of M¹¹¹ has no doublet, and the specified line twists on S⁵ × S² yield Q_L and L out of seven slots ([#11](https://github.com/arivero/physres5/issues/11)). | [kkFable 2026-06-11-option-b-m111-carrier-test L34-152](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-m111-carrier-test.md#L34-L152) |
+| N26 | SU(3)/T² with parent SU(3)_W | the centralizer is T²: no electroweak gauge bosons at the D = 10 rung | [kkorchestra ELECTROWEAK_REDUCTION_STATUS_REPORT L42-61](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md#L42-L61) |
+| N27 | Chirality from the smooth untwisted odd-dimensional reduction | The ordinary internal Dirac index vanishes. The stated spinᶜ lift preserves the obstruction. Singular G₂ loci remain open. | [kkFable OPTION-B-VERDICTS L34](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/OPTION-B-VERDICTS.md#L34); [kkFable SUMMARY L209-210](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/SUMMARY.md#L209-L210); [kkFable OPTIONB_X11_DIDACTIC L213-221](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/out/OPTIONB_X11_DIDACTIC.tex#L213-L221) |
+| N28 | A rigid weak angle across two simple factors | granting a hypercharge boson, sin²θ = x₁/(x₁ + k_Y x₂) is a free modulus; on X₁,₁ it is undefined | [kkFable 2026-06-11-option-b-weinberg-angle L16-78](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-weinberg-angle.md#L16-L78) |
+| N29 | The right Wilking action as a complex-linear custodial symmetry | The operation interchanging H and its conjugate doublet is antilinear. Complex-linear transformations on the single Higgs block cannot implement it. | [kkorchestra T4 L112-123](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T4.md#L112-L123) |
+| N39 | Another Aloff–Wallach space as the carrier | For the specified left and right actions, equal weights up to permutation give SU(3) × SO(3), distinct weights give SU(3) × U(1). The rank is at most 3. | [kkFable 2026-06-11-option-b-u1y-origin L160-184](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-u1y-origin.md#L160-L184) |
+| N40 | Squashing X₁,₁ to break the electroweak group, or a custodial SU(2) with colour on the base | The invariant g_t family keeps SU(3) × SO(3), and no spectator SU(2) commutes with both factors | [kkFable 2026-06-11-option-b-dictionary-and-rank-budget L96-104](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-dictionary-and-rank-budget.md#L96-L104); [kkFable 2026-06-11-option-b-custodial L29-84](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-custodial.md#L29-L84) |
+| N30 | 3/8 or 0.2231 from the inertia of CP² | The raw inertia gives 1/4. Reaching 3/8 by rational charge rescaling requires 5n² = 36m², with no nonzero integer solution. | [kkorchestra wastebook L197-206](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/wastebook.md#L197-L206) |
+| N31 | Dimension counting as a unique D = 11 → 10 → 9 selection | At a nonzero central Killing field the isotropy fixes one vector, so an effective isometric SU(3) × U(1) action requires 9 ≤ d + (d−1)(d−2)/2. This gives d ≥ 5, with no unique intermediate dimension. | [physres6 SUMMARY L190-199](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/SUMMARY.md#L190-L199) |
+| | **Scalar sector, α and statistics** | | |
+| N32 | Fixing κ = 3/8 by a single custodial spurion | The tested T_R³ normalizations give 1/4 or 1/8. The paired D-term needs Y = 3/8 off the 1/6 lattice. Other tested EFTs leave a coefficient. The unit exchange assumption in Appendix D is separate. | [signed-dv referee_report L14-262](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/referee_report.md#L14-L262); [signed-dv conditional_no_go L7-61](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/mechanisms/conditional_no_go.md#L7-L61); [signed-dv fused_manuscript L413-464](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/draft/fused_manuscript.tex#L413-L464) |
+| N33 | v/2 and v/√2 as two exact slots | The required squared ratio is 2. The two magnitudes give 2.0717. With the pole anchor the shifted Fermi scale alone is 7 MeV high ([#18](https://github.com/arivero/physres5/issues/18)). | [marathon main L778-796](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/marathon/main.tex#L778-L796); [signed-dv running_mass_results L20-37](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/algebra/running_mass_results.md#L20-L37); [signed-dv SUMMARY L239-243](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/SUMMARY.md#L239-L243) |
+| N34 | 1/α = 135.29 as an independent prediction | it is the offset v = (1+√3) M_Z, 1.18%, seen twice | [physres6 SUMMARY L171-187](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/SUMMARY.md#L171-L187) |
+| N35 | Loop origin of the scalar shifts | a hypercharge self-energy needs a coefficient 2π² or 6π²; the triplet gauge loop is 15.6 times too small; the top loop at Λ = m_t gives −1100 GeV² against +696. A threshold at 1.1 to 1.9 TeV can reach the size, with a free sign | [weak SUMMARY L110-112](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/SUMMARY.md#L110-L112); [signed-dv SUMMARY L283-297](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/SUMMARY.md#L283-L297); [signed-dv loop_thresholds L21-90](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/hans-extras/mechanisms/loop_thresholds.md#L21-L90) |
+| N36 | Lepton masses from one Casimir scale | x₊ spans 1.76 in m² against 1.2 × 10⁷; the negative branch fits only with SU(2) multiplets of dimension 4, 884 and 14867 | [weak PHASE_4 L59-186](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/PHASE_4.md#L59-L186) |
+| N37 | Identifying the j = 3/2 slot by its mass alone | The quoted 96.54 GeV lies 1.14 GeV above the 95.4 GeV feature (1.3σ global). The proposed diphoton interpretations need a neutral state of spin 0 or 2. | [physres6 SUMMARY L207-210](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/SUMMARY.md#L207-L210); [golden SUMMARY L158](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/golden/SUMMARY.md#L158) |
+| N41 | Unshifted negative roots as Higgs and top masses | The quoted magnitudes are 122.3 and 176.1 GeV. The predicted squared ratio (3+√57)/(√57−3) ≃ 2.3187 differs from 2.4245 using the 2026 running-width W mass. See N35 and [#19](https://github.com/arivero/physres5/issues/19). | [chats-regge-kk supplemental L225-238](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/prl-devries-electroweak/supplemental.tex#L225-L238); [chats-regge-kk SUMMARY L246-248](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/SUMMARY.md#L246-L248) |
+| N42 | Identifying known particles by extending the spin sequence | In the archived sample, no root magnitude for s = 3/2 through 3 lies within 5 GeV of a known mass. The comparison supplies no pole residues. | [signed-dv referee_report L89-96](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/referee_report.md#L89-L96) |
+| N38 | Kernel, quartic and κ = 3/8 as three confirmations | one Vieta identity on the pair (3/4, 2); the SU(5) value 3/8 is another quotient | [marathon SUMMARY L228-230](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/marathon/SUMMARY.md#L228-L230); [signed-dv SUMMARY L303-305](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/signed-dv/SUMMARY.md#L303-L305) |
 
 ## 4. Assignment and the electroweak ray (A3, D-assign)
 

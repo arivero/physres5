@@ -1,7 +1,6 @@
 # kkorchestra: the CP²/Aloff–Wallach Kaluza–Klein programme
 
-Curated for physres5 on 2026-09-23. Everything outside this file is a verbatim
-copy of project-authored material (see the manifest at the end).
+Curated for physres5 on 2026-09-23.
 
 **Tags used below for physres5 targets.** A1 = the 2×2 Casimir matrix
 [[0,√J],[√J,−J]]; A2 = pole placement; A3 = the ordered assignment
@@ -234,67 +233,7 @@ carries a nearly parallel G₂ structure (Friedrich–Kath–Moroianu–Semmelma
 J. Geom. Phys. 23 (1997) 256). The chirality no-go that kills the smooth
 X_{1,1} is the reason the literature moves to singular G₂ spaces.
 
-## Negative results worth keeping
-
-Routes shown dead for deriving the De Vries block on this carrier:
-
-1. **Ordinary KK or geometric-Higgs vacuum Hessian.** The reduced Lagrangian
-   gives a positive vector mass matrix G_IJ(T_a q₀)^I(T_b q₀)^J and a scalar
-   Hessian. It has no retained second channel and therefore no signed
-   two-channel block. A KK route has to add a boundary, interface, defect or
-   finite-trace term with its own second field. [D-kernel]
-   `notes/Physics_First_KK_Lagrangian_Hessian_Audit.md`
-
-2. **Direct Dirichlet-to-Neumann (Calderón) boundary energy.** On a
-   half-cylinder Λ² = x0·C₂(j), so DtN supplies √J. The on-shell energy
-   ⟨q,Λq⟩ is positive and first order, and it fixes no c. Finite collars add
-   the sector-dependent shift x0·C₂(j)·[coth²(T√(x0·C₂(j))) − 1] (Dirichlet)
-   or its tanh analogue (Neumann). [D-kernel, interval/CHM route]
-   `notes/Product_Collar_DtN_Normalization_Test.md`
-
-3. **Eliminating the second channel by orthogonal projection.** The reduced
-   Hessian becomes a projector with eigenvalues 0 and 1, and the J-dependence
-   disappears. A unit auxiliary field gives λ² + λ − K = 0 instead. Both
-   channels must be retained when the spectrum is read. [D-kernel: the
-   projection onto H_J] `notes/Projection_Gain_Spectral_Obstruction.md`
-
-4. **Symmetry alone.** Unitary sheet exchange and affine mismatch symmetry fix
-   the variables and leave c = (τ_m + τ_h)/τ_m² free. [A1]
-   `notes/Symmetry_Only_Coefficient_NoGo.md`
-
-5. **Positive local potentials.** det[[0,√J],[√J,−J]] = −J < 0, so the block
-   is indefinite. No stable positive boundary, defect or mismatch energy can
-   have it as its full Hessian. The negative root needs a signed, constraint,
-   Lorentzian or auxiliary reading. [D-branch]
-   `notes/Positive_Local_Source_Relative_Gain_Audit.md`
-
-6. **Twenty-seven D6 wall-source candidates:** conical Einstein defects,
-   Lovelock and induced-brane gravity, Yang–Mills jump energy,
-   eta/determinant/gluing data, determinant polarization, sheet-exchange
-   projection, fixed-locus and boundary-Higgs sources with free couplings,
-   formal influence covariances, smoothing layers, and finite wall modules
-   without a source package. Each yields a positive stiffness, a hard
-   projection, or a coefficient chosen after comparison. [D-kernel]
-   `notes/DeVries_Current_Source_Status_Audit.md`
-
-7. **Quantized Manton reduction** (one-loop or fuzzy): a legitimate threshold
-   target that yields no retained-response operator. [D-kernel]
-   `notes/Electroweak_Quantized_Manton_DeVries_Small_Run.md`
-
-8. **Raw CP² (Fubini–Study) inertia** gives 1/4 and cannot produce 0.2231.
-   The value 3/8 is unreachable on CP² (it forces irrational charges) and
-   belongs to CP³ = SU(4)/U(3), the Pati–Salam coset. [A2] `wastebook.md`
-   (R4 entry)
-
-9. **Wilking SO(3) as custodial SU(2)_R.** It has the right algebra and
-   breaking pattern, but it acts holomorphically on the fibre m_0 and misses
-   the Higgs block m_3 (dim so(4) = 6 > dim u(2) = 4). A physical custodial
-   reading needs an assumption about the reduced potential. [D-EW]
-   `archive/verification_20260531/T4.md`
-
-10. **Chirality.** The odd-dimensional no-go holds on X_{1,1}. Spin^c repairs
-    w₂ of the base and leaves the vector-like pairing intact. This is the
-    motivation for the singular-G₂ route. `wastebook.md` (C6 entry)
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -315,58 +254,3 @@ Routes shown dead for deriving the De Vries block on this carrier:
    kkFable).
 8. A source-derived Higgs quartic: CSDR/Yang–Mills λ = g²/2 overshoots, and
    Manton's 1/6 misses m_H.
-
-## Manifest of copied files
-
-All files are byte-identical copies (`cp -p`, timestamps kept) from
-`/home/codexssh/kkorchestra/`, at the same relative paths. Relative links
-inside them follow the source layout and resolve only for files copied here.
-
-### Top level and archive
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `CLAIMS.md` | 1,968 | claims C1–C7 as proposed |
-| `wastebook.md` | 17,044 | verification ledger: established, failed, open; per-claim verdicts; R4 note; the "Which SU(3)?" fork |
-| `archive/verification_20260531/REPORT.md` | 11,027 | consolidated C1–C7 verdict table |
-| `archive/verification_20260531/T4.md` | 23,398 | branching tables, parity law, Casimirs on m_0/m_3, custodial test, verifier pass |
-| `archive/verification_20260531/T5.md` | 27,371 | De Vries algebra, c-scan, NCG placement, extra-postulate verdict, verifier pass (keeps the bare D†D = j(j+1) form the project later banned) |
-
-### Notes
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `notes/DeVries_Current_Source_Status_Audit.md` | 22,231 | final state of the source search; the 27 deleted routes |
-| `notes/Relative_Gain_Source_Action_Admission_Test.md` | 6,286 | relative-gain Hessian equals the De Vries block |
-| `notes/Boundary_Hessian_Schur_Complement_Derivation.md` | 9,091 | c = β/α², Schur reading, branch equations |
-| `notes/Scale_Absorption_Criterion_For_DeVries.md` | 5,028 | β = α² and α²·x0 = 1 |
-| `notes/Common_Scale_x0_Moduli_Obstruction.md` | 4,868 | round symmetry leaves x0 free |
-| `notes/Math_Problems_Golden_Rule_J_Candidates.md` | 13,143 | candidate operators A–H and open problems |
-| `notes/Projection_Gain_Spectral_Obstruction.md` | 6,716 | projection erases the J-dependence |
-| `notes/Symmetry_Only_Coefficient_NoGo.md` | 5,367 | symmetry fixes variables; c stays free |
-| `notes/Positive_Local_Source_Relative_Gain_Audit.md` | 5,470 | indefinite block versus positive energies |
-| `notes/Physics_First_KK_Lagrangian_Hessian_Audit.md` | 5,083 | ordinary KK Hessian lacks the block |
-| `notes/Product_Collar_DtN_Normalization_Test.md` | 5,132 | DtN gives √J and no c; finite-collar shifts |
-| `notes/DeVries_Special_Custodial_Situation.md` | 8,793 | ρ = 1 versus c = 1 |
-| `notes/MTheory_Style_Tower_Test_For_Extra_Dimension.md` | 5,878 | tower criterion for emergent dimensions |
-| `notes/Higgs_Phase_Dimension_Dictionary_Conjecture.md` | 5,875 | D7/D6/D5 as symmetric/broken/phase branches (conjecture) |
-| `notes/Electroweak_Manton_G2_Common_Source_Baseline.md` | 6,676 | Manton G₂ baseline and pole residuals |
-| `notes/Electroweak_Quantized_Manton_DeVries_Small_Run.md` | 10,053 | quantized Manton: threshold target only |
-| `notes/D5_Lens_Weinberg_EM_Compatibility_Criterion.md` | 6,063 | lens endpoint, charge periods, Γ ⊂ Z_6 |
-
-### Deliverables (`out/`)
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `out/TRANSITION_1D3D_5D7D.md` | 7,959 | D1/D2/D3 ↔ D5/D6/D7 ladder dictionary |
-| `out/D6_FERMION_BRIDGE.md` | 14,456 | D6 flag rung as fermion carrier (proposal) |
-| `out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md` | 14,842 | electroweak reduction report; CSDR centralizer obstruction |
-| `out/CONNES_NCG_TRANSLATION_KK_PROGRAM.tex` | 67,064 | NCG translation manuscript, standalone LaTeX |
-| `out/CONNES_NCG_TRANSLATION_KK_PROGRAM.pdf` | 450,722 | compiled manuscript (26 pp.) |
-| `out/M3_DOUBLET_CUSTODIAL_LECTURE.tex` | 14,073 | lecture on the m_3 doublet and ρ = 1, standalone LaTeX |
-| `out/M3_DOUBLET_CUSTODIAL_LECTURE.pdf` | 373,379 | compiled lecture (8 pp.) |
-
-Total: 29 copied files, 1,155,056 bytes, plus this summary. The pandoc PDF of
-the status report (115,235 bytes) was dropped during de-duplication, since the
-Markdown source above carries the same text.
-

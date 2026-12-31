@@ -1,7 +1,6 @@
 # marathon: "A Casimir Ladder for the Electroweak Bosons", a hand-derived synthesis
 
-Curated 2026-09-23 for the physres5 family archive. Copied files are unchanged
-from the source; the manifest lists sizes and hashes.
+Curated 2026-09-23 for the physres5 family archive.
 
 Shorthand, as in `../physres6/SUMMARY.md`. physres5 assumptions: **A1** Casimir
 matrix; **A2** pole placement; **A3** ordered assignment (3/4, 2). Appendix D
@@ -214,32 +213,7 @@ branch scaling, Regge intercept survival, SUSY-QM origin.
   v = (1+√3)·m_Z. By Lemma 1, the two negative-branch identifications give
   different values of α: 1/α = 135.29 under v/√2 and 130.60 under v/2.
 
-## Negative results worth keeping
-
-- **Flat chain.** λ₊ lies inside the essential band [−J − 2√J, −J + 2√J]
-  exactly when J < 9/4, which covers both physical Casimirs. Together with the
-  cross-check above, the flat chain fails at every J, so any microscopic origin
-  has to be a nested decimation.
-- **Per-component ladder coupling.** A single matrix element
-  ⟨j, m±1|J±|j, m⟩ gives √J only for integer j taken from m = 0. At j = 1/2 it
-  gives 1 where √(3/4) is needed. Only the operator-norm version works for
-  every j.
-- **The v/2 and v/√2 identifications.** At most one can be exact (Lemma 1).
-- **Over-determination.** The quartic line, the kernel line and κ = 3/8 all sit
-  on the single Casimir pair (3/4, 2), so between them they give one
-  confirmation.
-- **Draft errors the referee caught.**
-  - The first irreducibility proof was false: the {s₁, s₄} pair sums to
-    (19 − √57)/8, where the draft had 19/8. The orbit argument replaced it.
-  - The draft read the recursion physically as a "Feshbach ladder at zero
-    external momentum". That reading was unsound, because a Feshbach
-    self-energy depends on energy and must be evaluated at the pole. The final
-    text keeps only the static Schur and continued-fraction identity.
-- **Data.** A CDF II-like m_W (80.4335) excludes the kernel at −6.1σ, and the
-  exact on-shell reading needs new physics in Δr.
-- **Diphoton link.** The first draft's "exactly the profile" link to the 95 GeV
-  diphoton hints was withdrawn. CMS reports 2.9σ local (1.3σ global) at
-  95.4 GeV, and ATLAS reports 1.7σ local.
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -288,32 +262,3 @@ in the final `main.tex`.
 | 10 | Treat the negative branch as numerology | Done |
 | 11 | Fix the citations | Done, except an electroweak-scheme reference |
 | 12 | Run an auditable trials analysis | Open; the trials are listed |
-
-## Left out of the copy
-
-- **`referee_gpt55.md`** (80 KB): a raw Codex CLI session log with the session
-  header, shell commands, file dumps and web searches. It is summarized above.
-- **`draft_v1.tex`** (40 KB): the superseded first draft that the review
-  examined.
-- **`README.md`:** the author's overview, folded into this summary. A copy would
-  also make GitHub show it in place of this summary.
-- **`main.aux`, `main.log`, `main.out`:** build products.
-- The source contains no third-party PDFs and no scripts, because of the no-code
-  constraint.
-
-## Manifest
-
-Every file is copied unchanged from `/home/codexssh/marathon/`. The hash column
-gives the first 12 hex digits of SHA-256. `main.tex` builds with two pdflatex
-passes because it carries an inline thebibliography. `refs.bib` is the verified
-reference record, kept for reuse in citations.
-
-| File | Bytes | SHA-256 | Content |
-|---|---:|---|---|
-| `main.tex` | 52093 | 52462fc5a4a6 | Final paper source |
-| `main.pdf` | 373831 | 3bdd72cb5504 | Built paper, 14 pages |
-| `refs.bib` | 10536 | f0b50cf44e57 | Verified bibliography with disambiguation notes |
-| `refs_notes.md` | 10370 | f9f2e5c6972f | Verification notes and the de Vries attribution trace |
-
-Total: 4 files, 446,830 bytes.
-

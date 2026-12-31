@@ -93,7 +93,7 @@ proposes a rank-one shift and a sum of the two negative magnitudes.
 6. **Negative-branch sum rule.** m_H² + v²/2 = μ²(|x₋(3/4)| + |x₋(2)|) holds to 4.1×10⁻⁴ with μ from M_W and 5.4×10⁻⁴ with μ from M_Z (19–25 GeV² out of 45 987 GeV²) (main.tex §7).
    Since x₋ = −J − x₊, it is a trace identity over both blocks: M_W² + M_Z² − m_H² − v²/2 = Tr[Q(3/4) + Q(2)] = −(11/4)μ².
    Equivalently, the doublet shift m_H² − |x₋(3/4)|μ² and the triplet shift |x₋(2)|μ² − v²/2 agree to 3–4%, both ≈ (26.6 GeV)².
-   Caveat: the combination was chosen after inspection, and the triplet half has no mechanism (§5 item 7).
+   Caveat: the combination was chosen after inspection, and the triplet half has no mechanism (IDEAS §3, N35).
    *Reason:* an F_sc candidate built from two scheme-clean inputs (the Higgs pole and G_F), with precision comparable to that of the vector ratio.
    *Bears on:* D-partner, A2.
 
@@ -115,34 +115,18 @@ proposes a rank-one shift and a sum of the two negative magnitudes.
     *Reason:* ready references for the physres5 source inventory, and a precise statement of how Q(J) differs from the standard bosonic see-saw.
     *Bears on:* A1.
 
-## 5. Negative results and criticisms worth keeping
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
-1. **Scalar eigenvalues identified with gauge-boson masses by postulate** (criticism.md #1). With the paper's own Lagrangian, M_W = gv/2 comes from |D_μH|² with free g and g′; the triplet eigenvalue has no route to the Z mass, and a triplet VEV large enough to matter would break ρ = 1. codexModel.tex abandons the identification for this reason. *Bears on:* D-pole, D-assign: physres5 must supply the map from a kernel eigenvalue to a vector pole on the admissible vacuum ray.
+## 6. Open threads
 
-2. **Higgs curvature** (criticism.md #2, main.tex §12, Q2). Set
+- **Higgs curvature** (criticism.md #2, main.tex §12, Q2). Set
    n = m₀²|λ₋(2)| in the archive's dimension notation. For canonical
    V = −nφ²/2 + λφ⁴/4, stationarity requires λv² = n and V″(v) = 2n.
    The quoted λ ≃ 0.247 fixes the vacuum for that n. Interpreting n as
    the physical squared mass would require halving the quadratic
    coefficient and rematching the quartic. *Bears on:* D-partner.
 
-3. **Counting and circularity** (criticism.md #3, criticism2.md #2, ADVERSARIAL #2–3): M_W is an anchor, Δ is fitted, and an early draft claimed ten-digit agreement for sin²θ_W. The Standard Model already predicts M_W from (M_Z, G_F, α) at the sub-permille level through Δr.
-
-4. **Scheme** (EW_corrections.py; model/RESULTS.md Phase B): 0.22310 matches the on-shell definition at about 1σ and misses MS-bar (0.23121) and sin²θ_eff (0.23153) by 3.5%; Δr ≈ 4% enters through the M_W anchor. The physres5 pole target 0.2231768 ± 0.0002608 lies 0.29σ from the de Vries value. *Bears on:* D-pole.
-
-5. **Fine tuning** (ADVERSARIAL #1; robustness.py): a (1,1) entry of 0.05 m₀² or a 2% change of the off-diagonal breaks the fit, and a/b = 1 must hold to 6×10⁻⁴. *Bears on:* A1.
-
-6. **Top-loop mechanism for Δ** (PAPER.tex §4.3): the hard cutoff Λ = m₀ = 106.6 GeV lies below m_t = 172.7 GeV. (3y_t²/8π²)(m_t² − m₀²) = 690 GeV² = 0.99 Δ, while the log piece gives 1077 GeV² = 1.54 Δ. A quadratic top-loop term cut off below the top mass has no standard meaning, so the 1% agreement is best treated as a coincidence (the paper calls it regulator-dependent). *Bears on:* D-partner.
-
-7. **Triplet half of the bidirectional spurion** (main.tex §7; Q6_triplet_gauge_CW.py): the one-loop gauge contribution (3g²/16π²)C₂(3)m₀²/4 = (6.78 GeV)² is 15.6 times short of the required (26.8 GeV)². *Bears on:* D-partner.
-
-8. **The MadGraph check tests nothing new:** the UFO is the Standard Model with m_H = 125.30 GeV and no new vertices, so SM-like diboson rates are guaranteed (criticism.md #4; main.tex §8). MG5_debug records a failed UFO import from a /tmp path; the three LO runs in `model/madgraph/runs/` exist. The S, T, U numbers use a leading-log ΔS.
-
-9. **LRSM remark** (main.tex §14; LRSM_extension_mock.py): M(W_R)/M(Z_R) = 0.881 follows only from reusing the eigenvalue identification. With the script's own couplings (g_R = 0.653, g_BL = 0.413) the standard LRSM gauge-mass formulas give 0.60 for triplet breaking and 0.85 for doublet breaking, and triplet breaking bounds the ratio by 1/√2. *Bears on:* A3.
-
-10. **Lepton and quark extensions withdrawn** (criticism2.md #1, #4, #5; PHASE_4–5): the ℤ₃ circulant imposed Koide and used the full lepton spectrum for its centre; the (s, c, b) exactness relied on curated masses; the ℤ₃ permutation symmetry was misidentified with the centre of SU(3).
-
-## 6. Open threads
+- **Scheme.** The archived on-shell comparison uses 0.22290(28), compared with 0.23121 in MS-bar and 0.23153 for the effective angle. The W anchor contains Δr ≈ 4%. The prior pole result 0.2231768 ± 0.0002608 (0.29σ) is superseded by 0.2233064 ± 0.0001550 (1.32σ) in [Sec. III](../../manuscript/sections/03_pole_observable.tex).
 
 ### 6.1 Known errors and inconsistencies
 
@@ -151,7 +135,7 @@ proposes a rank-one shift and a sum of the two negative magnitudes.
 | `model/paper/main.tex` abstract vs §6 | m₀ is anchored on M_W in the abstract (106.57 GeV) and on M_Z in §6 (106.578 GeV) |
 | `main.tex` §6 and §12 (Q3) vs §13 | 0.22310 is compared with an on-shell value 0.22290(28) that matches no stated input (the PDG 2024 masses give 0.22320), and §13 quotes 0.09% agreement |
 | `main.tex` §7 vs §12 (Q6) | v/√2 is called a model output, later "matched but not strictly derived" |
-| `main.tex` §14 | LRSM ratio 0.881 conflicts with the LRSM gauge-mass formulas (§5 item 9) |
+| `main.tex` §14 | LRSM ratio 0.881 conflicts with the LRSM gauge-mass formulas ([archived LRSM test](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/SUMMARY.md#L116-L116)) |
 | `model/lagrangian/Q6_triplet_gauge_CW.py`, final block [8] | the summary says the triplet gauge loop matches the top shift and quotes (10–20 GeV)²; its own step [4] gives (6.78 GeV)², 15.6 times short; main.tex uses the step [4] number |
 | `LAGRANGIAN_PC.md` §4 item 3 | rescaled matrix written as m₀²C₂[[0, 1], [1, −1]]; the correct form is m₀²[[0, 1], [1, −1]] with kinetic weight 1/C₂ on the second field (or m₀²[[0, C₂], [C₂, −C₂²]] with weight C₂) |
 | `PAPER.tex` bibliography | the arXiv:1508.06828 entry carries the title "Gauge coupling unification in a classically scale invariant model" and lists R. Takahashi; `refs/refs.bib` and LITERATURE.md give the correct entry (Haba, Ishida, Okada, Yamaguchi, "Bosonic seesaw mechanism in a classically conformal extension of the Standard Model", PLB 754 (2016) 349) |
@@ -170,41 +154,4 @@ proposes a rank-one shift and a sum of the two negative magnitudes.
 
 5. Convert the print-style scripts into asserting tests, and repair the MG5/UFO pipeline once new fields enter the model (weak OPUS_IDEAS #2).
 
-6. weak OPUS_IDEAS #3 proposes promoting the LRSM ratio to a paper-grade prediction; the check in §5 item 9 shows it fails as stated.
-
-## 7. Manifest
-
-Copied verbatim from the source HEAD. The source layout is preserved so that relative references resolve (`model/paper/main.tex` reads `../../refs/refs.bib`; the scripts import each other through `model/`).
-
-Manuscripts and notes:
-
-| Path in `family/weak/` | Bytes | Role |
-|---|---|---|
-| `PAPER.tex` | 36 359 | most mature of the three named manuscripts |
-| `PAPER.pdf` | 338 366 | its PDF, 6 pp |
-| `model/paper/main.tex` | 52 258 | PRD v4 draft (fourth manuscript) |
-| `refs/refs.bib` | 9 475 | bibliography used by main.tex |
-| `criticism.md` | 7 267 | review of main.tex v2 |
-| `criticism2.md` | 5 228 | review of the Koide-era PAPER.md |
-| `ADVERSARIAL.md` | 3 911 | red-team note |
-| `LAGRANGIAN.md` | 26 363 | Lagrangian attempts L1–L5 |
-| `LAGRANGIAN_PC.md` | 14 030 | Wigner–Eckart computation |
-| `SEED.md` | 1 550 | original seed statement |
-| `PHASE_1.md` … `PHASE_5.md` | 13 211; 14 420; 16 610; 20 543; 22 762 | pipeline phases: seed algebra, representation selection, spurion, fermion extension, corpus |
-| `VERIFICATION.md` | 13 989 | numerical cross-check |
-| `LITERATURE.md` | 11 548 | INSPIRE literature survey |
-| `model/RESULTS.md` | 4 886 | Phase A–D synthesis |
-| `SUMMARY.md` | — | this file |
-
-Scripts and model file:
-
-| Path in `family/weak/` | Bytes | Role |
-|---|---|---|
-| `model/algebra/`: seeds.py, ewsb_check.py, robustness.py, EW_corrections.py, derived_couplings.py, spin_three_half.py | 8 244; 4 208; 7 237; 6 060; 7 107; 5 029 | seed algebra and checks |
-| `model/lagrangian/`: L_gauge.py, L_scalar.py, L_doublet_minimisation.py, L_SO5_SO4_composite.py, Q1_full_chain.py, Q2_potential_minimisation.py, Q6_triplet_gauge_CW.py, L_PC_sketch.py, LRSM_extension_mock.py | 5 516; 5 654; 8 459; 10 949; 8 817; 9 638; 10 479; 9 107; 11 215 | Lagrangian-level Q1–Q6 and extensions |
-| `model/phenomenology/recast_91GeV.py` | 9 054 | LEP/LHC recast of the 91 GeV scalar |
-| `model/ewpt/STU.py` | 8 576 | oblique-parameter estimate |
-| `model/feynrules/casimir_seesaw.fr` | 10 068 | FeynRules model file |
-
-Left uncopied: the "cosas alex" .html/.md chat transcripts and their tooling (transcribe_chat_html.py, validate.py, validate_transcription.py); `refs/*.pdf` (third-party papers); `model/madgraph/runs/` and the MadGraph cards; `model/ufo/` (the SM UFO with one mass changed); `model/py.py` and `model/paper/py.py` (generated parser tables); MG5_debug; LaTeX build files; codexModel.tex/.pdf, epjc.tex/.pdf/.txt and `model/algebra/codex_model_check.py` (summarized in §2); PAPER.md (Markdown twin of PAPER.tex); PAPERNotes.bib (REVTeX control stub); OPUS_IDEAS.md (summarized in §6.2); AGENTS.md; `model/run_all.sh` (calls the excluded MG5/UFO stages).
-
+6. weak OPUS_IDEAS #3 proposes promoting the LRSM ratio to a paper-grade prediction; the check in [archived LRSM test](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/weak/SUMMARY.md#L116-L116) shows it fails as stated.

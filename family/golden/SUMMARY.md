@@ -126,36 +126,7 @@ Neither paper derives the quartic from a controlled model. The referee verdicts 
     *Reason:* shows what changes if the Casimir labels come from a group other than SU(2).
     *Bears on:* A3.
 
-## 5. Negative results and criticisms worth keeping
-
-1. **Single-field Kaluza–Klein fails.** On S² with the linear back-reaction 1/R² = (1 − M²/μ²)/R₀², the relation becomes x(1 + J) = J (golden2 §5.1, as patched after referee #2).
-   At J = 2 this gives 2/3 against 0.732, and the pair (3/4, 2) then gives sin²θ = 5/14 = 0.357. Reaching x² + Jx − J = 0 needs 1/R² ∝ (1 − x)/x, which is singular as x → 0. *Bears on:* A1, D-kernel.
-
-2. **Spinor harmonics give J + ¼.** The Dirac operator on a round S² of radius R has eigenvalues ±(k + 1)/R, so a spin-j mode has mass² (j + ½)²/R² = [j(j+1) + ¼]/R², and the j = ½ level sits at 1/R² where J_W = 3/4 is required.
-   golden2 §5.3 and App. C use (ℓ + ½)(ℓ + 3/2)/R², which equals j(j+1)/R² and misstates the spectrum; they also read the j = ½ root as a gravitino, which conflicts with the W assignment of §14.
-   A Kaluza–Klein route to J_W through spinor harmonics needs a −¼ curvature term. *Bears on:* D-kernel, A3.
-
-3. **golden2's two-field Lagrangian fails.** Eq. (12.1) has the degenerate kinetic matrix [[1, 1], [1, 1]]; its mass condition is J²(J² − 2M²) = 0, a single root M² = J²/2.
-   Two canonically normalized fields with the physres5 mass matrix Q(J) give x² + Jx − J = 0, so the correct two-field realization is A1 itself. *Bears on:* A1.
-
-4. **Spectral-triple line.** golden2 §15.2 writes D_F²(D_F² + λΛ²) = λΛ⁴ without a derivation (referee #2), and the saddle estimate of §15.3 gives μ/v = 0.3315 against √3/4 = 0.4330, a 30.6% gap.
-   §15.1 also attributes both Casimirs to the ℍ summand. In the spectral Standard Model the doublet value belongs to the Higgs, a fluctuation of the finite Dirac operator between ℂ and ℍ, and the adjoint value belongs to the SU(2) gauge field, a fluctuation of the spacetime Dirac operator; this pairing matches the physres5 A3 split into order parameter and current (curator remark). *Bears on:* D-kernel, A3.
-
-5. **Shared ansatz.** Three of the four "converging" readings (Kaluza–Klein, Connes, AdS/CFT) rest on the same back-reacting-radius ansatz; golden2 §15.6 concedes that the convergence comes from that shared input.
-
-6. **Myers radius.** At fixed flux the dielectric radius grows as √(N² − 1), and published fuzzy-sphere matrix-model spectra give SU(2) harmonic towers without the paired roots u± (golden2 §16.3; referee #2 cites hep-th/0110172 and hep-th/0306270). *Bears on:* D-kernel, D-Regge.
-
-7. **Loop estimates for the residuals.** golden2 eq. (14.13) evaluates to 1.0054 where the text prints 1.003, and since μ < m_H the stated direction "bare above IR" is reversed.
-   Eq. (14.14) gives δm_H² = +38.6 GeV² = +0.25% of m_H², where the text prints −2.5%. The one-loop story for the negative-branch residuals is therefore unsupported. *Bears on:* D-partner, D-pole.
-
-8. **Referee #1 (GPT-5.5, REJECT).** The paper parametrizes selected numbers; v/2 and v/√2 are VEV-derived scales while the measured m_H and m_t are not roots; μ = v√3/4 is empirical and differs by 3.6×10⁻⁴ from the M_Z normalization used in the same section; eq. (14.6) mixes pole inputs with running-coupling language; the §16 admission of non-Regge scaling undercuts §§6–10.
-   Falsifiers proposed: absence of a 96.54 GeV spin state and of the 99–107 GeV thicket, an elementary state in 107–122 GeV, or a controlled spectral or brane calculation that confirms the 30.6% gap.
-   Directions proposed: a look-elsewhere analysis of the de Vries coincidence, a derivation or no-go from a finite spectral triple, an LHC/LEP reinterpretation of the 96–107 GeV and 228 GeV states.
-
-9. **Referee #2 (GPT-5.5, "Mathematical interest: LOW").** New content is limited to the quartic packaging, the four-scale identification and the geometric-mean proposal. The de Vries ratio, Koide-type numerology, Connes–Chamseddine, the grand-symmetry and σ-field repairs (arXiv:1304.0415, 1409.2471), Witten's dimension count and Myers branes are prior work.
-   Witten's bound concerns the minimal dimension that hosts an isometry group and supports no energy-dependent dimension; the fuzzy-sphere reading is a retrofit.
-
-10. **The 96.5 GeV state.** The j = 3/2 root sits 1.2% from the 95.4 GeV diphoton excess, 30 times looser than the matches of the core relation; the weak project reached the same number independently and demoted it.
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## 6. Open threads
 
@@ -201,22 +172,3 @@ Derivation and algebra errors:
 6. A script that regenerates every number in either paper; neither repository contains code, and golden2 App. E describes mpmath computations that were never committed (both OPUS_IDEAS files).
 
 The OPUS_IDEAS.md files (Fable subagent proposals dated 2026-07-01) are summarized in items 1–4 and 6 and were left uncopied.
-
-## 7. Manifest
-
-Files copied verbatim from the HEAD of each source repository:
-
-| Path in `family/golden/` | Source | Bytes | Role |
-|---|---|---|---|
-| `golden2/quartic_strings_kk.md` | `/home/codexssh/golden2/quartic_strings_kk.md` | 135 645 | canonical source |
-| `golden2/quartic_strings_kk.pdf` | `/home/codexssh/golden2/quartic_strings_kk.pdf` | 294 667 | canonical PDF, 40 pp |
-| `golden2/tikz-header.tex` | `/home/codexssh/golden2/tikz-header.tex` | 601 | LaTeX header for the pandoc + xelatex build (commit `abc1930`) |
-| `golden/quantized_quartic_superstrings_kaluza_klein.tex` | `/home/codexssh/golden/quantized_quartic_superstrings_kaluza_klein.tex` | 122 387 | companion source |
-| `SUMMARY.md` | written during curation | — | this file |
-
-The companion PDF (50 pp, 404 127 bytes) was dropped during de-duplication; rebuild it from the .tex or read it in the source repository.
-
-Left uncopied: `golden2/conversation.txt` and `golden/conversation_user_inputs.txt` (raw prompt logs, summarized in §1 and §5);
-`golden2/quartic_slide.jpg` and `golden/quartic_gate_social_slide.{jpg,svg}` (promotional slides); both `OPUS_IDEAS.md` files (summarized in §6.2);
-the LaTeX build files `.aux`, `.log`, `.out`; `.gitignore` and `.gitattributes`. Neither repository contains scripts.
-

@@ -210,47 +210,7 @@ principles against it.
     for promotion. It is an audit trail and a template for physres5's claim
     discipline.
 
-## Negative results worth keeping
-
-- **M^{pqr} integer fits are dense.**
-  - The Bailin-Love coupling-ratio formulas with four integers `(p,q,r,n)`
-    hit the target 138 times within 1e-3, 12 times within 1e-4 and twice
-    within 1e-5. `(12,14,91,1)` reaches 2.7e-6.
-  - The period rule `r = Q(P+Q) = 91` and the alpha-backsolved size
-    `rho_* = 9.463` were demoted to diagnostics of how dense the family is.
-  - Files: `mpqr-weak-angle-scan.md`; ledger rows SC1, SC5, C11-C17.
-
-- **De Vries as a Regge trajectory: rejected.** A Regge trajectory is linear
-  in `t` with square-root corrections, while the de Vries object is a finite
-  two-root block. Regge survives only as a selector of an `SU(2)_2` sector.
-
-- **Wrong normalizations fail.** Sugawara `L0` gives 0.3014 and the
-  Weitzenboeck-shifted curl 0.2670; dv2 adds the horizontal-only current at
-  0.2423.
-
-- **Schur Hessian versus Higgs-potential Hessian.** Excluded by signature
-  (`det = -J`).
-
-- **Higgs as the squashing modulus alone** (`M_H = M_lambda`). Rejected
-  against the radion/Higgs literature (claim C41).
-
-- **Pure `S1_Q` Hosotani cycle.** Its insertions vanish on the neutral
-  section, so it cannot host the Schur scalar.
-
-- **Simple Connes colour extension.** It misses the up-type `Y = 2/3`
-  (claim C102).
-
-- **Direct D=11 coupling matching.** Ezawa-Koh found the D=11 couplings far
-  from the observed values.
-
-- **The PRL's scalar reading.** `m_H^2/M_W^2 = |x_-(3/4)|/x_+(3/4) = 2.318`
-  against the measured 2.434, a 4.8% miss. The Higgs/top and 96.5 GeV
-  claims are superseded; see the dv2 and dvFable summaries.
-
-- **Attribution slip.** `claudeFinal.tex` Sec. 8 and the PRL Supplemental
-  credit Manton-Fairlie with `sin^2 = 1/4` for the SU(3) model on `S2`.
-  dvFable's corrigendum records 3/4 for SU(3) and 1/4 for G2. The copied
-  files are left unedited.
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -299,55 +259,3 @@ Pre-arXiv: Weinberg, PLB 125 (1983) 265; Bailin-Love, PLB 144 (1984) 359;
 Ezawa-Koh, PLB 142 (1984) 153; Hu-Shen, PLB 178 (1986) 373; D'Auria-Fre,
 CQG 1 (1984) 447; Coquereaux-Jadczyk, CQG 3 (1986) 29; Duff, "Modern
 Kaluza-Klein theories" (KEK 8408052).
-
-## Manifest of copied files
-
-All files are byte-identical copies with timestamps preserved; none was
-edited. All seven .tex files build standalone (`pdflatex` twice, no
-undefined references), with the same page counts as the shipped PDFs.
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `devries-regge-kk-research-project/claudeFinal.tex` / `.pdf` | 180791 / 536632 | Claude-track paper, 48 pp |
-| `devries-regge-kk-research-project/codexVersion.tex` / `.pdf` | 190641 / 570691 | Codex-track manuscript, 80 pp |
-| `devries-regge-kk-research-project/claim-ledger.md` | 194119 | status-labelled claim ledger |
-| `devries-regge-kk-research-project/codexVersion-proof-gates.md` | 70876 | proof-gate ledger for codexVersion |
-| `devries-regge-kk-research-project/goal-completion-audit.md` | 40966 | final audit |
-| `devries-regge-kk-research-project/project-status-gates-audit.md` | 10353 | done list, gates G1-G10 |
-| `devries-regge-kk-research-project/conversation-harvest-gaps.md` | 11576 | idea catalogue G1-G34 |
-| `devries-regge-kk-research-project/d10-current-schur-action-gate.md` | 9493 | Schur block, c-deformation |
-| `devries-regge-kk-research-project/d10-boundary-schur-devries-block.md` | 9451 | one operator plus auxiliary gives `b=a^2` |
-| `devries-regge-kk-research-project/d10-current-action-normalization-gate.md` | 23083 | `kappa_cur`, WZW `c=1/2` |
-| `devries-regge-kk-research-project/hosotani-single-portal-gate.md` | 50668 | Wilson-line route |
-| `devries-regge-kk-research-project/regge-evidence-memo.md` | 8148 | Regge verdict, `SU(2)_2` |
-| `devries-regge-kk-research-project/kk-evidence-memo.md` | 19025 | classical KK constraints |
-| `devries-regge-kk-research-project/mpqr-weak-angle-scan.md` | 5689 | density scan |
-| `devries-regge-kk-research-project/connes-finite-hessian-schur-comparison.md` | 4864 | signature test |
-| `devries-regge-kk-research-project/d6-connes-electroweak-hessian-test.md` | 5992 | `Q eta_0=0`, `J=3/4`, `N_W=1` |
-| `devries-regge-kk-research-project/d9-q-global-form-gate.md` | 6990 | `Z6 -> Z3` |
-| `devries-regge-kk-research-project/alpha-em-prediction-and-history.md` | 5459 | alpha normalization |
-| `prl-devries-electroweak/README.md` | 3588 | scope of the Letter |
-| `prl-devries-electroweak/main.tex` / `.pdf` | 31900 / 299988 | Letter, 4 pp |
-| `prl-devries-electroweak/supplemental.tex` / `.pdf` | 36411 / 331662 | Supplement, 7 pp |
-
-Total 2.66 MB.
-
-**Not copied:**
-
-- `references/` (32 third-party PDFs).
-
-- The corpus and conversation indexes.
-
-- The 23 progress reports (hourly agent logs, absorbed into
-  `codexVersion.tex`).
-
-- `devries-kk-article.tex` (a superseded M^{pqr} article) and `figures/`.
-
-- `AGENT.md` and `README.md`.
-
-- About 70 further gate notes, and build files.
-
-Some notes link to notes or PDFs that were not copied (for example 13 links
-in `kk-evidence-memo.md`); those links are left dangling. There are no
-`/home/codexssh` paths, emails or tokens in the copied files.
-

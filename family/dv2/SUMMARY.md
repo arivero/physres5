@@ -184,38 +184,7 @@ articles and a seven-milestone plan.
     - The spin-c line `F_Q/2pi = 6 h_Q + x/2` (Freed-Witten on `CP2`).
     - *Bears on:* D-kernel inputs.
 
-## Negative results worth keeping
-
-- **A(J) as an elementary Higgs/KK mass matrix.** Excluded, as above.
-
-- **Standard gauge-Higgs unification on `S2`** (Lim-Maru-Hasegawa
-  computation). It gives a Goldstone plus a separate scalar, with no Schur
-  block. Gauge-Higgs unification supplies only the bare-Casimir portal.
-
-- **Wrong normalizations.** Direct Sugawara `L0` gives 0.3014 and the
-  horizontal-only current 0.2423.
-
-- **D8/O8 source balance on `CP2 x CP1` and the flag manifold fails.**
-  - The minimal spin-c lift leaves lower charge `208 h_Q + 673 h_Q^2`.
-  - Balanced opposite lifts leave `(4M^2 - 3) h_Q^2`, at least `h_Q^2`.
-  - `H^3 = H^5 = 0`, so H-flux cannot cancel it, and bare K-theory cannot
-    erase it.
-  - The product O4/O6 package `-4k h_Q - k h_Q^2` fails the congruences:
-    D6 cancellation needs `k = 0 mod 4`, while the D4 coefficient is
-    `1 mod 8`.
-  - The route is closed; reviving it needs a new compactification ansatz.
-
-- **Vacuum and scalar sector.**
-  - Bulk stationarity gives two equations for seven coefficients, so any
-    `rho` can be made stationary.
-  - The selector terms do not select `rho` and `tau`.
-  - The radial Hessian has enough free coefficients to fit `m_H`.
-  - Result: no vacuum or Higgs prediction.
-
-- **Extra light modes.** An unprojected image field leaves a massless
-  complement, and the rotor tower keeps light states near 96 to 100 GeV.
-
-- **Iteration 2.** The selection-rule question produced nothing usable.
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -233,48 +202,3 @@ articles and a seven-milestone plan.
 
 - **The open positivity loopholes:** a composite or magnetic-dual W, and a
   Proca/non-gauge vector. dvFable queues these as candidate (e).
-
-## Manifest of copied files
-
-All files are byte-identical copies; none was edited. The three .tex files
-build standalone.
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `AGENT.md` | 17729 | distilled state: PSD bound, red-team verdict, CORRECTION rule, lead |
-| `paper/devries.tex` / `.pdf` | 6794 / 133440 | "A self-consistency reading", 2 pp |
-| `paper/d10-new-advances-2026-05-25.tex` / `.pdf` | 34854 / 281481 | final article with the scoped theorem, 13 pp |
-| `paper/d10-unified-boundary-current-vacuum.tex` / `.pdf` | 59340 / 341826 | combined article, 22 pp |
-| `loop/LOOP-LOG.md` | 42985 | loop journal, all verdicts |
-| `loop/long-term-devries-research-plan.md` | 19438 | seven milestones, pass/fail rules |
-| `loop/goal-completion-audit-2026-05-25.md` | 5493 | milestone audit |
-| `loop/current-route-no-prediction-theorem-2026-05-25.md` | 3487 | scoped theorem |
-| `loop/milestone-execution-summary-2026-05-25.md` | 7734 | summary and fork |
-| `loop/milestone1-*` (7 notes) | 26587 | image-channel sources, rotor, Wilson residue, 1PI test, lock, Hom tests |
-| `loop/milestone2-representation-assignment-execution-2026-05-25.md` | 3122 | assignment |
-| `loop/milestone3-*` (2 notes) | 7406 | current metric, D8/RR placement |
-| `loop/milestone4-5-vacuum-rank-selector-test-2026-05-25.md` | 3395 | vacuum rank |
-| `loop/milestone5-neutral-scalar-hessian-rank-test-2026-05-25.md` | 3357 | scalar Hessian |
-| `loop/milestone6-*` (4 notes) | 12487 | mass gaps, source balance, repair requirements, decision |
-| `loop/milestone7-phenomenology-execution-2026-05-25.md` | 4614 | 2026 data |
-| `loop/jthreehalf-diphoton-phenomenology-check-2026-05-25.md` | 3012 | 96.54 GeV check |
-
-Total 1.02 MB (30 files).
-
-**Not copied:**
-
-- `references/` (third-party PDFs), `corpus/` (duplicates chats) and
-  `prior-work/` (duplicates chats).
-
-- The loop PROMPT/OUT agent logs (verdicts summarized above).
-
-- `d10-kk-branes` and `d10-boundary-action` (contained in the unified
-  article).
-
-- 18 intermediate milestone notes, `README.md`, `OPUS_IDEAS.md` (summarized
-  under open threads) and build logs.
-
-Links from the notes to uncopied loop notes are left dangling. One absolute
-path appears: `/tmp/d10-new-advances-2026-05-25.pdf` in the goal audit, a
-temporary copy, left as-is.
-

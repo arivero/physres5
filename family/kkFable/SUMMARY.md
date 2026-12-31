@@ -1,7 +1,6 @@
 # kkFable: Option-B re-derivation on the Aloff–Wallach space X_{1,1}
 
-Curated for physres5 on 2026-09-23. Everything outside this file is a verbatim
-copy of project-authored material (see the manifest at the end).
+Curated for physres5 on 2026-09-23.
 
 **Tags** follow `../kkorchestra/SUMMARY.md`: A1 matrix, A2 pole placement,
 A3 ordered assignment; D-pole, D-EW, D-kernel, D-branch, D-filter (Appendix D
@@ -171,44 +170,7 @@ trajectories beyond item 5. Its digest of Duff–Nilsson–Pope
 singular G₂ compactifications (Acharya–Denef–Hofman–Lambert; Atiyah–Witten) as
 the known escape from the chirality no-go that kills X_{1,1}.
 
-## Negative results worth keeping
-
-1. **Option B on X_{1,1}:** dead, for the three proved absences plus
-   chirality listed above. `notes/OPTION-B-VERDICTS.md`
-
-2. **Every dynamical hypercharge candidate fails.**
-   - The bare SO(3) → SU(2) lift adds no Cartan generator.
-   - A colour Cartan cannot serve, since Z(su(3)) = 0.
-   - The U(2)-lift U(1), proven identical to the spin^c/Dolan–Nash flux
-     circle, acts trivially on X_{1,1}.
-   - The Betti U(1) (b₂ = 1) leaves all Kaluza–Klein modes neutral; the
-     literature states this verbatim for M^{111}.
-
-   N2, N10
-
-3. **Aloff–Wallach trichotomy.** X_{k,l} with k = l gives colour plus weak.
-   When the weights k, l, −k−l are pairwise distinct, it gives colour plus
-   hypercharge. No member gives all three. N2 §6
-
-4. **Squashing breaks nothing.** Every invariant metric g_t keeps the full
-   SU(3)×SO(3), so electroweak breaking needs a charged vev. N1 §5
-
-5. **Custodial symmetry under Option B.** The centralizer of su(3)⊕so(3) in
-   itself is zero, so no spectator group remains, and ρ has no colour-singlet
-   doublet to act on. N4
-
-6. **The 1/4 rigidity and the De Vries assignment under Option B:** both dead
-   (items 1, 2 and 8 above). N3, N5
-
-7. **Rank-4 repairs do not restore the matter** (complementary exclusion).
-   N10
-
-8. **A discarded shortcut.** An (S⁵×S³)/U(1) model admitted coloured doublets
-   that M^{111} forbids. It describes a different space and was dropped; the
-   note keeps it as a warning against shortcut models. N10 §7
-
-9. **Chirality.** Witten's no-go carries over unchanged. The base index
-   (n² − 1)/8 organizes multiplicities and gives no 4D chirality. N7, N6 §6
+See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
 ## Open threads
 
@@ -230,35 +192,3 @@ the known escape from the chirality no-go that kills X_{1,1}.
    Option B. N4 §6
 8. The postulates c = 1 and D†D = j(j+1): unchanged from kkorchestra and
    still open. N5 §4 [A1]
-
-## Manifest of copied files
-
-All files are byte-identical copies (`cp -p`, timestamps kept) from
-`/home/codexssh/kkFable/`, at the same relative paths. Relative links in them
-follow the source layout, including symlink names such as `prior-notes/`, and
-resolve only for files copied here. Note numbering: N8 is
-`notes/OPTION-B-VERDICTS.md`.
-
-| Path | Bytes | Content |
-|---|---:|---|
-| `notes/OPTION-B-VERDICTS.md` | 11,284 | the verdict ledger (N8) |
-| `notes/README.md` | 4,654 | index of N0–N12 |
-| `notes/2026-06-11-option-b-baseline-audit.md` | 7,387 | N0: provenance, acceptance ledger, conventions |
-| `notes/2026-06-11-option-b-dictionary-and-rank-budget.md` | 8,384 | N1: dictionary, rank budget 3 < 4 |
-| `notes/2026-06-11-option-b-u1y-origin.md` | 14,452 | N2: origin of U(1)_Y, lift-equals-flux theorem, candidate kills |
-| `notes/2026-06-11-option-b-weinberg-angle.md` | 6,790 | N3: free-modulus weak angle |
-| `notes/2026-06-11-option-b-custodial.md` | 7,377 | N4: custodial symmetry dead under Option B |
-| `notes/2026-06-11-option-b-devries-assignment.md` | 6,926 | N5: De Vries assignment under Option B |
-| `notes/2026-06-11-option-b-hypercharge-locus-and-matter.md` | 13,663 | N6: slot table, Z₆ law, index |
-| `notes/2026-06-11-option-b-chirality-carryover.md` | 3,010 | N7: chirality no-go |
-| `notes/2026-06-11-option-b-d5d6d7-ladder.md` | 10,991 | N9: electroweak alternation |
-| `notes/2026-06-11-option-b-m111-carrier-test.md` | 13,316 | N10: rank-4 carriers, complementary exclusion |
-| `notes/2026-06-12-option-b-completing-the-generation.md` | 10,795 | N11: gravitino e_R, tensor Higgs |
-| `notes/2026-06-12-option-b-ladder-transitions.md` | 14,239 | N12: quintet collapse, two exits, tower test |
-| `out/OPTIONB_X11_DIDACTIC.tex` | 44,071 | didactic paper, standalone LaTeX |
-| `out/OPTIONB_X11_DIDACTIC.pdf` | 370,682 | compiled paper (14 pp.) |
-
-Total: 16 copied files, 548,021 bytes, plus this summary. `OPUS_IDEAS.md` was
-dropped during de-duplication: its three proposals appear under Open threads
-above and in `../IDEAS.md`, and the file stays in the source repository.
-

@@ -7,6 +7,10 @@ Status labels:
 - `internal-conjecture`: present in the conversation corpus with external establishment pending.
 - `rejected`: contradicted or unsupported after audit.
 
+## Scope of the source rows
+
+The [D8 image calculation](../../dv2/SUMMARY.md#flux-and-endpoint-images) qualifies C83–C85. Integral spin$^c$ index, integrality of a particular Wess–Zumino component and the orientifold charge lattice are separate conditions.
+
 ## Steering Corrections
 
 Rows in this section govern older tuple-family and parent-track rows.
@@ -93,6 +97,58 @@ The rank condition $\det D=0$ is equality in Cauchy–Schwarz. The two
 source profiles must have a common slope in the Green metric with
 $D_{33}=\delta$ and $D_{3Y}/D_{33}=\rho$. The local action must determine
 the profiles independently of the inversion.
+
+### The neutral coupling and the oblique convention
+
+Apply the two matrices above only to a universal pair of currents in the basis $(J_3,J_Y)$ with $Q=T_3+Y$. Write $K=K_{33}T$ in connection units. The photon has $1/e^2=K_{33}k$, while the doublet source is proportional to $(1,-1)$. Applying $T^{-1}$ to this source gives the massive current proportional to $(y+\epsilon)J_3-(1+\epsilon)J_Y$. Thus
+
+$$
+ J_Z\propto J_3-s_{\rm cur}^2J_Q,\qquad
+ s_{\rm cur}^2=\frac{1+\epsilon}{k}
+              =\pm\sqrt{\frac{1-R}{k}} .
+$$
+
+In this minimal model the branch near $-2$ reverses the relative current sign. This is a finite test even for large mixing. In the manuscript's alternate variables $\delta=\epsilon_\Gamma/L_Y^2,\ u=L_2^2/L_Y^2$, the coefficient is $(u+\delta)/(1+u+2\delta)$. The entries $\epsilon$ and $\delta$ in the two conventions differ. The subtraction strength in the preceding table is yet another variable.
+
+Before symmetry breaking an invariant bilinear form cannot pair a simple weak factor with an external Abelian generator. A local low-energy cross term can instead follow from $(H^\dagger T^aH)W^a_{\mu\nu}B^{\mu\nu}$. In the kinetic convention $-\tfrac14[K_{33}F_3^2+2K_{3Y}F_3 F_Y+K_{YY}F_Y^2]$, the new-physics contribution to the inverse kinetic form has sign opposite to the current polarization derivative. With the convention of [Csáki, Hubisz and Meade, (5.29), (5.37)](https://arxiv.org/pdf/hep-ph/0510275#page=54),
+
+$$
+ S=-16\pi\,\Delta\Pi'_{3Y}=16\pi\,\Delta K_{3Y}.
+$$
+
+If the whole entry is an additional universal local term with diagonal $K_{33}=1/g^2$, then $S=16\pi\epsilon/g^2=4\epsilon/(\alpha k)$. In the historical normalization above, $k=4.648394$ and $\alpha^{-1}=137.035999084$, the small positive branch corresponds to about $+2.2$. For the large negative branch the formal conversion would be of order $-240$. The linearized precision fit applies only for small new contributions after SM subtraction. The [2026 electroweak review, (10.91a)](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf#page=43) gives $-0.072\le S\le0.039$ at 95% probability with $T=U=0$. Even the small branch cannot be treated as an isolated correction in that fit. A matrix of current overlaps with independent vertices or momentum dependence needs its own matching. The mass ratio by itself supplies no value for $S$.
+
+## A signed circle determinant for the charged pairs
+
+This calculation supersedes the sign assumption of C234 and the use of C201–C226 and C266–C290 as a vacuum or density determination for a periodic boson. Those rows remain algebraic targets for a separately derived spectrum. The underlying [oscillator data](hosotani-single-portal-gate.md#determinant-sign-placement) specify the charges and common degeneracy. They leave the spin statistics and boundary condition to a source. The question of the actual D8 spectrum stays in [#13](https://github.com/arivero/physres5/issues/13).
+
+Take a flat circle of circumference $L$, common mass $M\ge0$, periodic fields and equal weights for charges one and two. With $z=ML$, $F(y)=e^{-y}(1+y+y^2/3)$ and $c=\cos x$, define
+$$
+ P_z(c)=\sum_{m\ge1}\frac{F(mz)}{m^5}\cos(mx),\qquad
+ A_z(c)=P_z(c)+P_z(2c^2-1).
+$$
+For one real degree of freedom the boson determinant is $+\tfrac12\mathrm{Tr}\log$. Replacing the logarithm by $-\int_0^\infty dt\,e^{-t\Delta}/t$ modulo constants, integrating four momenta and Poisson summing gives the contribution per phase
+$$
+ -\frac{L}{2(4\pi)^{5/2}}
+ \sum_{m\ne0} e^{imx}\int_0^\infty\frac{dt}{t^{7/2}}
+         e^{-M^2t-m^2L^2/(4t)}
+ =-\frac{3}{4\pi^2L^4}P_z(\cos x).
+$$
+For instance, substitute $t^{-1}=u$ and differentiate the elementary Gaussian integral in the coefficient of $u$ twice. A complex scalar counts twice. All bosonic harmonics have the same negative coefficient times a positive weight, so $x=0$ modulo $2\pi$ minimizes the common periodic boson potential.
+
+For the other sign one can locate the minimum for **every** $z$. For $0<r<1$ the absolutely convergent expansion of $-\log(1-2rc+r^2)$ integrates to a positive multiple of $P_z(c)$ with $r=\exp[-L\sqrt{p_E^2+M^2}]$ and the four-momentum measure. The only possible $r=1$ point has $M=0,p_E=0$ and measure zero. The integrated absolute majorant for the terms $2r^m\cos(mx)/m$ is summable even there, bounded termwise by the massless integral proportional to $1/m^5$. Thus $P'_z,P''_z>0$ for $-1<c<1$. In particular
+$$
+ A'_z(c)=P'_z(c)+4cP'_z(2c^2-1),\qquad
+ A''_z(c)=P''_z(c)+4P'_z(2c^2-1)+16c^2P''_z(2c^2-1)>0 .
+$$
+At $c=-1/2$ the first derivative is negative. At $c=-1/4$ it is positive since $-1/4>-7/8$. The unique minimum in $c$ therefore lies in $(-1/2,-1/4)$. Its two circle representatives have positive curvature $(1-c^2)A_z''(c)$. The historical $x\simeq1.8377$ at $z=0$ is on this branch. With the boson sign it is a maximum.
+
+**Explicit alternative on the circle.** Take an Abelian connection of holonomy $x$ and, for each charge $q=1,2$, two periodic five-dimensional Dirac fields with mass parameters $+M,-M$. Opposite masses cancel the parity-odd parts in the paired determinant. Squaring the Dirac operator in the flat background gives four times the real-scalar weight with opposite sign per field. The pair spectrum and potential are
+$$
+ m_{q,n}^2=M^2+(2\pi n+qx)^2/L^2,\qquad
+ V(x)=\frac{6}{\pi^2 L^4} A_z(\cos x)+{\rm const}.
+$$
+The charge-two gap is $\sqrt{M^2+(2\pi-2x_*)^2/L^2}$ and the charge-one gap is $\sqrt{M^2+x_*^2/L^2}$ at the representative $0<x_*<\pi$. Both are nonzero even at $M=0$, and the latter is smaller. A light-state cutoff below this gap retains neither charged species. This example specifies physical fields and a boundary condition in a local circle theory. Embedding it in the D8 construction requires the projected fermion spectrum, gauge and ghost contributions, kinetic coefficient, mass scale and additional charged thresholds. The ordinary endpoint character alone cannot choose the sign.
 
 ## Active Claims
 

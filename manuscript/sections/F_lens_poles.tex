@@ -1,0 +1,393 @@
+\section{Ordered vector poles from a single gauge trace}
+\label{app:lens-poles}
+% Status: derived classical spectrum and interactions on prescribed
+% smooth backgrounds. Dynamical geometry and electroweak matching open.
+
+We construct a gauge sector with one massless photon. Its first charged
+and first massive neutral transverse vectors sample $J=3/4$ and $2$,
+respectively. Their squared-mass ratio approaches $C_*$.
+Flat holonomy selects the two angular representations. A separate
+choice of radial metric gives the function of $J$. A third vector
+and its coupling to the first two test the resulting interpretation.
+
+Lauret \cite{Lauret2016Characters} uses congruences to count scalar
+harmonics with a prescribed character, including the example $L(5;1,2)$.
+Colin de Verdi\`ere \cite{Colin1987Graph} realizes graph energies and
+vertex weights by connected domains and interpolating functions.
+Warped gauge deconstruction is discussed in Ref.~\cite{RandallShadmiWeiner}.
+Here the kinetic and angular weights are reconstructed from one
+metric. The same internal modes enter the interaction integrals.
+
+\subsection{Which harmonics carry the current?}
+
+Use $I\times L(k;1,p)$ as the internal four-manifold, with $I$ a
+compact interval. On the unit sphere in $\mathbb C^2$ take
+\begin{equation}
+ \gamma(z_1,z_2)=(\omega z_1,\omega^p z_2),\qquad
+ \omega=e^{2\pi i/k}.
+\end{equation}
+Assume $k$ odd, $p\ge4$, $k>3p+1$ and $\gcd(k,p)=1$.
+For example $k=17,p=4$ works. These sufficient conditions involve no
+mass input. The action is free since each weight is coprime to $k$.
+Give the quotient the round reference metric $h=4d\Omega_3^2$.
+The gauge group is $SU(2)$, with Hermitian generators
+$T_a=\sigma_a/2$ and $\mathrm{tr}(T_aT_b)=\delta_{ab}/2$.
+Use the flat bundle defined by
+\begin{equation}
+ \begin{gathered}
+ U=\mathrm{diag}(\omega^{(k+1)/2},\omega^{-(k+1)/2}),\\
+ A_\mu(\gamma z)=U A_\mu(z) U^{-1}.
+ \end{gathered}
+ \label{eq:lens-twist}
+\end{equation}
+Thus $U^k=1$ and the commutant is the circle of $T_3$.
+The two root components have characters $\omega^{\pm1}$ and
+electric charges $\pm1$ in the normalization $[T_3,T_\pm]=\pm T_\pm$.
+
+The internal coefficients of $A_\mu$ are scalar harmonics.
+Writing a homogeneous harmonic polynomial as $r^l H(z)$ in the
+flat four-dimensional Laplacian gives the eigenvalue
+$l(l+2)/4=j(j+1)$ for $-\Delta_h$, with $j=l/2$.
+The quotient selects the character of each polynomial. In degrees
+through three the possible weights have modulus at most $3p$,
+so neutral and charge-one characters require weights exactly zero
+and one. The constant survives only in the Cartan component.
+At degree one only $z_1$ has weight one. At degree two the invariant
+monomials are $|z_1|^2,|z_2|^2$. Removing the trace gives one
+harmonic, and no quadratic has weight one. Write $t=|z_1|^2$.
+The first profiles, normalized by the angular average, are
+\begin{equation}
+ \begin{gathered}
+ H=\sqrt2\,z_1,\qquad Y=\sqrt3(2t-1),\\
+ H_3=\sqrt3\,z_1(3t-2).
+ \end{gathered}
+ \label{eq:lens-harmonics}
+\end{equation}
+Indeed $t$ is uniform on $[0,1]$ in the round measure. The invariant
+integrands have the same normalized averages on the quotient.
+The cubic of weight one is obtained by removing the trace from the
+span of $z_1|z_1|^2,z_1|z_2|^2$. For the smaller $L(5;1,2)$ the first
+two labels still occur, but $\bar z_1z_2$ and $\bar z_2^2$ also carry
+charge one at degree two. The family above removes this degeneracy.
+
+The spin label refers to the covering-sphere Casimir. The quotient
+retains a subgroup of the angular symmetry. All these $A_\mu$ modes
+carry four-dimensional vector spin. Below, $W,Z$ denote the first
+charged and first massive neutral vectors of this model. Their
+identification with measured particles requires independent current
+and pole tests.
+
+\subsection{Two weights from one smooth metric}
+
+For fixed scale $\mu>0$, write the metric with mostly positive signature
+as
+\begin{equation}
+ ds_8^2=a^2\eta_{\mu\nu}dx^\mu dx^\nu+
+ \mu^{-2}(dy^2+b^2 h),\qquad a,b>0 .
+\end{equation}
+Use only $-\int\sqrt{|g|}\,\mathrm{tr}(F_{MN}F^{MN})/(2g_8^2)$
+on this prescribed background. Impose free gauge boundary conditions
+$F_{y\mu}=0$, with gauge transformations allowed at both ends.
+After removing the common factor
+$\mathcal C={\rm Vol}(h)/(g_8^2\mu^4)$, the transverse kinetic norm
+and the mass form in units $\mu^2$ are
+\begin{align}
+ K[f]&=\int b^3 |f|^2dy,\nonumber\\
+ E_J[f]&=\int a^2 b^3\left(|\partial_y f|^2+
+                         J b^{-2}|f|^2\right)dy .
+\end{align}
+The four-dimensional kinetic term has two inverse spacetime metrics,
+which cancel $a^4$ in the volume. A mixed field strength has just one.
+Internal gauge components mix with longitudinal polarizations through
+the four-momentum. We use only the transverse form.
+
+Set $ds=dy/(a^2 b^3)$ for the interval coordinate $s$. Then
+\begin{align}
+ K[f]&=\int W_s |f|^2 ds,\quad
+ E_J[f]=\int (|f'|^2+J Q_s|f|^2)ds,\nonumber\\
+ W_s&=a^2 b^6,\qquad Q_s=a^4 b^4.
+ \label{eq:lens-weights}
+\end{align}
+Here the subscript $s$ labels a density. For any two positive smooth
+densities the inverse is
+\begin{equation}
+ b=(W_s^2/Q_s)^{1/8},\quad
+ a=b\sqrt{Q_s/W_s},\quad dy=b\sqrt{Q_s}\,ds .
+ \label{eq:lens-inverse}
+\end{equation}
+The trace coefficient stays constant in space. Independently
+prescribing the two metric functions is an input.
+
+
+\subsection{Approximation and radial gap}
+
+Take $0\le s\le N$. Let $\rho_n$ be nonnegative smooth bumps of
+unit integral supported within distance $\tau<1/2$ of the integers
+$n=0,\ldots,N$, using one-sided bumps at the ends. Choose
+\begin{equation}
+ W_s=\rho_0+\varepsilon\sum_{n=1}^N\rho_n+\tau,\qquad
+ Q_s=\sum_{n=1}^N\rho_n+\tau .
+ \label{eq:lens-bumps}
+\end{equation}
+Each finite member is smooth and has no surface term. In the
+concentrated limit the kinetic measure has an atom at the left
+endpoint. Its angular measure there vanishes. At the other integers
+the respective weights approach $\varepsilon$ and one as $\tau\to0$.
+The minimum gradient energy between consecutive samples is their
+squared difference, attained by linear interpolation. Thus the
+constant link and interior weights in Eq.~\eqref{eq:toy-chain-potential}
+come from one bulk integral.
+
+Let $K_d,E_d$ denote the discrete forms and $z_d$ their lowest
+dimensionless pole. Write $D=\int|f'|^2ds$, $v_n=f(n)$ and let
+$\lambda$ be the lowest quotient $E_J/K$.
+Cauchy--Schwarz on the disjoint supports gives
+\begin{equation}
+ \sum_{n=0}^N\int\rho_n|f-v_n|^2ds\le\tau D,\qquad
+ \sum_{n=1}^N|v_n-v_{n-1}|^2\le D .
+\end{equation}
+Consequently $\sqrt{E_d[v]}\le\sqrt{E_J[f]}+\sqrt{J\tau D}$.
+For $0<\varepsilon\le1$ the bump contribution to $\sqrt K$ differs
+from $\sqrt{K_d}$ by at most $\sqrt{\tau D}$. Define
+\begin{align}
+ M&=\int W_s ds=1+N(\varepsilon+\tau),\nonumber\\
+ B&=\int sW_s ds\le\tau+N^2(\varepsilon+\tau).
+\end{align}
+Since $|f(s)-f(0)|\le\sqrt{sD}$,
+$\sqrt K\le\sqrt M|v_0|+\sqrt{BD}$.
+Using $z_d|v_0|^2\le z_d K_d[v]\le E_d[v]$ now yields
+\begin{equation}
+ \sqrt\lambda\ \ge\
+ \frac{\sqrt{z_d}}{\sqrt M(1+\sqrt{J\tau})+\sqrt{Bz_d}} .
+ \label{eq:lens-lower}
+\end{equation}
+For an upper estimate, take the linearly interpolated lowest
+discrete eigenvector with $v_0=1$. The chain solution of
+Appendix~\ref{app:target-positive-chain} obeys $0\le v_n\le1$.
+Thus $D\le E_d=z_d K_d$ and $\int |f|^2 ds\le N$.
+Bounding the angular floor separately gives
+\begin{equation}
+ \sqrt\lambda\ \le\
+ \frac{\sqrt{z_d}(1+\sqrt{J\tau})+\sqrt{JN\tau}}
+ {1-\sqrt{\tau}} .
+ \label{eq:lens-upper}
+\end{equation}
+Here we divided both norms by $\sqrt{K_d}\ge1$ and used
+$D/K_d\le z_d\le1$.
+
+The codimension-one subspace $f(0)=0$ has $K\le BD$.
+The min--max principle therefore puts every higher radial eigenvalue
+above or at $1/B$ for every $J$. For $K[f]=1$ the reverse triangle
+inequality gives $\big|\sqrt M |f(0)|-1\big|\le\sqrt{BD}$.
+At $J=0$ the constant zero mode has exactly $|f(0)|^2=1/M$.
+For $\varepsilon=N^{-3}$, $\tau=N^{-6}$ and $N\ge2$,
+Eqs.~\eqref{eq:lens-lower} and \eqref{eq:lens-upper} and the discrete
+bound \eqref{eq:toy-chain-pole} give
+\begin{equation}
+ \lambda(J)\longrightarrow x_+(J),\qquad
+ |f_J(0)|^2\longrightarrow1,\qquad
+ \lambda_{\rm radial,2}\longrightarrow\infty .
+ \label{eq:lens-limit}
+\end{equation}
+The first two limits are uniform on bounded sets of $J$. For any
+finite smooth member $\lambda(J)\ge J\min(Q_s/W_s)$, precluding
+uniform convergence on the entire unbounded angular spectrum.
+The lowest eigenvalue increases strictly with $J$ by the same
+positive lower slope. For sufficiently large $N$ the radial gap
+then proves the ordering of the first charged and massive neutral
+poles selected in Eq.~\eqref{eq:lens-harmonics}. No charged mass was
+used in selecting their ratio.
+
+\subsection{A current test and an additional pole}
+
+The angular product has a finite expansion. With real positive
+radial ground states and the phases of Eq.~\eqref{eq:lens-harmonics},
+\begin{equation}
+ |H|^2=1+Y/\sqrt3,\qquad
+ YH=H/\sqrt3+\sqrt{2/3}\,H_3.
+ \label{eq:lens-product}
+\end{equation}
+These identities also control the canonically normalized cubic and
+quartic vertices in the limit. To see this, take fixed $J>0$.
+On each interior bump,
+$|f_J(n)|\le\sqrt{\lambda/J}+\sqrt{\tau D}$ by the angular term.
+Between samples add at most $\sqrt D$. Thus the profiles are uniformly
+bounded, the total kinetic weight outside the left bump is at most
+$N(\varepsilon+\tau)$ and $f_J$ tends uniformly to one on that bump.
+All radial products of any fixed set of these modes therefore have
+unit limiting integral against $W_s$. The photon is constant for all
+$N$, with charge $e=1/\sqrt{\mathcal C M}$.
+
+Use the Yang--Mills vertex conventions in which the four-vector
+coefficient multiplies the usual group and Lorentz tensor. Denote the
+next charged harmonic by $W'$. Orthogonality gives
+$g_{\gamma W_i W_j}=e\delta_{ij}$ exactly, including radial modes.
+The other tree limits are
+\begin{align}
+ \frac{M_W^2}{M_Z^2}&\to C_*,&
+ \frac{M_{W'}^2}{M_Z^2}&\to \frac{x_+(15/4)}{x_+(2)},\nonumber\\
+ \frac{g_{WWZ}}{e}&\to \frac{1}{\sqrt3},&
+ \frac{g_{W'WZ}}{e}&\to\sqrt{2/3},\nonumber\\
+ \frac{g_{WWWW}}{e^2}&\to\tfrac43,&
+ \frac{g_{WWZZ}}{e^2}&\to1 .
+ \label{eq:lens-vertices}
+\end{align}
+Thus the cubic harmonic carries two thirds of the squared vector
+overlap in $WZ$ exchange. It lies below the on-shell $WZ$ threshold.
+Its direct transition to $W\gamma$ vanishes by orthogonality.
+The identities fix the vector overlaps. A complete longitudinal
+scattering calculation also involves internal scalar modes.
+
+The one-doublet electroweak tree current in
+Sec.~\ref{sec:ew-embedding} would give
+$|g_{WWZ}/e|=\sqrt{C_*/(1-C_*)}$, by inserting the neutral rotation
+in the gauge cubic. The lens value differs already at tree level.
+A change of the common trace coefficient cancels out of these ratios.
+The charged and neutral names above describe the model's spectrum.
+Further dynamics and a matter representation are required to obtain
+the measured weak currents.
+
+\subsection{Neutral spectral weight at finite radius}
+
+Keep the round angular metric, the holonomy and free ends. Allow
+arbitrary positive smooth radial weights on a finite interval.
+Write $\langle u\rangle=M^{-1}\int W_s u\,ds$ and
+$\mathcal E_J=E_J/M$. In this subsection rescale the $J=3/4,2$
+ground profiles $f,h_Z$ to $\langle f^2\rangle=\langle h_Z^2\rangle=1$.
+The photon profile is then one. Denote the two dimensionless squared
+masses by $\lambda_W,\lambda_Z$ and put
+\begin{equation}
+ c=\lambda_W/\lambda_Z,\quad R=\langle f^4\rangle,\quad
+ r=|g_{WWZ}/e| .
+\end{equation}
+Here $Z$ is the $J=2$ ground state even if a radial mode lies below it.
+Comparison of the forms gives $3/8\le c<1$. The angular integrals in
+Eq.~\eqref{eq:lens-product} and Cauchy--Schwarz give
+\begin{equation}
+ r^2=\tfrac13\langle f^2h_Z\rangle^2\le R/3,\qquad
+ \frac{g_{WWWW}}{e^2}=\frac{4R}{3}\ge 4r^2 .
+ \label{eq:lens-four}
+\end{equation}
+The one-doublet tree vertices require $r^2=c/(1-c)$ and
+$g_{WWWW}/e^2=1+r^2$. Together these would imply $c\le1/4$.
+Thus changing the radial metric alone cannot reproduce both canonical
+vertices. This comparison concerns the coefficients before additional
+particles are integrated out.
+
+Imposing just the cubic predicts where some of the remaining vector
+strength must occur. Let $u_n$ be a real orthonormal radial basis at
+$J=0$, with $u_0=1$, eigenvalues $\nu_n$ and
+$a_n=\langle f^2u_n\rangle=g_{WWu_n}/e$. Define
+$U=M^{-1}\int Q_s f^4ds>0$. Testing the charged radial equation
+against $f^3$ gives
+\begin{equation}
+ \frac{3}{M}\int f^2(f')^2ds+\tfrac34 U=\lambda_W R .
+\end{equation}
+The spectral theorem now gives two moments,
+\begin{align}
+ \sum_{n>0}a_n^2 &= R-1,\nonumber\\
+ \sum_{n>0}\nu_n a_n^2
+ &=\mathcal E_0[f^2]=\tfrac43\lambda_W R-U .
+ \label{eq:lens-radial-moments}
+\end{align}
+For $R>1$ let $\nu_*$ be the least positive $\nu_n$ with $a_n\ne0$.
+Also $\mathcal E_2[f^2]=\tfrac43\lambda_W R+U\ge\lambda_Z R$.
+When $r^2=c/(1-c)$, Eq.~\eqref{eq:lens-four} gives
+$R\ge3c/(1-c)>1$. Bounding $\nu_*$ by the weighted mean and
+using both inequalities on $U$ yields
+\begin{equation}
+ \frac{\nu_*}{\lambda_Z}<\frac{4c^2}{4c-1},\qquad
+ \frac{\nu_*}{\lambda_Z}\le\frac{(8c-3)c}{4c-1}.
+ \label{eq:lens-radial-bound}
+\end{equation}
+At $c=C_*$ the first bound is tighter. If $Z$ is the first massive
+neutral vector, the additional vector has mass between $M_Z$ and
+$2C_*M_Z/\sqrt{4C_*-1}$, within about seven percent of $M_Z$.
+Even without a coupling to fermions, its sector contributes to the
+neutral vector exchange between two $WW$ currents. After removing the
+photon, the static spectral coefficient in units $e^2/\mu^2$ obeys
+\begin{equation}
+ \sum_{n>0}\frac{a_n^2}{\nu_n}
+ \ \ge\ \frac{(R-1)^2}{\mathcal E_0[f^2]}
+ \ >\ \frac{3(R-1)^2}{4\lambda_W R}
+\end{equation}
+by Cauchy--Schwarz. This is a coefficient of the $J=0$ vector
+propagator. A scattering observable also requires the other angular
+channels, the contact term and the scalar exchanges.
+
+\subsection{Surviving states and the regime of validity}
+
+The radial gap leaves an infinite sequence of charged harmonics.
+For each $n\ge0$, trace removal from $z_1|z_1|^{2n}$ on the covering
+space gives a nonzero harmonic of degree $2n+1$ and weight one.
+Indeed the polynomial is not divisible by $|z_1|^2+|z_2|^2$.
+Every corresponding vector has the same diagonal electromagnetic
+coupling. At any fixed $\sqrt{s_{\rm cm}}>2\mu$, the number of open
+pair channels grows without bound in the formal limit. This follows
+by first keeping an arbitrary finite subset and then using
+Eq.~\eqref{eq:lens-limit}.
+
+There is also a perturbative test of this counting. In the gauge
+theory on the prescribed background, consider forward pair production
+by two photons, both linearly polarized along one transverse axis,
+with both outgoing vectors polarized along the other axis. All momenta
+are longitudinal. The exchange diagrams vanish at this angle because
+each cubic has orthogonal transverse polarizations and no transverse
+momentum. The contact vertex is nonzero and diagonal, of magnitude
+$2e^2$. Internal scalar exchange has the same orthogonal contraction.
+The amplitude stays nonzero on an angular neighbourhood uniform for
+masses in a compact interval around $\mu$ below threshold energy
+$\sqrt{s_{\rm cm}}/2$. Consequently the formal inclusive Born rate
+at fixed nonzero $e$ cannot have a finite tower limit. This argument
+assumes a tree particle interpretation throughout that energy range.
+A cutoff, new dynamics or a different limiting coupling is required
+for a controlled interacting theory.
+
+The geometry also has a cost. On a floor region $W_s=Q_s=\tau$,
+$a=b=\tau^{1/8}$ and the angular sectional curvature in units of
+$\mu^2$ is $1/(4b^2)$. In the left cell $W_s=b^4\sqrt{Q_s}$, so
+\begin{equation}
+ 1\le\int_0^\tau W_s ds
+ \le\sup_{[0,\tau]} b^4
+        \left(\tau\int_0^\tau Q_s ds\right)^{1/2}.
+\end{equation}
+The boundary radius grows in this normalization. The construction
+uses a singular sequence of smooth backgrounds. The Einstein equations,
+stabilization, the cutoff and quantum pole matching are open.
+
+At fixed shape a common variation of $\mu$ scales both masses and
+all the surviving higher levels together. Keeping the dimensionless
+gauge coupling fixed also requires holding $g_8^2\mu^4$ fixed.
+The holonomy stays discrete. This scaling supplies no dynamical
+electroweak restoration mechanism. The negative root describes the
+growing transfer solution of the chain and has no particle pole
+in this positive vector action.
+
+
+\subsection{A scalar test when the metric varies}
+
+The prescribed functions in Eq.~\eqref{eq:lens-inverse} also illustrate
+a qualification of the fixed-metric scalar construction in
+Appendix~\ref{app:finite-pole-test}. Pull all fields back to a
+common coordinate domain before differentiating in a scalar direction
+$\varphi$. Let $A$ be the physical mass form, now including its
+dimensional scale, and $K$ the kinetic form. Write $Au_i=m_i^2 K u_i$
+with $u_i^\dagger K u_j=\delta_{ij}$. At a simple eigenvalue
+$\lambda=m_i^2$, put $P=A'-\lambda K'$. Differentiation gives
+\begin{align}
+ \lambda' &=u_i^\dagger P u_i,\nonumber\\
+ \lambda''&=u_i^\dagger(A''-\lambda K''-2\lambda'K')u_i
+ \nonumber\\[-2pt]
+ &\quad +2\sum_{j\ne i}
+  \frac{|u_j^\dagger P u_i|^2}{\lambda-m_j^2} .
+ \label{eq:moving-metric}
+\end{align}
+The off-diagonal terms follow by projecting the differentiated
+eigenvalue equation onto $u_j$. The diagonal term uses
+$2\operatorname{Re}(u_i^\dagger K u_i')=-u_i^\dagger K'u_i$.
+The first derivative is a soft scalar response. A scalar with nonzero
+momentum also probes the derivative couplings of the kinetic term.
+Stability in a fixed scalar orbit tests only part of the Hessian.
+For dynamical metric coordinates the additional test is positivity
+of their own Hessian and of its Schur complement in the full
+scalar potential, with the gauge orbit removed.

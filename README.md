@@ -2,6 +2,32 @@
 
 This repository develops the DeVries String manuscript. Start with the [main PDF](manuscript/main.pdf), [open questions](OPEN_ISSUES.md) and [family index](family/README.md). The [GPT-6 model assignments](AGENTS.md#agent-models) cover analytical calculations, source audits, manuscript expansion, LaTeX compilation, independent referees, conceptual review and editing.
 
+## Which vector gets which mass?
+
+[Appendix E](manuscript/sections/F_lens_poles.tex) gives a geometric
+example. A flat gauge connection on a lens space leaves a photon and
+selects the first charged and first massive neutral harmonics at
+$J=3/4$ and $2$. One Yang–Mills trace on a prescribed family of
+warped intervals gives $W^2/Z^2\to x_+(3/4)/x_+(2)$ without using a
+measured W mass. The limit is singular.
+
+The same profiles fix $|g_{WWZ}|/e\to1/\sqrt3$. The next charged
+harmonic carries two thirds of the squared vector overlap in the
+$WZ$ channel. The first coupling disagrees with the one-doublet
+electroweak tree current. At finite radius, matching the one-doublet
+cubic at $C_*=x_+(3/4)/x_+(2)$ requires another neutral vector coupled
+to WW within about 7% of the Z mass if Z is the lightest massive
+neutral vector. The radial metric alone cannot match both canonical
+vertices before the extra modes are integrated out.
+[Issue 24](https://github.com/arivero/physres5/issues/24)
+asks for a stabilized background that predicts both masses and currents.
+
+Two independent tests use different geometries. On the [flag manifold](family/kkorchestra/out/D6_FERMION_BRIDGE.md#three-equal-equivariant-contributions-from-a-root-orbit)
+three line bundles give three colour singlets, with the weak action
+still to be supplied. A [flat interval](notes/electroweak_chain_literature.md#pole-shift-and-interference-zero)
+predicts a zero of the tree annihilation amplitude at half the first
+compactification mass when quarks and leptons share a boundary.
+
 ## Spin and the two negative branches
 
 [Appendix D](manuscript/sections/E_signed_currents.tex) of the [manuscript](manuscript/main.pdf) derives the doublet and adjoint blocks of one signed functional. An exchange between two normalized singlets gives $\kappa\le 3/8$, with equality for complete exchange. The choice of exchange and the identification with the weak currents remain hypotheses. The [dated tests](notes/signed-branch-tests-2026-12-31.md) compare the sum $F^2+m_H^2$ independently of $\kappa$ and distinguish the measured W from the charged pole derived from the positive roots.

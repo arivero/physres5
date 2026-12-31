@@ -1,26 +1,25 @@
 # N6 — The hypercharge locus and the matter spectrum under Option B
 
-Date: 2026-06-11.
+Original calculation of 11 June 2026, extended on 1 January 2027.
 
 For colour on the base, the scalar-function and Dirac tests below
 identify five matter representations. The [internal tensor analysis](#internal-tensors-and-twists)
 adds possible Higgs and charged-lepton representations at specified twists.
-The joint bundle and light-mode problem is [#11](https://github.com/arivero/physres5/issues/11).
+The joint bundle and light-mode problem is treated in the [common representation test](#a-common-representation-test-on-two-links).
 
-Conventions in [the summary](../SUMMARY.md); Y := m/6 where m is the line-twist charge (normalization
-forced by the L slot, §4). Inputs: N2 (parity law, lift = flux), T4 tables,
-R5(b) (Dolan–Nash flux reading). Independent verification: two GPT-5.5
-collaborator runs (checks A and B; prompts neutral, no repo access), both
-reproducing every claim below by hand; their derivations are incorporated
-where they were cleaner than mine.
+Use the [summary conventions](../SUMMARY.md). The lepton assignment
+normalizes the line character to $Y=m/6$. The table determines
+representations. See [the current test](#which-current-acts) for the
+additional coupling required to interpret the character as charge.
+Checks A and B below refer to the June calculation.
 
 ## 1. The mode dictionary (rule used throughout)
 
 Expansion block.
 - Domain: 4D KK modes of a field on X = SU(3)/U(1)_{1,1} valued in the
   homogeneous bundle with isotropy module W, twisted by the charge-m line
-  O(m). By Frobenius reciprocity/Peter–Weyl, modes are labelled by an
-  SU(3)-irrep λ (the 4D colour rep under Option B) together with one
+  $L_m$ on X. By Frobenius reciprocity, modes are labelled by an
+  SU(3)-irrep λ (dual to the 4D colour rep under Option B) together with one
   SU(2)-multiplet inside V_λ ⊗ W obeying the charge-balance condition
   q8(V_λ-weight) + q8(W-component) + m = 0.
 - The fibre (weak) isospin I_w of the mode is the combined SU(2) spin of
@@ -30,24 +29,18 @@ Expansion block.
   Spinor module: Δ₇ = 2_{+3} ⊕ 2_{−3} ⊕ 3_0 ⊕ 1_0 (hand derivation in
   check A via so(7) half-spin weights ½(±e₁±e₂±e₃), e₁ ↦ (2I₃,q8) = (2,0),
   e₂ ↦ (1,3), e₃ ↦ (1,−3); same result as the Λ•C²-twist route).
-- Spin-content selection (elementary Clebsch–Gordan): I_w = 1/2 arises only
+- For the singlet and fundamental colour representations coupled to
+  $\Delta_7$, Clebsch–Gordan gives $I_w=1/2$ only
   from 2⊗3, 2⊗1, 1⊗2; I_w = 0 only from 2⊗2, 1⊗1.
 - Status: derived (rule cited from T4/standard coset harmonics; all
   applications below are hand computations on this data).
 
-## 2. Theorem 1 — no ELEMENTARY-SCALAR Higgs doublet: colour-singlet weak-doublet scalar FIELDS do not exist
+## 2. Theorem 1 — colour singlets in the scalar function bundle
 
-Expansion block.
-- Scope (sharpened after adversarial review, 2026-06-11): this theorem
-  covers 4D scalars descending from scalar fields on X (isotropy module
-  W = 1_0), with arbitrary line twists. It does NOT cover scalars from
-  internal tensor components (e.g. W = m_3, the connection/metric
-  components): a twisted m_3-valued scalar at λ = 1, m = ∓3 carries
-  exactly Higgs quantum numbers (1, I_w = 1/2, Y = ±1/2). So the precise
-  statement is: **the Higgs cannot be an elementary scalar harmonic; if it
-  exists on this carrier it is a connection-component (CSDR-type) or
-  composite object** — which is the same dichotomy the prior repo's
-  Electroweak CSDR notes develop.
+Take a scalar field on $X$ with isotropy module $W=1_0$ and allow any
+line twist. The result applies to this bundle. An internal tensor
+component has a different isotropy module.
+
 - Proof for W = 1_0: colour singlet means λ = 1 = 1_0, so V_λ ⊗ W = 1_0:
   the only available multiplet has I_w = 0 and q8 = 0, forcing m = 0.
   A doublet (I_w = 1/2) never occurs, for any integer twist m. ∎
@@ -57,16 +50,15 @@ Expansion block.
   (λ = 3̄, 2_{−1}, m = +1, Y = +1/6); next the colour-octet doublets at
   |m| = 3 (T4's m_3 candidate 2_{±3} ⊂ 8 — the Option-A Higgs, here a
   coloured object).
-- Consequence: electroweak breaking with unbroken colour has no elementary
-  scalar carrier on X_{1,1} under Option B. Feeds N4 (ρ undefined) and N5
-  (De Vries j = 1/2 condensate slot is coloured).
-- Status: derived; independently confirmed (check B, Q1 — CONFIRM).
+- A colour-preserving Higgs on this link requires a different field
+  module or a composite. The [internal tensors](#internal-tensors-and-twists)
+  supply candidates.
 
-## 3. Theorem 2 — no e_R: colour-singlet fermions are weak-doublets at |Y| = 1/2 or singlets at Y = 0
+## 3. Theorem 2 — weak singlets of the pure Dirac module
 
 Expansion block.
 - Dirac fermions: W = Δ₇ (X_{1,1} is spin, T1; arbitrary extra line twists
-  O(m) allowed). Colour singlet: λ = 1, so V_λ ⊗ W = Δ₇ itself.
+  $L_m$ allowed). Colour singlet: λ = 1, so V_λ ⊗ W = Δ₇ itself.
 - I_w = 0 requires the component 1_0 (the only SU(2)-singlet in Δ₇ — the
   3_0 gives I_w = 1, the 2_{±3} give I_w = 1/2): then q8 = 0 forces m = 0,
   Y = 0. So every colour-singlet weak-singlet fermion has Y = 0 (ν_R-like);
@@ -90,14 +82,11 @@ Expansion block.
 | e_R | (1, 0, −1) | — | **ABSENT** (Theorem 2) |
 | H | (1, 1/2, +1/2) scalar | — | **ABSENT** (Theorem 1) |
 
-Notes. (a) The Y normalization Y = m/6 is forced, not fitted: the L slot
-sits rigidly at m = ∓3 and must carry Y = ∓1/2. Given that, Q_L, u_R, d_R,
-ν_R land on their SM values with no further freedom — a nontrivial
-five-for-five hit on the realized slots. (b) The spectrum is vector-like
-(each slot appears with its conjugate), as the Witten no-go demands (N7);
-"which conjugate is called the particle" is the single global convention
-mentioned in §5. (c) All realizations above were exhibited independently in
-check B with the same (λ, component, m) data.
+The lepton doublet fixes the normalization $Y=m/6$. Under this convention
+the Dirac and scalar-function sectors contain five entries. The table
+uses $\lambda$ for the representation in the charge balance. Its dual
+is the physical colour representation. The conjugate modes are present
+as well. Selecting chiral modes requires additional input.
 
 ## 5. The Z₆ charge correlation — enforced by the geometry
 
@@ -109,7 +98,7 @@ Expansion block.
   odd-odd, 3_0/1_0 even-even); tensor products add both sides mod 2, so
   6Y = m ≡ 2I_w (mod 2).
 - Combined (sign corrected after adversarial review, 2026-06-11; the CRT
-  combination of −t mod 3 and 2I_w mod 2 is +4t+3(2I_w) ≡ **2·t(λ) +
+  combination of −t mod 3 and 2I_w mod 2 is **2·t(λ) +
   3·(2I_w) (mod 6)**): one congruence fixing Y mod 1 from colour triality
   and weak doublet-parity. Every row of §4's slot table satisfies it
   (Q_L: λ=3̄, t=2, 2I_w=1: 4+3 ≡ 1 ≡ 6Y ✓; u_R: 4+0 ≡ 4 ✓; d_R: 4+3·0,
@@ -138,7 +127,7 @@ Expansion block.
   form one colour triplet or its conjugate when the base group is gauged.
   The index counts components. A family count needs the decomposition
   into colour representations and a chiral four-dimensional spectrum.
-  See [#16](https://github.com/arivero/physres5/issues/16).
+  See the [flag index and multiplicities](../../kkorchestra/out/D6_FERMION_BRIDGE.md#fermions-and-the-colour-index).
 
 ## 7. Loopholes and repair paths (named, bounded)
 
@@ -157,48 +146,15 @@ Expansion block.
    quantify over all integer m and use only the I_w-selection rule, which is
    λ-independent for λ = 1.
 
-## 8. Counterargument pass
+## 8. Physical scope
 
-1. *"The five-for-five slot success is numerology — Y = m/6 was reverse
-   engineered."* One normalization constant fitted to one slot (L) and four
-   further slots then land correctly with zero freedom, while the same
-   structure refuses two slots that the SM does contain. A fit would have no
-   reason to fail selectively on e_R and H. The pattern (successes and
-   failures from one congruence + one selection rule) is structure, not fit.
-2. *"Without a dynamical Y boson (N2), why do these Y labels matter?"* They
-   are the charge lattice of the background U(1); they decide whether the
-   OPTION-B spectrum could even match SM quantum numbers if the dynamics
-   were repaired (M^{p,q,r}-type carrier or otherwise). The answer — yes for
-   five slots, never for e_R and H on this carrier — is exactly what the
-   ledger needs for the "hypercharge locus" row.
-3. *"T4's tables already contained all this."* T4 computed the tables under
-   Option A and never asked the colour-singlet questions; Theorems 1–2 and
-   the Z₆ law are new consequences extracted for Option B. The tables are
-   inputs, not the result.
-4. *"Maybe e_R hides in a higher SU(3) rep that is colour-neutral in the
-   infrared (confinement)."* A coloured λ confines into hadrons; an
-   electron cannot be a hadron of unbroken SU(3)_c (it is colour-blind to
-   arbitrary precision). Rejected.
-
-## 9. Kill criteria
-
-- Exhibiting a colour-singlet I_w = 1/2 scalar mode or a colour-singlet
-  I_w = 0, Y ≠ 0 Dirac mode on X_{1,1} (would contradict Theorems 1–2;
-  both quantified proofs are four lines and checkable by eye).
-- A demonstration that the parity law or Δ₇ decomposition fails (both now
-  verified by three independent routes: T4's two table-level computations
-  and check A's structural/weight derivations).
-
-## Verification
-
-- Collaborator check B (GPT-5.5, codex exec, neutral prompt): Q1 scalar
-  exclusion CONFIRM; Q2 slot table — identical realizations, e_R absent
-  with the same selection-rule proof; Q3 Z₆ law in equivalent form. No
-  refutations. Discrepancies: none; the collaborator's I_w-selection
-  phrasing ("I_w = 0 forces the 1_0 component") was adopted in §3 as the
-  cleaner argument.
-- Internal: §4 slots satisfy §5's congruence (all rows checked by hand);
-  §6 index values against the source quotation and R5's recomputations.
+The charge congruence selects residues modulo six. At fixed colour,
+weak spin and twist, the multiplicity space determines whether the
+field is actually present. The two missing entries of §4 occur in
+different tensor modules below. A colour representation that confines
+in four dimensions cannot replace a colour-singlet elementary lepton.
+The mode masses, projections and four-dimensional couplings must
+be derived before the table can describe a generation.
 
 ## Sources
 
@@ -255,3 +211,33 @@ vector-spinors of gravity plus flux. The presence of these representations
 leaves the gauge projection, masses, chirality and survival of the triplet,
 isospin-three-halves states and neutral quintet undetermined. A physical
 construction must impose the same twisting rule on every field.
+
+## A common representation test on two links
+
+Use the same two choices on both links. First allow ordinary bulk fields with their natural geometric lifts. Then allow a homogeneous bundle twisted by any integer power $L^m$ of a primitive line and ask which representations would be present **if** the four-dimensional charge were $m/6$. The second choice specifies possible field content. A dynamical charge requires an independent coupling.
+
+For $X=SU(3)/U(1)_{1,1}$ fix $L_m$ to have isotropy character $z^m$ with $h=\mathrm{diag}(z,z,z^{-2})$. The exact homotopy sequence identifies the character of weight one with a primitive first Chern class, up to orientation. The tautological base line at the reference point is spanned by the third coordinate of weight $-2$. Therefore $\pi^*\mathcal O(1)=L_2$ with this convention. The odd $L_m$ live on the link and restrict to the nontrivial torsion class on $\mathbb{RP}^3$. The image of the base has index two. In particular an arbitrary odd twist cannot simply be pulled back from a base line.
+
+For $M=M^{1,1,1}$ write $P=\mathbb P(A)\times\mathbb P(V)$, $A=\bar{\mathbf3}$, $V=\mathbf2$, and use the [unit canonical circle](../../../notes/weak-divisor.md#2-one-family-of-spaces). Its primitive classes satisfy $(a,b)\sim(a+3,b+2)$. With the orientation opposite to $u$ in the linked note, $m=3b-2a$ for $\pi^*\mathcal O(a,b)$. This comparison uses $m$ only as the twist. The geometric circle momentum and the electromagnetic combination $Y=R_0+C/6$ in the wrapped model are separate.
+
+The group acting on $X$ contains the left colour action and the lifted right weak rotations. For a representation $V_\lambda$ use $V_\lambda^*\otimes\mathrm{Hom}_{U(1)}(V_\lambda^*,W\otimes L_m)$, whose multiplicity space is the charge-zero subspace in $V_\lambda\otimes W\otimes L_m$ in the convention of §1. The combined weak generators act on both factors. In particular a scalar function with trivial colour has $q=0,I=0$. On $M$, pull the horizontal spin$^c$ module $\Lambda^{*,0}T^*P$ to the canonical circle. The tautological volume trivializes the pulled-back determinant. Together with the oriented vertical line this gives the spin module under the semisimple action. The link is simply connected, so there is no further choice of spin structure. A lift of the circle itself requires the determinant half-weight. Changing $(a,b)$ by $(3,2)$ changes the Fourier trivialization.
+
+For the M column use the summands $1$, $F=\Omega^1_{\mathbb P(V)}=\mathcal O(0,-2)$ and $G=\Omega^2_{\mathbb P(A)}=\mathcal O(-3,0)$ of that spinor bundle. Tensor by $\mathcal O(a,b)$ before taking holomorphic sections of the indicated effective bidegree. The scalar uses the trivial summand of the scalar bundle. For example $H^0(\mathcal O(1,1))=A^*\otimes V^*$ supplies $(\mathbf3,\mathbf2)$. The table exhibits subrepresentations. It does not impose a Dirac equation or identify a massless mode.
+
+| Channel | m | X, from the charge balance in §4 and the tensor decomposition | M, $(a,b)$ and summand | Effective degree on P |
+|---|---:|---|---|---|
+| $Q_L$ | 1 | $\bar3$ weight −1 times $1_0$ | $(1,1),1$ | $(1,1)$ |
+| $u_R$ | 4 | $\bar3$ weight −1 times $2_{-3}$, singlet | $(1,2),F$ | $(1,0)$ |
+| $d_R$ | −2 | $\bar3$ weight 2 times $1_0$ | $(1,0),1$ | $(1,0)$ |
+| $L_L$ | −3 | $2_{+3}$ in the spinor | $(3,1),G$ | $(0,1)$ |
+| $e_R$ | −6 | $1_{+6}$ in the vector-spinor | $(3,0),G$ | $(0,0)$ |
+| $\nu_R$ | 0 | $1_0$ | $(0,0),1$ | $(0,0)$ |
+| $H$ | 3 | $2_{-3}$ in the metric or three-form | $(0,1)$, scalar | $(0,1)$ |
+
+The X column uses the dual colour convention of §4, with physical $V_\lambda^*=\mathbf3$ when $V_\lambda=\bar{\mathbf3}$. The two columns thus have the same physical colour orientation. In the untwisted comparison $m=0$ gives no nonzero **twist** charges. X has rank-three isometry and the quotiented right circle has zero Killing field. M also has the geometric R circle. Its ordinary scalar functions in circle sector $q$ have bidegree differences $(3q,2q)$, so weak spins are integral there. In the twisted comparison the line $(0,1)$ contains the colourless weak doublet and $(1,0)$ a colour triplet weak singlet. The untwisted absence statement cannot be applied to either.
+
+### Which current acts?
+
+An internal connection on $L_m$ is part of the wave equation on the compact space. A four-dimensional gauge field $A_B$ would also require a term $-i\,m A_{B,\mu}$ in the spacetime derivative in primitive charge units. For a Betti fluctuation $C_3=A_B\wedge\omega_2+\cdots$ a gauge transformation adds $d(\lambda\omega_2)$ and leaves pointlike metric harmonics invariant. A wrapped membrane instead has the world-line coupling $\big(\int_\Sigma\omega_2\big)\int A_B$ from its three-form action. The dual electric frame uses wrapped five-branes. Thus an extra charged sector can see this vector. Identifying its charge with $m$ requires a microscopic state map, with masses, chirality and flux quantization still to be determined. On M the known wrapped weak orbit at flux $N$ has spin $N/2$. Only the formal $N=1$ member is a doublet. The table cannot substitute for that calculation.
+
+A tensor doublet on X does admit the signed algebra. On a chosen normalized copy $U$ its lifted generators obey $T_a=\sigma_a/2$ in a unitary basis. The map $D:U\to U\otimes\mathbf3$, $Du=(T_a u)_a$, has $D^\dagger D=3/4$. The difference $\|q\|^2-\|q-D^\dagger p\|^2$ on $U\oplus\mathrm{im}\,D$ gives the proposed block. The adjoint gives 2 with the same metric. A choice among repeated copies, an additional image amplitude, a common normalization and the map to pole currents are physical inputs. Gauge invariance forbids identifying inequivalent charged fields by an arbitrary linear map. The ordered sector minima obtained with [a different holonomy](../../../manuscript/sections/F_lens_poles.tex) illustrate one way of selecting the order. The inverted assignment would give $Z^2/W^2$ in place of the required ratio.

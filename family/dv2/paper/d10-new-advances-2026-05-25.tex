@@ -830,9 +830,15 @@ The local O8 contribution is
 \begin{equation}
   Q_{O8}=-16-\frac12h_Q^2.
 \end{equation}
-Spin-c integrality requires \(N_8\in16\mathbb Z\).  In a two-endpoint type I'
-bookkeeping with total stack \(N_{8,L}+N_{8,R}=32\), the total eight-charge
-cancels, but the induced lower vector is
+% Status: rational charge calculation. The orientifold lift remains open.
+An integral degree-four WZ component for each individual stack
+would require \(N_8\in16\mathbb Z\). This is an extra restriction.
+The spin-c index on the plane with the half-integral flux of
+Ref.~\cite{FreedWitten1999Anomalies} uses \(\widehat A\), giving
+\((M^2-1)/8\) for \(M=2m+13\), integral for every odd \(M\).
+The WZ term uses \(\sqrt{\widehat A}\). In the doubled convention
+with \(N_{8,L}+N_{8,R}=32\) and a common flux before image
+projection, the eight-charge cancels and the induced lower vector is
 \begin{equation}
   Q_{\rm lower}^{\rm total}
   =
@@ -840,7 +846,7 @@ cancels, but the induced lower vector is
   \left[2(2(2m+13)^2-1)-1\right]h_Q^2.
   \label{eq:qlower}
 \end{equation}
-For the minimal spin-c lift,
+For the reference lift,
 \begin{equation}
   m=0:\qquad Q_{\rm lower}^{\rm total}=208h_Q+673h_Q^2.
   \label{eq:qlower0}
@@ -867,7 +873,7 @@ and
   \right].
   \label{eq:beta-target}
 \end{equation}
-For an unequal endpoint stack this is
+For a single occupied endpoint of rank 32 this is
 \begin{equation}
   Q_{\rm new}=-16M h_Q-(4M^2-3)h_Q^2 ,
   \qquad M\in2\mathbb Z+1.
@@ -884,9 +890,16 @@ The minimal balanced choice \(M_L=\pm1\) therefore needs
   \label{eq:min-source-target}
 \end{equation}
 
-This obstruction is not removed by changing the two endpoint spin-c lifts
-inside the present type I' data.  Write \(M_i=2m_i+13\).  Unequal stack
-distributions leave
+Allow one odd flux \(M_i\) for each of the 32 individual D8 units.
+The net degree-four coefficient then has a useful index expression,
+\begin{equation}
+ Q_4/h_Q^2=\tfrac18\sum_i M_i^2-3
+ =1+\sum_i (M_i^2-1)/8\ge1 .
+\end{equation}
+Equality requires all fluxes to have magnitude one. This statement
+is independent of the stack partition. In the restricted two-stack
+calculation below, both fluxes are central and ranks are multiples
+of sixteen. Unequal stack distributions in that class leave
 \begin{equation}
   Q_6=16M_i h_Q,
 \end{equation}
@@ -994,11 +1007,15 @@ routes fail under the stated assumptions.
 \end{proof}
 
 % Status: scope of the source test, conditional on the stack lattice.
-The stack lattice is an extra assumption. With unrestricted multiplicities
-the two rational charges alone allow \(20\) copies with \(M=1\) and
-\(12\) with \(M=-1\), giving \((Q_6,Q_4)=(4,1)\) in the displayed
-basis. One product package cancels these classes. The image constraints
-and the consistency of this assignment remain open.
+One product package requires \(Q_4/h_Q^2=1\), so the fluxes have
+magnitude one. The condition \(Q_6/h_Q=4\) then fixes exactly
+\(20\) copies of \(+1\) and \(12\) of \(-1\) before projection.
+For a transverse O8 reflection acting trivially on the plane
+\cite{BrandhuberOz1999}, a bundle paired with its dual at the same
+endpoint \cite{GaoHori2010} has opposite fluxes
+and zero odd charge. The unprojected split fails that image test.
+The two involutions for a combined orientifold, their RR projections
+and the equivariant charge lattice require separate specification.
 
 \paragraph{Scope and observables.}
 The following statement concerns the carrier \(M_4\times\CP^2\times\CP^1\),
@@ -1096,6 +1113,18 @@ The compatibility framework is the collection of \eqref{eq:d10},
 \end{proof}
 
 \begin{thebibliography}{9}
+
+\bibitem{FreedWitten1999Anomalies}
+D.~S.~Freed and E.~Witten, Asian J. Math. \textbf{3}, 819 (1999),
+arXiv:hep-th/9907189, pp.~8--9.
+
+\bibitem{BrandhuberOz1999}
+A.~Brandhuber and Y.~Oz, Phys. Lett. B \textbf{460}, 307 (1999),
+arXiv:hep-th/9905148, Sec.~2.
+
+\bibitem{GaoHori2010}
+D.~Gao and K.~Hori, On the Structure of the Chan--Paton Factors
+for D-Branes in Type II Orientifolds, arXiv:1004.3972, Sec.~3.
 
 \bibitem{Witten1995}
 E. Witten,

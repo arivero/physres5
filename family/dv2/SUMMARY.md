@@ -232,3 +232,24 @@ use those hypotheses throughout.
 
 - **The open positivity loopholes:** a composite or magnetic-dual W, and a
   Proca/non-gauge vector. dvFable queues these as candidate (e).
+
+## Three tests on a proposed image field
+
+For a Wilson expansion $T_aT_b=\{T_a,T_b\}/2+[T_a,T_b]/2$. The antisymmetric part vanishes against a symmetric mass perturbation and contraction of the symmetric part gives $J$. A connected exchange of the retained image field already contributes this group factor. An independent one-particle-irreducible contact must be obtained after subtracting that exchange. Counting the connected insertion twice would fix a coefficient artificially.
+
+At $j=0$ the map $A_0=0$ has zero image. A separate constant Hom mode must decouple from the photon or be multiplied by a vanishing factor such as $J_0$. For $j>0$, $A_j^\dagger A_j=J\,1$ is invertible. Hence the complement of the image in $V_j\otimes\mathbb C^3$ has dimension $2\dim V_j$. Without a projection or a separate stiffness this many zero modes survive in the image-only mass term. A model must also bound the open-string oscillators, normal brane displacement and KK tower in the same units. The [smooth lens model](../../manuscript/sections/F_lens_poles.tex) separates these questions by deriving a radial gap and retaining an angular tower.
+
+## Flux and endpoint images
+
+[Issue 14](https://github.com/arivero/physres5/issues/14) distinguishes three integrality questions. In the doubled convention of the [D10 paper](paper/d10-new-advances-2026-05-25.tex), take vanishing background B, $h$ the plane hyperplane class, and $F/(2\pi)=M h/2$ with odd $M$ as in the [Freed–Witten plane example](https://arxiv.org/pdf/hep-th/9907189#page=8). Since $p_1=3h^2$, the spin$^c$ index is $(M^2-1)/8\in\mathbb Z$ for each allowed $M$. The degree-four coefficient of $e^{Mh/2}\sqrt{\widehat A}$ is instead $(2M^2-1)/16$. Requiring that one component of the Wess–Zumino vector to be integral on each stack imposes an additional lattice assumption. Spin$^c$ quantization alone leaves the rank unrestricted.
+
+For 32 units of D8 charge, allowing an odd flux label $M_i$ per unit, the two lower coefficients in the original ansatz are
+$$
+ Q_6=\tfrac12\sum_i M_i,\qquad
+ Q_4=\tfrac18\sum_i M_i^2-3=1+\sum_i\frac{M_i^2-1}{8}.
+$$
+The last expression gives the complete minimum and its equality cases. One putative $(-4,-1)$ package would require every $M_i=\pm1$ and $\sum M_i=8$, hence exactly twenty positive and twelve negative signs before imposing the image rule. This is a fixed multiplicity calculation in rational cohomology.
+
+For the [type I′ interval](https://arxiv.org/pdf/hep-th/9905148#page=2) with the reflection transverse to each O8, each endpoint is individually fixed. In the ordinary line plus image realization, dualizing the Chan–Paton line reverses its curvature. On the cover $\mathcal F_{\rm img}=-\sigma^*\mathcal F$. If the involution acts trivially on the plane, every pair has opposite $M$ at the **same** boundary. It contributes zero to $Q_6$ and a positive even-in-flux contribution to $Q_4$ before the fixed-plane subtraction. No such collection gives twenty versus twelve. Complex conjugation of the plane would also reverse $h$ but adds two real reflected directions at $\mathbb{RP}^2$. The combined locus then has codimension three. A holomorphic projective involution with a fixed line and point likewise gives codimension three and five components with the transverse reflection.
+
+This establishes the covering-space image test for an ordinary fixed O8 and the extra ingredients needed to combine distinct involutions. A simultaneous quotient has to specify the orientifold group and its product action, surviving RR forms, discrete B-field, equivariant bundles, twisted charges and tadpoles. A rational charge sum written before projection does not define that common system. The physical existence of such a quotient and its allowed ranks remain open.

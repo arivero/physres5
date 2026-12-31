@@ -229,3 +229,13 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 - **Physics identifications.** The identity of the 96.54 GeV slot is open
   (physres5 O18). The scale tie also has two readings: a top Yukawa y_t ≈ 1 in
   physres6 and a Higgs quartic λ_h ≈ 1 in Rivero 2006.
+
+## Common-scale diagnostic
+
+Let the physical scales of the two assigned blocks be $\mu_W,\mu_Z$, keeping their shapes fixed. Using $v^2=2\mu_Z^2|x_-(2)|$ in the tree charged mass equation gives
+$$
+ \frac{W^2}{Z^2}=\frac{\mu_W^2}{\mu_Z^2} C_*,
+ \qquad
+ g^2=\frac{2x_+(3/4)}{|x_-(2)|}\frac{\mu_W^2}{\mu_Z^2}.
+$$
+The scale cancellation requires one normalization across levels. Within a block independent diagonal and mixing normalizations also change the root function. A negative scalar eigenvalue specifies a local instability. The radius at the new minimum depends on the stabilizing terms. For $V=-n\phi^2/2+\lambda\phi^4/4$ at positive $n,\lambda$ this is explicit in $v^2=n/\lambda$.

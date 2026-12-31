@@ -828,6 +828,18 @@ At first order a transverse flux perturbation satisfies $dF_4=0$ and $d[H^{-1}(F
 
 This separates a charge-preserving deformation of an eleven-dimensional solution from a four-dimensional gauge boson mass calculation. In particular a level of a three-dimensional conformal multiplet is not a pole measured by (8).
 
+### Scalar exponents at every circle charge
+
+The scalar calculation can be completed for all Fourier modes of the same asymptotic cone. Use $q\in\mathbb Z$ for momentum around the primitive circle of §2. The horizontal field then lives in a line of bidegree $(3q,2q)$ up to orientation. On a unit Fubini–Study $\mathbb{CP}^d$, lift a charged scalar of degree $n$ to a harmonic polynomial of bidegree $(k+|n|,k)$ on the sphere, interchanging the degrees for the opposite charge. The sphere eigenvalue is $(2k+|n|)(2k+|n|+2d)$. Subtract the Hopf derivative $n^2$ to obtain $4k(k+d+|n|)+2d|n|$. Horizontal and vertical terms of the seven-link now give
+
+$$
+ \lambda=\frac{\Delta_{7,\rm scalar}}4
+ =4q^2+6|q|+\frac43 k(k+2+3|q|)
+         +2\ell(\ell+1+2|q|),\qquad k,\ell\ge0 .
+$$
+
+Indeed the two Fubini–Study factors have inverse metric weights $4/3$ and 2, the primitive vertical contribution is $16q^2$, and the radial exponent in $u$ is half the exponent in proper radius. This gives $p(p+3)=\lambda$. Nonzero $q$ starts at 10. For $q=0$, $(k,\ell)=(0,2)$ gives 12 as in (29). The quadratic for $x=p/m$ is $x^2+3x/m-\lambda/m^2=0$. The fixed convention $m=4$ already fixes the linear coefficient. Even allowing a different positive $m$, equal coefficients in magnitude require $m=\lambda/3$ and $J=9/\lambda$ for $\lambda>0$. Every $3\lambda$ above is integral, whereas $J=2$ would require $\lambda=9/2$. This answers the scalar question in [issue 21](https://github.com/arivero/physres5/issues/21). Tensor operators, radial gauge poles and [the lens construction](../manuscript/sections/F_lens_poles.tex) use different eigenvalue problems.
+
 ## 14. Which inputs disappeared?
 
 The isometry and harmonic terms, the determinant charge and the extremal-state selection fix $g_Y/g$ and $g/g_3$ at the assumed matching point. The overall scale of the kinetic coefficients, a doublet order parameter and the mechanism for removing the additional Abelian vector remain necessary. The latter has a measurable cost in the orthogonal pole or its tower. The reduction in independent **Standard Model coupling ratios** must be distinguished from the number of parameters in the enlarged theory.

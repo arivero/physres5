@@ -61,20 +61,19 @@ N5 pointer to T5 refers to [this calculation](https://github.com/arivero/physres
 zero right Killing field. The elementary function and Dirac tests cover
 specific bundles. [The matter calculation](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
 also contains tensor doublets and a charged singlet of the internal
-vector-spinor. A common rule for twists, the Betti current and the
-light spectrum is still needed ([#11](https://github.com/arivero/physres5/issues/11)).
-The six protected option B notes retain the earlier assumptions.
+vector-spinor. The [two-link test](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#a-common-representation-test-on-two-links)
+uses the same rule for twists on both links. A physical assignment
+requires a charged source for the Betti vector and a light chiral spectrum.
 For the original N0–N12 numbering see the [June note index](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/README.md).
 
 ## Valuable ideas and results
 
-1. **The De Vries assignment requires a colourless electroweak carrier.**
-   Under Option B the untwisted j = 1/2 scalar functions carry colour,
-   so reading it as the W channel breaks colour.
-   *Why:* it fixes which SU(3) the physres5 labels can live in, and supports
-   the colourless count of Appendix E.
-   *Bears on:* A3, D-EW, App-E.
-   `notes/2026-06-11-option-b-devries-assignment.md` (N5)
+1. **A colourless doublet for the algebraic block.** On $X_{1,1}$ a
+   colour-singlet function has $I=0$. A twisted internal tensor supplies
+   a colourless doublet. On a normalized copy its generators give
+   $D^\dagger D=3/4$. The relative coefficient of the signed action,
+   the image amplitude and the physical currents still need a source.
+   See the [block and the Betti charge](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#which-current-acts).
 
 2. **The order of the assignment follows from monotonicity.** x₊(J) increases
    with J and M_W < M_Z. So given the pair {3/4, 2}, the W channel must carry
@@ -107,14 +106,10 @@ For the original N0–N12 numbering see the [June note index](https://github.com
    survives at fixed transverse radius. Only the vertical contribution
    obeys a pure momentum law across the family.
 
-6. **Tensor candidates for the Higgs.** The function-scalar test in the stated sectors gives no Higgs on the examined carriers
-   (X_{1,1}, S⁵×S², M^{111}), by the charge-locking lemma. On X_{1,1} the slot
-   appears in internal tensor components (3-form and metric components).
-   *Why:* the order-parameter channel h_J of a KK route should be a connection
-   or tensor mode. This supports gauge-Higgs, Hosotani and CSDR readings.
-   *Bears on:* D-kernel. N6 §2,
-   `notes/2026-06-11-option-b-m111-carrier-test.md` (N10) §2,
-   [tensor decomposition](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#internal-tensors-and-twists) (N11)
+6. **Tensor candidates for the Higgs.** The mixed metric and three-form
+   sectors on $X_{1,1}$ contain doublets at twists $\pm3$. Their
+   potential and the gauge constraints determine whether any survives.
+   See the [tensor decomposition](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#internal-tensors-and-twists).
 
 7. **Geometry enforces the Standard Model Z₆ charge correlation.** Y = m/6 is
    fixed by the lepton doublet. Every slot then obeys
@@ -125,8 +120,7 @@ For the original N0–N12 numbering see the [June note index](https://github.com
    *Why:* a worked example of a compactification fixing the global quotient
    and the charge lattice.
    *Bears on:* §08, D-branch (α endpoint: charge lattice).
-   `notes/2026-06-11-option-b-hypercharge-locus-and-matter.md` (N6) §4–5,
-   `notes/2026-06-11-option-b-u1y-origin.md` (N2) §3b
+   [Charge balance and parity](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
 
 8. **Weinberg's simple-factor rule.** A coupling ratio is rigid only while
    both generators sit in one simple factor. Across two factors,
@@ -136,14 +130,13 @@ For the original N0–N12 numbering see the [June note index](https://github.com
    *Bears on:* A2, A3, D-kernel.
    [N28](../IDEAS.md#3-closed-routes)
 
-9. **Complementary exclusion among carriers.** The rank-4 carriers gain the
-   hypercharge boson and lose the matter. The p = q sector tested on M^{111} has no SU(2) doublets, and its only massless charged colour/weak singlets are
-   gravitini. S⁵×S² fills 2 of 7 slots. X_{1,1} has rank 3 and fills 5 of 7 in
-   the Dirac sector, or all 7 once gravitino and tensor modes are included
-   (N11).
-   *Why:* it maps the homogeneous-coset landscape that a physres5 KK route
-   would enter.
-   *Bears on:* App-E, D-kernel. N10
+9. **A common rule on two links.** The [table](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#a-common-representation-test-on-two-links)
+   allows the same primitive line twists on $X_{1,1}$ and $M^{1,1,1}$.
+   Both contain all seven representations under that hypothesis. Ordinary
+   untwisted functions on the latter have integral weak spin. The earlier
+   $S^5\times S^2$ calculation used Hopf momentum for hypercharge and
+   supplied only the two fermion doublets in its stated sector. Each
+   charge assignment needs a four-dimensional current of its own.
 
 10. **The didactic paper.** A 14-page self-contained account of the old
     Kaluza–Klein toolbox worked end to end on X_{1,1}: isometries become gauge

@@ -128,7 +128,7 @@ N2, N3, N6, N12 and N14 for the classes tested.
    A vertex can carry $C$ while a flux Laplacian gives $C-q^2$ on the
    sphere (angle controls 0.2968 and 0.3170) or $4C$ on a unit
    three-sphere. Extending this statement to an infinite chain requires
-   [#15](https://github.com/arivero/physres5/issues/15).
+   [a separate calculation](../../manuscript/sections/F_lens_poles.tex). The warped realization of [#15](https://github.com/arivero/physres5/issues/15) produces the light eigenvalue on bounded Casimir sets from one positive trace. The static two-channel obstruction remains valid for the signed matrix.
    The alternatives are a loop or self-consistent pole equation (E1),
    a gravitational mixing term (E2), localized operators (E3), and a
    noncompact group requiring a positive physical kinetic metric (E4).

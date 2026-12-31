@@ -96,7 +96,15 @@ proposes a rank-one shift and a sum of the two negative magnitudes.
    *Bears on:* physres5 §7 (flavour boundary).
 
 8. **SO(32) placement.** SO(32) ⊃ SO(28) × SO(4) ⊃ SO(28) × SU(2)_diag carries triplets in the adjoint 496 and doublets only in the spinor 32 768; the chain accommodates {2, 3} and selects neither the pair nor the removal of singlets (PAPER.tex §5.1). The source also records that arXiv:2407.05397 classifies scalars under a flavour SU(5) and never passes through SU(2)_W.
-   *Reason:* the place where the physres5 SO(32)-flavour caveat meets A3.
+   The chiral spinor of $\mathrm{Spin}(32)$ restricts to
+   $(8192,2,1)\oplus(8192',1,2)$ under the spin cover of the
+   $\mathrm{SO}(28)\times\mathrm{SO}(4)$ subgroup. Under the diagonal
+   weak group both summands carry doublets. The adjoint bidoublet instead
+   gives $2\otimes2=1\oplus3$. This comparison concerns those two
+   representations only. A model with the spinor must specify a global
+   group that admits it. For the proposed $(s,c,b)$ extension the earlier
+   $m_b^2/m_s^2\simeq2070$ exceeds the positive single-scale span of
+   about 1.76. No generation multiplicity follows from this embedding.
    *Bears on:* A3, physres5 §7.
 
 9. **Particle content implied by a literal reading of A1.** A Y = 0 triplet scalar degenerate with the Z at 91.19 GeV, gauge-phobic and fermion-phobic, with an unresolved production and decay model (main.tex §11; recast_91GeV.py); an R = 4 channel at 96.54 GeV and 227.85 GeV with a doubly charged member (main.tex §10).

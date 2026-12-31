@@ -1,6 +1,14 @@
 # Open analytical issues
 
-Active analytical entries:
+## Next calculations, 1 January 2027
+
+1. **Predict the weak currents from the geometry** ([#24](https://github.com/arivero/physres5/issues/24), [Appendix E](manuscript/sections/F_lens_poles.tex)). The lens holonomy orders the vector harmonics. Its concentrated limit gives the proposed mass ratio and $|g_{WWZ}|/e=1/\sqrt3$. At any finite radius the same angular sector gives $g_{WWWW}/e^2\ge4|g_{WWZ}/e|^2$. Compute the transverse WW scattering amplitude after subtracting known poles, including the radial exchange and scalar terms. Test a changed angular or gauge embedding with a finite stabilized metric and matter currents. Require a common vacuum ray, a positive scalar Hessian including metric fluctuations and a cutoff that controls charged pair production. Withhold the measured W pole, the cubic vertex and the higher charged state when fixing inputs.
+2. **Test both flat-tower scales** ([#20](https://github.com/arivero/physres5/issues/20), [comparison](notes/electroweak_chain_literature.md#6-a-second-observable-for-the-flat-tower)). Specify the quark profile and fold the coherent neutral and charged propagators with the experimental likelihoods. For quarks and leptons at the same endpoint test the interference dips near 3.2 and 3.55 TeV together with the pole shifts. A fit with contact operators alone must cut below the zero and control the truncation.
+3. **Carry chiral matter through the recombination** ([#10](https://github.com/arivero/physres5/issues/10)). Test the original plane and the quadric separately. Compute the thresholds from the gauge and flux data described below.
+4. **Fix the physical charged sector** ([#13](https://github.com/arivero/physres5/issues/13), [circle determinant](family/chats-regge-kk/devries-regge-kk-research-project/claim-ledger.md#a-signed-circle-determinant-for-the-charged-pairs)). The periodic Dirac example gives an interior minimum. Derive the charges, statistics, boundary phases, masses and competing terms of the electroweak bundle in one action.
+5. **Determine the global orientifold projection** ([#14](https://github.com/arivero/physres5/issues/14), [endpoint calculation](family/dv2/paper/d10-new-advances-2026-05-25.tex)). Test whether the unprojected 20:12 split can descend to a consistent mixed quotient. Specify the involutions, group closure, discrete field, image fluxes and localized charges. Ordinary O8 pairs cancel the required odd flux.
+
+## Physical interpretation and matching
 
 - **Physical origin of the signed exchange ([Appendix D](manuscript/sections/E_signed_currents.tex)).** The action on a doublet and a traceless matrix gives the two internal Casimirs. Derive which normalized currents see the respective positive modes. The proposed singlet exchange assumes the negative projection, one copy per channel, a unit coefficient and complete exchange. Determine whether a physical interaction selects these data. Derive the scalar potential and its pole correction. A canonical potential with the shifted magnitude as its tachyonic coefficient gives 176.99 GeV, while direct identification with a pole gives 125.153 GeV. The latter is a [conditional test](notes/signed-branch-tests-2026-12-31.md).
 
@@ -18,12 +26,11 @@ Active analytical entries:
 - Test the Higgs couplings, charged decays, higher poles and loop matching together. The registered W and leptonic-angle comparison uses Standard Model loops. A mass fit alone leaves the absolute charge and muon thresholds undetermined.
 - See the [archived chain decisions](CLOSED_ISSUES.md#chain-studies) for assumptions, bounds, numerical inputs and the status of the original GitHub issues.
 
-## Source questions in the December triage
+## Matter and further source questions
 
-- [#11](https://github.com/arivero/physres5/issues/11) and [#16](https://github.com/arivero/physres5/issues/16) cover a common twist and gauge rule, the Betti current and the multiplicity of chiral representations.
-- [#13](https://github.com/arivero/physres5/issues/13), [#14](https://github.com/arivero/physres5/issues/14) and [#15](https://github.com/arivero/physres5/issues/15) cover the charged determinant, endpoint charge lattice and extension of the static positivity test to towers.
-- [#20](https://github.com/arivero/physres5/issues/20) and [#21](https://github.com/arivero/physres5/issues/21) concern direct tower searches, charge normalization, radial harmonics and neutral mixing.
-- [#23](https://github.com/arivero/physres5/issues/23) preserves thirteen isolated observations from the original files.
+The [comparison of two links](family/kkFable/notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#a-common-representation-test-on-two-links)
+specifies candidate representations. Derive which wrapped states couple to the Betti vector and compute their masses and chirality. For the [three singlets on the flag](family/kkorchestra/out/D6_FERMION_BRIDGE.md#three-equal-equivariant-contributions-from-a-root-orbit)
+derive a commuting weak action, a reason for selecting that bundle and a projection that preserves a chiral sector. The [January ledger](CLOSED_ISSUES.md#results-of-1-january-2027) distinguishes the completed representation counts from these questions.
 
 The manuscript still contains conditional source-completion targets in
 Appendix C and the route sections.  The remaining analytical work is organized

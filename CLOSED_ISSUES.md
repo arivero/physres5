@@ -4,6 +4,28 @@ This ledger preserves issues moved out of `OPEN_ISSUES.md` after referee and
 advisor review.  Closure records cite the manuscript state and residual theorem
 targets that remain active elsewhere.
 
+## Results of 1 January 2027
+
+- [#15](https://github.com/arivero/physres5/issues/15). [Appendix E](manuscript/sections/F_lens_poles.tex) reconstructs two smooth metric functions from the kinetic and angular weights of a single bulk gauge trace. The light poles converge for bounded angular labels. Positivity still constrains the static matrix. The singular limit and its current prediction motivate [#24](https://github.com/arivero/physres5/issues/24).
+- [#11](https://github.com/arivero/physres5/issues/11). The [common twist table](family/kkFable/notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#a-common-representation-test-on-two-links) exhibits all seven representations on both links. A normalized tensor doublet supports the algebraic block. A four-dimensional Betti charge requires an additional coupling.
+- [#16](https://github.com/arivero/physres5/issues/16). The [equivariant index](family/kkorchestra/out/D6_FERMION_BRIDGE.md#fermions-and-the-colour-index) distinguishes the base triplet from three copies. A split root bundle gives three singlets. Their weak and chiral interpretation remains open.
+- [#21](https://github.com/arivero/physres5/issues/21). [Primitive periods](family/chats-regge-kk/devries-regge-kk-research-project/kk-evidence-memo.md#primitive-periods-and-the-charge-test) constrain the pure spin lift. The [cone spectrum](notes/weak-divisor.md) tests both radial equations including charged scalar harmonics. The [current normalization](family/chats-regge-kk/devries-regge-kk-research-project/claim-ledger.md#the-neutral-coupling-and-the-oblique-convention) fixes the oblique convention and the scope of the comparison.
+
+The thirteen observations from [#23](https://github.com/arivero/physres5/issues/23) are incorporated in the following calculations. The issue preserves their original wording and source lines.
+
+| Item | Current location |
+|---|---|
+| 1 | [Primitive periods and the simple-connectivity qualification](family/chats-regge-kk/devries-regge-kk-research-project/kk-evidence-memo.md#primitive-periods-and-the-charge-test) |
+| 2 | [Diphoton assumptions and W anchor](family/golden/golden.md) |
+| 3–5 | [Symmetric contact, photon and complement](family/dv2/SUMMARY.md#three-tests-on-a-proposed-image-field) |
+| 6 | [Frozen June comparison](family/dvFable/SUMMARY.md) |
+| 7 | [Isotropy and metric conventions](family/kkFable/SUMMARY.md#goal-and-final-conclusion) |
+| 8 | [Common-scale diagnostic](family/physres6/SUMMARY.md#common-scale-diagnostic) |
+| 9, 11 | [Radial limits and independent running scales](family/kkorchestra/SUMMARY.md#radial-interpretation-and-independent-scale-test) |
+| 10 | [Spinor branching and flavour span](family/weak/SUMMARY.md) |
+| 12 | [AdS scalar stability bound](manuscript/sections/05_negative_branch.tex) |
+| 13 | [Pole derivatives for a moving metric](manuscript/sections/F_lens_poles.tex) |
+
 ## Fibre spectrum in the D6 limit, 31 December 2026
 
 [#17](https://github.com/arivero/physres5/issues/17). The [ladder derivation](family/kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse)
@@ -42,7 +64,7 @@ The family summaries document the [triality convention](family/kkFable/SUMMARY.m
 [fixed-vacuum scalar operator](family/signed-dv/SUMMARY.md#5-open-threads).
 The [D10 paper](family/dv2/paper/d10-new-advances-2026-05-25.tex)
 distinguishes the negative root from the pole of the rational map.
-The six files under #11 preserve their original conventions for review.
+The [December revision](https://github.com/arivero/physres5/tree/224b24e51a41fe24c529976c405fd3faf788edc6/family/kkFable/notes) preserves the original conventions of the six files under #11.
 
 ## Chain studies
 

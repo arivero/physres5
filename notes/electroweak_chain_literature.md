@@ -1,6 +1,6 @@
 # Literature for the electroweak chain
 
-Sources for the [note on electroweak chains](electroweak_chain_sources.md). A literature search by a Claude model on 22 December 2026 opened every paper listed here at the cited equations, unless the text says otherwise. Estimates and derivations of the search are marked as such. No person has reviewed the page.
+Sources for the [note on electroweak chains](electroweak_chain_sources.md). A literature search by a Claude model on 22 December 2026 checked the original sources at the cited equations unless indicated otherwise. Section 6 contains the independent flat-interval calculation and source comparison of 1 January 2027. No person has reviewed the page.
 
 ## 1. The tree-level relation between angle and W mass
 
@@ -116,11 +116,61 @@ The search covered INSPIRE titles, full-text queries and two citation lists. No 
 
 **Partly read:** [1902.04070](https://arxiv.org/abs/1902.04070), [2511.03883](https://arxiv.org/abs/2511.03883), [2609.18607](https://arxiv.org/abs/2609.18607) and [2203.08271](https://arxiv.org/abs/2203.08271) (relevant sections), [2608.03988](https://arxiv.org/abs/2608.03988) (first two pages), and for section 5 the sections with the cited equations. The paper of Gunion, Haber and Wudka was not opened.
 
-## 6. Remarks from the review of the note
+## 6. A second observable for the flat tower
 
-These points come from a model reviewer (Claude Fable 5.2, 22 December 2026). They are hand estimates, and no second model has checked them.
+### Pole shift and interference zero
 
-- **A tower above a Standard Model site.** A doublet at site zero keeps κ_W = 1. If the W shifts of the interior sites are small, J_W,i < K_i z_W, then d < 0 and M_W²/(c²M_Z²) − 1 = tan²θ |d|. The de Vries W mass with Standard Model loops needs d = −5×10⁻⁴. In flat five dimensions this is a first Kaluza–Klein mass near 6.4 TeV. The scale of the tower is a further input, so no parameter is saved. Searches for heavy vector bosons in lepton pairs probably exclude this case (bounds quoted from memory).
+Take a flat interval of length $L=\pi/M_c$, $SU(2)\times U(1)$ in the bulk, a single canonical Higgs doublet and the light leptons at $y=0$, a free far end and no localized kinetic terms. $M_c$ is the first mass before breaking. Specify the quark current separately. At tree level a boundary current sees coupling $g$ to the constant mode and $\sqrt2g$ to each excited cosine. In units of the squared zero-mode coupling the unbroken propagator is
+
+$$
+ G(s)=\frac1s+2\sum_{n\ge1}\frac1{s-n^2 M_c^2}
+     =\frac{L}{\sqrt s}\cot(L\sqrt s).
+$$
+
+One can obtain this identity by solving $f''+s f=0$ with $f'(L)=0$ and taking the ratio of the boundary value to its inward derivative, with the normalization fixed by the pole at zero. A boundary mass $m_0^2$ is a rank-one insertion. Summing insertions gives $G_m=G/(1-m_0^2G)$, equivalently $G_m^{-1}=\sqrt s\tan(L\sqrt s)/L-m_0^2$. The orthogonal photon and massive neutral combinations use the same $G$. This is the boundary action of [Barbieri et al., §5.1, Eqs. (16)–(19)](https://arxiv.org/pdf/hep-ph/0405040#page=11).
+
+Three consequences use the same $M_c$.
+
+1. With $\eta=L^2/3$, the light squared mass is $m^2=m_0^2(1-\eta m_0^2)+O(\eta^2 m_0^6)$, while $G_m(0)=-1/m_0^2$ for a broken generator. A boundary Higgs rescaling at fixed $L$ gives $\partial\ln m/\partial\ln v=2/[1+2mL/\sin(2mL)]$. The unit Higgs coupling is the decoupling limit.
+2. **All same-boundary tree exchanges vanish at $\sqrt s=M_c/2$**, including the sum of the photon and neutral tower exchanges. The zero persists for any finite boundary mass in these directions. This is a statement about the specified annihilation amplitude. Widths, loops, finite resolution, backgrounds, crossed channels and extended quark profiles change the observed dip.
+3. At low momentum the heavy contact coefficient between distinct boundary fermions of given chirality, in the convention of $G(s)$, is $-\eta(g^2T_3^f T_3^{f'}+g'^2Y_fY_{f'})$. The charged channel uses the same $\eta$ and the usual ladder generators. In the universal oblique convention $\mathcal W=\mathcal Y=\eta m_W^2$ at leading order. A bound on one helicity or one oblique parameter requires a matching calculation before use on this correlated direction.
+
+For the input set $\alpha(0),G_F,Z^2$, put $w_0=g^2 v^2/4$, $z_0=w_0/c^2$, $t^2=s_\theta^2/c^2$, $c^2=1-s_\theta^2$. The photon residue and the static charged amplitude fix $e,v$. Holding the neutral pole fixed gives $\delta\ln z_0=\eta z_0$ and $\delta\ln z_0=-(1-t^2)\delta\ln s_\theta^2$. Thus
+
+$$
+ \delta\ln W^2=-\delta\ln s_\theta^2-\eta w_0
+ =\frac{2t^2}{1-t^2}\eta w_0+O((\eta w_0)^2).
+$$
+
+This calibration compares two W predictions made without a measured W. The required shifts in [issue 20](https://github.com/arivero/physres5/issues/20) use the separate Standard Model loop references of the [main text](../manuscript/sections/09_status_and_tests.tex). The estimates use the tree tower correction, omit mixed heavy-sector loops and use $t^2\simeq0.287$.
+
+| W shift over the reference | Required $\eta w_0$ | Approximate $M_c$ | Same-wall amplitude zero |
+|---|---:|---:|---:|
+| 16.8 MeV | $5.2\times10^{-4}$ | 6.4 TeV | 3.2 TeV |
+| 13.7 MeV | $4.2\times10^{-4}$ | 7.1 TeV | 3.55 TeV |
+
+With the earlier 4.8 MeV uncertainty held fixed, the second comparison is about 2.9 standard errors. The earlier inferred top mass belongs to the first calculation. A new inference would need the dependence of the updated prediction on the top input. The first-level estimates have substantial uncertainty because $M_c$ scales as the inverse square root of the shift. The radius is a fitted parameter here.
+
+### What the published bounds actually test
+
+All numbers below are lower limits at 95% confidence or credibility under the cited analyses. The table entries were read from rendered primary PDFs. Historical fits use different data selections and theory assumptions.
+
+| Source | Limit on $M_c$ | Application |
+|---|---:|---|
+| [ATLAS, 7 TeV, Fig. 9 and Table 14](https://arxiv.org/pdf/1209.2535#page=25) | 4.16 or 4.71 TeV | Same-point fermions, neutral KK photon and Z with interference and $\sqrt2$ enhancement. The two observed limits use priors flat in the fourth or second coupling power. |
+| [CMS, 8 TeV, sections 3.6 and 9.7](https://arxiv.org/pdf/1408.2745#page=31) | 3.40 TeV | Charged single-lepton search with localized fermions and a bulk Higgs. The Higgs placement differs here. |
+| [Cheung and Landsberg, Table I](https://arxiv.org/pdf/hep-ph/0110346#page=22) | 2.8 TeV for $\mu,\tau$, 4.5 TeV from Bhabha, 6.6 TeV combined LEP2, 6.8 TeV all data | Virtual exchange in the TeV-scale extra-dimension benchmark. The stronger combinations include quark data, with HERA and Tevatron data in the last one. |
+| [Barbieri et al., §5.1](https://arxiv.org/pdf/hep-ph/0405040#page=11) | 4.5 TeV precision data, 6.3 TeV LEP2, 6.4 TeV combined | Universal boundary fermions and boundary Higgs. The bulk-Higgs combined limit in §5.2 is 6.1 TeV. |
+
+For a common fermion boundary the 6.4 TeV central estimate lies below the historical 6.6 TeV LEP combination and near the 6.4 TeV precision combination. The 7.1 TeV estimate lies above both. A different quark profile changes this comparison already at tree level. For a normalized quark density $p_q(y)$ the $n$th relative coupling is $\sqrt2\int_0^L p_q(y)\cos(n\pi y/L)\,dy$. A flat density kills all excited overlaps before symmetry breaking, and the opposite endpoint inserts $(-1)^n$. The purely leptonic subsets apply independently of that choice and do not reach either central estimate.
+
+[CMS EXO-25-001, §7.1 and Figs. 3, 7](https://arxiv.org/pdf/2610.04782#page=12) constrains a joint $\mathcal W,\mathcal Y$ region using signed dilepton masses through 6 TeV and overflow. Its EFT interpretation assumes a scale well above that range. The full propagator changes sign within the data range for both estimates above. The isolated finite-width resonance templates in Fig. 10 also differ from this two-tower amplitude. A present-day exclusion requires the coherent propagator with a specified quark profile, widths and the experimental likelihood, or a controlled cut below the zero with the correlated contact operators. The historical comparison settles which published limits transfer directly. The collider reinterpretation remains open.
+
+## 7. Further estimates from the original review
+
+The following three estimates come from the 22 December 2026 review and remain conditional.
+
+
 - **Kinetic terms at site zero are independent counterterms.** A prediction from induced interior terms needs them to dominate, δ ≫ 1. The light masses are then linear in the shifts, M² = ΣJ/ΣK, and the de Vries function is lost.
 - **How a decoupled interior can feel g and g′.** Loops of the gauge bosons at site zero, which align the vacuum, are the only channel.
 - **Three limits that can be sharper.** The ceiling of 574 GeV on the charge-three scalar follows from tree unitarity and stability at one site, so couplings between sites do not weaken it (a check with two sites gave 574.4 GeV). Fields of isospin 7/2 with |Y| ≤ 2 already reach κ_W = 1.00. For a common dilation of all VEVs with canonical fields F ≥ 397 GeV holds even with one interior site, so κ ≤ 0.62.

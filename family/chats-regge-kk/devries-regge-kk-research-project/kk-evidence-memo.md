@@ -251,11 +251,58 @@ $$
 
 Multiplication gives $g_1^2/g_2^2=3p^2n^2(3-4\beta)^2(1+\beta)/[2r^2(1-2\beta)]$.
 The control $p=q=r=n=1$ gives $\beta=1/4$ and $g_Y^2/g_2^2=15$.
-The denominator in the charge lattice still needs an independent
-identification ([#21](https://github.com/arivero/physres5/issues/21)).
 The small scan with $p,q\le30,r\le300,n\le3$ counted 138, 12 and 2
 distinct shapes $q/p$. See [N16](../../IDEAS.md#3-closed-routes) for the
 larger label count and [SC1](claim-ledger.md) for the status of (12,14,91,1).
+
+## Primitive periods and the charge test
+
+[Bailin and Love, Phys. Lett. B **144**, 359 (1984)](https://doi.org/10.1016/0370-2693(84)91279-6), pp. 361–364, Eqs. (6)–(8), (19), (35)–(36), (47)–(49), (52)–(55), specify the Lie algebra and a circumference prescription. The following distinguishes the printed normalization from the effective orbit. Equations quoted from the scan are agent-read transcriptions.
+
+### What n measures
+
+The paper uses $ds=2|r|\,dt/c$ and one turn of $2\pi$ in (47)–(48). It equates the smallest observed coupling $g_1/6$ to $|n|$ times the charge unit $2\pi\kappa/\langle s^2\rangle^{1/2}$, giving $g_1^2=9n^2\kappa^2 c^2/r^2$. Thus $n$ labels the proposed state of hypercharge $1/6$ in the external-circle normalization. Its value requires a representation of that circle. The geometric lattice must be checked before interpreting the numerical scan.
+
+Take the group and the connected isotropy generated in (5)–(8), with no further finite quotient. In the stabilizer of a point of the projective base use $x=\det U$ on the upper $U(2)\subset SU(3)$ block, $y$ the upper eigenvalue on the weak torus and $z$ the external circle phase. In angular coordinates the two isotropy generators have velocities
+
+$$
+ (2pr,qr,-3p^2-q^2),\qquad (-q,3p/2,0).
+$$
+
+For instance $\sqrt3\lambda_8=\mathrm{diag}(1,1,-2)$ contributes twice the individual upper-block phase to $\arg x$. The primitive integer character annihilating both velocities is
+
+$$
+ \chi=x^P y^Q z^R,\qquad
+ (P,Q,R)=\frac{(3p,2q,2r)}{d},\quad d=\gcd(3p,2q,2r).
+$$
+
+Its kernel is connected by primitivity and contains the spectator $SU(2)$ of the upper block. This identifies the connected isotropy. Taking the two standard Hopf circles gives Euler coefficients $(P,Q)$ up to orientation. The homotopy sequence sends $(a,b)\in\mathbb Z^2$ to $Pa+Qb\in\mathbb Z$, hence
+
+$$
+ \pi_1=\mathbb Z/\gcd(P,Q),\qquad
+ \ker(U(1)_{\rm ext}\to U(1)_{\rm fibre})=\mu_{|R|}.
+$$
+
+These groups measure different properties. The $M^{111}$ control has $(P,Q,R)=(3,2,2)$, consistent with the [canonical link](../../../notes/weak-divisor.md#2-one-family-of-spaces). The external circle on $M^{112}$ has a kernel of order four although the total space is simply connected. Conversely $M^{331}$ has fundamental group of order three with $r=1$. The historical simultaneous fits on p. 364 used a roughly 20% tolerance and required $r>1$. Their inference about topology requires extra global data in this connected convention.
+
+For clarity, (35) uses $\exp(itY_{\rm ext}/2)$, so (36) gives $dz^3=r\,dt/(3p^2+q^2+2r^2)$. At fixed base, (19) then gives $ds=|r|\,|dt|/c$. The primitive period in that parameter is $4\pi/|R|$ and the primitive circumference is $2\pi d/c$. Equivalently one full $2\pi$ turn of the external phase $z$ travels $4\pi |r|/c$ and winds $|R|$ times. That full length agrees with the number in (48). The primitive unit is larger by $|R|$.
+
+### A bound independent of the integer scan
+
+For ordinary tensor fields with only the geometric action, a state of external weight $n$ must be trivial on the kernel. Thus $n\in R\mathbb Z$. Even allowing a double cover for spin, the extra central action is at most a sign, so $2n\in R\mathbb Z$ is necessary. For $n\ne0$ this gives $|n|\ge |r|/d$. A separate gauge character or extra bundle lift can change this condition.
+
+The cubic for $\beta$ implies $p^2\beta(3-4\beta)^2=2q^2(1-2\beta)$. With the printed weak generator normalization one obtains
+
+$$
+ \frac{g_1^2}{g_2^2}
+ =3\frac{q^2n^2}{r^2}\frac{1+\beta}{\beta}
+ \ \ge\ 3\frac{q^2}{d^2}\frac{1+\beta}{\beta}
+ \ >\ \frac94 ,
+$$
+
+since $d\le2|q|$ and $0<\beta<1/2$. For ordinary tensors the lower bound is four times stronger. In particular $(12,14,91)$ has $d=2$, $(P,Q,R)=(18,14,91)$ and $\pi_1=\mathbb Z/2$. The scanned $n=1$ fails even the spin condition. The proposed $45.5$ in [issue 21](https://github.com/arivero/physres5/issues/21) is a half-weight bound here. A primitive $6Y$ requires a specified matter multiplet. If $n$ must be integral and $R$ is odd, $R$ already divides $n$.
+
+This test assumes that the same geometric generator supplies all of $Y$, and uses the stated classical kinetic ratios. A Betti current, matter with additional equivariance, or renormalization between a compactification scale and the pole changes the comparison. The inequality is independent of the scan resolution and makes no claim about those alternatives.
 
 ## Revised Structure Suggested By The Evidence
 

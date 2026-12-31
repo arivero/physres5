@@ -23,12 +23,11 @@ closed route. The links in that table point to the evidence before consolidation
 ## Using the archive
 
 Edit the canonical file for each result. Keep an issue-dependent source until
-its question is settled. In particular [#11](https://github.com/arivero/physres5/issues/11)
-covers six option B notes, [#13](https://github.com/arivero/physres5/issues/13)
-the Hosotani calculation and [#16](https://github.com/arivero/physres5/issues/16)
-the D6 fermion bridge. The coefficient count in [#12](https://github.com/arivero/physres5/issues/12)
-was settled by the signed-current calculation. The outstanding remarks are in
-[#23](https://github.com/arivero/physres5/issues/23).
+its question is settled. [Issue 13](https://github.com/arivero/physres5/issues/13)
+still protects the original Hosotani calculation. The [D6 fermion bridge](kkorchestra/out/D6_FERMION_BRIDGE.md)
+contains the equivariant count. The [matter calculation](kkFable/notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
+compares both links with one twist rule. The [January ledger](../CLOSED_ISSUES.md#results-of-1-january-2027)
+maps all thirteen rescued observations to their current derivations.
 
 The [September collection at the pre-triage revision](https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family)
 preserves earlier drafts, reports and file manifests. For example, use
@@ -39,7 +38,7 @@ Earlier PDF editions of the Claude draft, the PRL letter and supplement,
 and the dv2 self-consistency draft are historical copies. Their TeX sources
 are available at the pre-triage revision linked above.
 The active [manuscript](../manuscript/main.pdf) now places the chain tests
-in Appendix C and the signed branches in Appendix D. Older project labels
+in Appendix C, the signed branches in Appendix D and the ordered gauge spectrum in Appendix E. Older project labels
 refer to the [earlier layout](../manuscript/mainlargo.pdf).
 
 ## Lineage

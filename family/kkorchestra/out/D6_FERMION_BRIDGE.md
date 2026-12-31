@@ -1,8 +1,6 @@
 # D6 fermion bridge: flag phase between X_{1,1} and a spin^c circle phase
 
-Status: proposed extension, not yet a theorem of the existing paper.  The intent is to
-escape the Witten odd-dimensional obstruction by a dimensional transition, not to accept a
-fixed smooth 7D Dirac spectrum as the fermion sector.
+The [smooth flag calculation](#fermions-and-the-colour-index) gives the equivariant content of a line twist and a cyclic three-line twist. The transition through a defect, the survival of the index and its interpretation as physical matter remain conjectural.
 
 ## One-line scheme
 
@@ -130,89 +128,63 @@ S^1 = T^2/U(1)_{1,1} -> X_{1,1}=SU(3)/U(1)_{1,1} -> SU(3)/T^2=Y_6.
 The D=7 limit grows by restoring the missing Hopf phase circle over the D=6 flag
 phase.
 
-## Fermions
+## Fermions and the colour index
 
-Put a spin^c Dirac operator on `Y_6`, twisted by two pieces:
+Use the integrable complex flag $F=SU(3)/T^2$ for the index calculation. Write $B=\mathbb P(V)$, $\dim V=3$. The tautological sequence and the flag projection are
 
-```text
-pi^* O(n)              base hypercharge/spin^c line over CP^2, n odd
-V_p                    vertical monopole/spin^c bundle on the S^2 fibre
-```
+$$
+0\longrightarrow\mathcal O_B(-1)\longrightarrow V\otimes\mathcal O_B
+   \longrightarrow Q\longrightarrow0,\qquad
+\pi:F=\mathbb P_{\rm lines}(Q)\longrightarrow B.
+$$
 
-The adiabatic limit is: first solve the fibre Dirac problem on `S^2`, then the remaining low-energy
-operator is the Dolan-Nash spin^c Dirac operator on `CP^2`.
+Put $H=c_1(\mathcal O_B(1))$. Then $c(Q)=1+H+H^2$. Fix the spin$^c$ determinant on the base to $\mathcal O(n)$ with $n$ odd. Because $K_B^{-1}=\mathcal O(3)$, the twisting line for the Dolbeault complex is $\mathcal O(a)$ with $a=(n-3)/2$. The distinction between determinant and twist enters the count twice.
 
-For the base twist,
+The standard spin$^c$ operator on the Kähler base is $\sqrt2(\bar\partial+\bar\partial^\dagger)$ coupled to this line. Its index is the holomorphic Euler characteristic, since the nonzero singular values pair the two parities. The dimension formula for homogeneous polynomials and duality give
+$\chi(\mathcal O(a))=(a+1)(a+2)/2=(n^2-1)/8$.
+For $a\ge0$ only $H^0$ contributes and equals $\mathrm{Sym}^a V^*$, a single irreducible representation. At $n=3,5,7$ this gives a singlet, a triplet and a sextet, up to conjugation. With gauged colour the triplet is one coloured multiplet. The interpretation of the three components as independent families requires a separate symmetry assignment. The base flux alone supplies no family multiplicity under the gauged group.
 
-```text
-ind D_n(CP^2) = (n^2 - 1)/8,
-```
+### Direct image of the weak fibre
 
-so
+Let $r$ be the degree of the twisting line on the projective fibre. The vertical spin$^c$ determinant has degree $2+2r$. On a fibre the nonnegative $r$ kernel consists of degree-$r$ polynomials in a two-component vector. Under changes of frame these polynomials transform as $\mathrm{Sym}^r Q^*$, so the kernel over the base is a bundle. Higher fibre cohomology vanishes for $r\ge0$. Consequently
 
-```text
-n=3 -> 1 chiral generation,
-n=5 -> 3 chiral generations.
-```
+$$
+\mathrm{ind}\,D_{a,r}=\chi(B,\mathrm{Sym}^r Q^*\otimes\mathcal O(a))
+     =\frac{(r+1)(a+2)(a+1-r)}2.
+$$
 
-The vertical monopole charge `p` controls the weak/fibre representation.  For a monopole on `S^2`,
-the zero-mode degeneracy is the monopole number; these modes are the generalized spherical harmonics
-Manton says are needed.  In model-building language:
+To see the last equality, contract a symmetric tensor of $V^*$ with the tautological vector in one index. The map $\mathrm{Sym}^r V^*\otimes\mathcal O\to\mathrm{Sym}^{r-1}V^*\otimes\mathcal O(1)$ is locally onto for $r\ge1$ and has kernel $\mathrm{Sym}^r Q^*$. Subtract the Euler characteristics of the two terms after twisting by $\mathcal O(a)$. This calculation concerns the smooth Dolbeault operator before defect or projection terms.
 
-- use the base `O(n)` choice to count generations;
-- use the vertical `S^2` monopole/equivariant bundle to assign weak `SO(3)` or lifted `SU(2)`
-  representation content;
-- use the `SO(3)->SU(2)` lift precisely for half-integer fibre representations.
+For $r=1$, the answer is $a(a+2)=(a+1)^2-1$. The equivalent convention $Q(b)$ uses $b=a-1$ since $Q^*=Q(-1)$. It gives $(b+1)(b+3)$, matching the polynomial in [issue 16](https://github.com/arivero/physres5/issues/16). No integer makes the absolute index six, since the square would equal 7 or −5. At $n=5$, $a=1$, the global kernel is specifically
+$\ker(V^*\otimes V^*\to\mathrm{Sym}^2 V^*)=\Lambda^2 V^*$.
+Thus its three components again form one colour representation. A local change of vertical frame is distinct from a commuting four-dimensional weak gauge action.
 
-The fermion carrier is the chiral 6D spin^c mode space on `Y_6`, with low-energy index reducing to
-the verified `CP^2` index.  The 7D space `X_{1,1}` enters through the restoration transition and its
-spectral-flow data.
+### Three equal equivariant contributions from a root orbit
 
-## Particular fermion ansatz
+A different twist supplies a positive construction. Denote the two projections to points and planes by $\pi,\bar\pi$ and let $\mathcal L_{b,c}=\pi^*\mathcal O(b)\otimes\bar\pi^*\mathcal O(c)$. The flag is a bidegree $(1,1)$ incidence hypersurface in $\mathbb P(V)\times\mathbb P(V^*)$. Adjunction gives $K_F=\mathcal L_{-2,-2}$. Choose its spin structure with square root $\mathcal L_{-1,-1}$.
 
-Use the almost-complex/spin^c Dirac operator on the flag manifold, written in the adiabatic
-splitting
+At the standard flag the weights on the three tautological quotient lines are $e_1,e_2,e_3$ with sum zero. The fibre of $\mathcal L_{b,c}$ has character $-b e_1+c e_3$. Thus the following three lines form the cyclic orbit of a root under permutation of the three coordinates,
 
-```text
-D_Y(n,r) = D_CP2,O(n)  +  Gamma_CP2 D_S2,O(r)  +  lower-order connection terms.
-```
+$$
+ E=\mathcal L_{1,1}\oplus\mathcal L_{-2,1}\oplus\mathcal L_{1,-2},
+ \qquad
+ K_F^{1/2}\otimes E=\mathcal O_F\oplus\mathcal L_{-3,0}\oplus\mathcal L_{0,-3}.
+$$
 
-Here `n` is the base spin^c/hypercharge flux and `r` is the vertical `S^2` monopole degree.  The
-low-energy sector is selected by first taking the vertical kernel.  In the simplest concrete model:
+The first line has only its constant section. Each remaining line is the pullback of a plane canonical bundle. The fibre cohomology of the trivial line along either projection is one-dimensional in degree zero only. The corresponding cohomology on $F$ therefore reduces to $H^2(\mathbb P^2,\mathcal O(-3))=\mathbb C$ by duality, with all other degrees zero. All three contributions have even parity, and each is a colour singlet. For this direct sum with the split homogeneous Chern connection and compatible Kähler metric,
 
-```text
-Base generation flux:     n = 5, so ind D_CP2,O(5) = 3.
-Left weak sector:         r = 1, so H^0(S^2,O(1)) is the SU(2) doublet.
-Right singlet sector:     r = 0, so H^0(S^2,O(0)) is the SU(2) singlet.
-```
+$$
+ \mathrm{ind}_{SU(3)}D_E=3\,\mathbf1,\qquad
+ \dim\ker D_E^+=3,\qquad \ker D_E^-=0 .
+$$
 
-Thus the proposal is not that `r=1` gives two generations.  It gives the two weak components of
-one doublet.  The generation count is the base index, fixed by `n=5` in this first concrete model.
-The vertical degree records the weak representation:
+This distinguishes three copies of a singlet from one copy of a triplet. The full cyclic orbit is an explicit choice of complex field content. The three topological twists have different Chern classes and sum to zero. On the homogeneous real flag their sum can also be viewed as the three complex tangent root directions in the cyclic, nonintegrable almost complex structure. The computation used the integrable flag for the spinor operator, with the three associated lines as a separate twist. The equivariant index persists under continuous equivariant changes of connection. The exact kernel dimensions may acquire paired modes.
 
-```text
-F_L  = ker D_Y(5,1)   ->  three SU(2)-doublet families,
-F_R  = ker D_Y(5,0)   ->  three SU(2)-singlet families.
-```
+Tensoring $E$ by an independent weak doublet gives three doublets at the index level. The weak representation is additional input. A reality condition including $E^*$ brings the opposite index, and a projection onto cyclic invariants can change the multiplicity. A source must select the complex sector and determine the projection, masses, anomaly cancellation and spectral flow. This calculation makes no inference of three physical generations from topology.
 
-Hypercharge splitting is not derived by this paragraph alone.  It has to be implemented by allowing
-different base line twists for the different singlet sectors, or by replacing the scalar line
-`O(n)` with a finite/noncommutative internal module carrying the Standard Model charge table.  The
-important point for this goal is narrower: there is now a concrete D=6 chiral fermion carrier whose
-base index supplies families and whose vertical monopole harmonics supply weak doublet/singlet
-structure.
+### Defect alternative
 
-The branch defect is included by imposing a sheet-exchange condition over
-
-```text
-B_4 = pi^{-1}(RP^2).
-```
-
-Locally the fermion bundle is a pair of spin^c sheets over `S^4 \ RP^2`; along `B_4` the two sheets
-are glued by charge conjugation composed with the `SO(3)->SU(2)` lift.  The branch gluing marks the
-precise place where the smooth-manifold hypotheses are meant to fail: the chiral asymmetry is a
-defect/branched index, not the index of an everywhere-ordinary untwisted Dirac operator on a smooth
-homogeneous space.
+The proposed defect is $B_4=\pi^{-1}(\mathbb{RP}^2)$. Pullback of two sheets over $S^4$ and gluing by charge conjugation and a spin lift along $B_4$ require a domain for the Dirac operator and an inflow or index calculation. The preceding indices apply on the smooth flag with no such boundary condition.
 
 ## D=7 restoration as the no-go escape
 
@@ -241,10 +213,7 @@ Concretely, the D=7 restoration is the circle bundle
 T^2/U(1)_{1,1} -> SU(3)/U(1)_{1,1} -> SU(3)/T^2.
 ```
 
-The D=6 chiral modes are lifted to boundary/spectral-flow states along this circle.  Their count
-comes from spectral flow rather than `ind D_X`, since `D_X` has no ordinary chirality grading.  The
-conserved datum is the spectral flow of the one-parameter family of D=6 operators as the circle
-radius is opened.
+The proposed lift of the D=6 modes requires a continuous family of operators and a prescription for spectral flow. The D=7 operator has no ordinary chirality grading. Establishing transport of the index remains open.
 
 ## D=5 broken circle phase
 
@@ -319,7 +288,7 @@ Plain Dolan-Nash `CP^2` gives chiral fermions but discards the fibre.  Pure fixe
 `X_{1,1}` keeps the fibre but falls under the odd-dimensional pairing argument.  The D=6 flag
 bridge keeps both ingredients while changing the hypothesis:
 
-- the even-dimensional chiral index descends to the verified `CP^2` spin^c index;
+- the even-dimensional index reduces to the base index with the full vertical kernel bundle;
 - the `S^2=SO(3)/SO(2)` fibre remembers the custodial/weak fibre geometry;
 - restoring the missing circle recovers the D=7 Aloff-Wallach carrier as a grown phase, not as the
   original chiral-index operator;
@@ -329,10 +298,8 @@ bridge keeps both ingredients while changing the hypothesis:
 
 This proposal becomes real only if the following are constructed explicitly:
 
-1. A spin^c Dirac operator on `Y_6=SU(3)/T^2` whose adiabatic low-energy index is the base
-   `CP^2` index `(n^2-1)/8`.
-2. A precise vertical monopole/equivariant bundle choice that gives the intended weak doublet and
-   singlet assignments without multiplying the generation count incorrectly.
+1. Derive which homogeneous gauge or tensor bundle is present and whether its complex conjugate also occurs. The smooth indices above are calculated for specified bundles.
+2. Exhibit a commuting weak action and the required chiral multiplicities, with one charge convention for all fields.
 3. A transition map from the D=6 flag phase to `M_5(n)=S(O(n))` with controlled spectral flow.
 4. A circle-restoration map to `X_{1,1}` that tracks spectral flow through the dimension-changing
    transition and shows explicitly why the chiral D=6 index is not erased by the later D=7
@@ -344,6 +311,8 @@ This proposal becomes real only if the following are constructed explicitly:
 Until those are done, this is a concrete candidate scheme, not a completed model.
 
 ## Local sources used
+
+The file names below identify the upstream workspace. See the [Hopf correspondence](../SUMMARY.md#hopf-correspondence) and the [ladder spectrum](../../kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse) for the retained geometry.
 
 - `archive/verification_20260531/T1.md`: `X_{1,1}` topology, `U(1)_{1,1}=lambda_8`, base `CP^2` spin^c line `O(n)`.
 - `archive/verification_20260531/T2.md`: vertical `SO(3)=S^3/Z_2` fibre and horizontal `CP^2` decomposition.

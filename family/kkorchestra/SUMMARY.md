@@ -263,8 +263,26 @@ preserve its topology. Over the common base CP² the corresponding spaces are
 | restoring the Hopf circle | restoring `S^1=T^2/U(1)_{1,1}` to recover `X_{1,1}` |
 | circle boundary of a disk | `S(O(n))` as boundary of `D(O(n))` |
 
-This dictionary is kept here while the [D6 fermion bridge](out/D6_FERMION_BRIDGE.md)
-is under [index review](https://github.com/arivero/physres5/issues/16).
-The count of zero-mode components needs decomposition into gauge
-multiplets. The table assumes no relation between an index and the
-number of generations.
+The [smooth flag calculation](out/D6_FERMION_BRIDGE.md#fermions-and-the-colour-index)
+distinguishes components from multiplicities. At $n=5$ the base index
+gives one triplet when the base group is gauged. A cyclic root orbit
+on the flag gives three equivariant singlets in a different bundle.
+A commuting weak action and the projections remain independent inputs.
+
+### Radial interpretation and independent scale test
+
+The suggested correspondence of the D5/D1 endpoint to a radial
+decoupling limit uses $m_h^2=2\lambda v^2\to\infty$ at fixed $v$.
+The low-energy variables then retain the angular fields. Sending
+$v\to0$ at finite $\lambda$ makes the radial mode light and collapses
+both vector masses. Relating the latter limit to a D7/D3 geometry
+requires a specific modulus and action. The strong-quartic limit has
+no perturbative control by assumption.
+
+The [archived running comparison](out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md#gauge-and-quartic-comparison)
+placed the gauge and quartic crossings at 3628 and 18017 GeV. Their
+ratio 4.966 differs from the ratio 5 of the Wilking stationary shape
+parameters $1+t=2,2/5$ by about 0.7%. At five times the first scale,
+about 18141 GeV, the recorded $\lambda/g^2-1/6$ was $1.7\times10^{-4}$.
+These are conditional diagnostics from the original interpolation. No
+vacuum-to-running-scale map or trials analysis accompanies the comparison.

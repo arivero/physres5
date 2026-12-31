@@ -294,9 +294,10 @@ Each result applies under the assumptions in its row. Follow the proof links to 
   labels apart: M² = μ²x±(j(j+1)) + N_osc/α′ (physres6).
 - **Emergent-dimension test.** A finite restored multiplet gives symmetry
   restoration only; an extra dimension needs an infinite family with gap
-  M_n ∼ n/R computed from the source (kkorchestra). Near the D7 end of the
-  ladder the flux tower is a momentum tower; near D6 it gives M² ∝ |r|
-  (kkFable).
+  M_n ∼ n/R computed from the source (kkorchestra). For the [squashed fibre](kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse),
+  $M_r^2\propto |r|/(2x_\perp)+r^2/(4x_\parallel)$. At the D6 collapse
+  the charged tower grows linearly in $|r|$ and decouples. A large
+  circle leaves a horizontal gap at fixed $x_\perp$.
 
 ## 8. Dimensional interpolation and global form (App-E, §8)
 

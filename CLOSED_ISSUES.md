@@ -4,6 +4,15 @@ This ledger preserves issues moved out of `OPEN_ISSUES.md` after referee and
 advisor review.  Closure records cite the manuscript state and residual theorem
 targets that remain active elsewhere.
 
+## Fibre spectrum in the D6 limit, 31 December 2026
+
+[#17](https://github.com/arivero/physres5/issues/17). The [ladder derivation](family/kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse)
+keeps both terms in the scalar Laplacian. The axial term makes nonzero
+charges heavy in the collapse. In the large-circle limit the horizontal
+term survives at fixed transverse radius. Only the vertical contribution
+has the D0 inverse-radius scaling. A light tower would also require a
+scaling argument for the transverse and base terms.
+
 ## Signed branches and scalar normalization, 31 December 2026
 
 The [calculation](manuscript/sections/E_signed_currents.tex) and

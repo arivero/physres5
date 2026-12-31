@@ -2,22 +2,12 @@
 
 Date: 2026-06-11.
 
-**VERDICT: RE-DERIVED WITH NEW CONTENT, and it cuts both ways.
-Successes: under Option B the hypercharge locus (Y = the U(1)_{1,1}
-bundle/twist charge, Y = m/6) reproduces the slots Q_L, u_R, d_R, L, ν_R with
-the correct (colour, weak isospin, |Y|) quantum numbers, and the geometry
-enforces a Z₆-quotient charge correlation of the same form as the SM's
-(6Y determined mod 6 by triality and doublet parity, up to one global
-conjugation convention). Failures: (1) no colour-singlet weak-doublet
-ELEMENTARY-SCALAR FIELD exists for any twist — the SM Higgs has no
-scalar-harmonic slot and must be a connection-component or composite object
-(scope sharpened in §2); (2) in the Dirac+line-twist sector, no
-colour-singlet weak-singlet fermion with Y ≠ 0 exists — e_R has no slot. Both failures are exact consequences of the
-same parity/weight structure that produces the successes. Loophole recorded:
-a gravitino-sector (Rarita–Schwinger) mode can fill the e_R slot in 11D-type
-embeddings; nothing fills the Higgs slot below the composite route.**
+For colour on the base, the scalar-function and Dirac tests below
+identify five matter representations. The [internal tensor analysis](#internal-tensors-and-twists)
+adds possible Higgs and charged-lepton representations at specified twists.
+The joint bundle and light-mode problem is [#11](https://github.com/arivero/physres5/issues/11).
 
-Conventions: N0; Y := m/6 where m is the line-twist charge (normalization
+Conventions in [the summary](../SUMMARY.md); Y := m/6 where m is the line-twist charge (normalization
 forced by the L slot, §4). Inputs: N2 (parity law, lift = flux), T4 tables,
 R5(b) (Dolan–Nash flux reading). Independent verification: two GPT-5.5
 collaborator runs (checks A and B; prompts neutral, no repo access), both
@@ -134,7 +124,7 @@ Expansion block.
   printing had the sign of the 2t term wrong; caught by the 2026-06-11
   adversarial review against the slot table and corrected).
 
-## 6. The flux/index side (generation counting), re-derived by hand
+## 6. Index of the base Dirac operator
 
 Expansion block.
 - The Dolan–Nash reading (R5(b)(iii), docs): hypercharge = background
@@ -144,15 +134,11 @@ Expansion block.
   ∫ H² = 1: coefficient extraction gives n²/8 − 3/24 = n²/8 − 1/8 =
   **(n² − 1)/8**: n = 1 → 0, n = 3 → 1, n = 5 → 3. Matches the source
   verbatim (review doc lines ~2375–2397 per R5) and R5's two recomputations.
-- Option-B meaning: the zero modes counted live on the COLOUR base — they
-  are coloured chiral multiplets (quark-like), consistent with §4 where the
-  quark slots indeed sit at coloured λ with twists. The lepton slots enter
-  through the fibre/spinor structure (m = ∓3 — the Δ₇ components), invisible
-  to the base index: base flux counts quarks, fibre spin structure carries
-  leptons. A clean Option-B division of labour, new to this note.
-- Status: index derived here by hand; the 4D chirality of these modes is
-  still killed by the 7D no-go (N7) — the index organizes the spectrum, it
-  does not rescue chirality.
+- In the standard holomorphic realization the three sections at $n=5$
+  form one colour triplet or its conjugate when the base group is gauged.
+  The index counts components. A family count needs the decomposition
+  into colour representations and a chiral four-dimensional spectrum.
+  See [#16](https://github.com/arivero/physres5/issues/16).
 
 ## 7. Loopholes and repair paths (named, bounded)
 
@@ -226,3 +212,46 @@ Expansion block.
   outputs preserved in the session transcript; treated as independent
   colleague verification, not as derivation sources — every load-bearing
   step is derived in-note.
+
+## Internal tensors and twists
+
+Write the complexified tangent representation as
+$\mathfrak m=3_0\oplus2_{+3}\oplus2_{-3}$ and the spin module as
+$\Delta_7=1_0\oplus\mathfrak m$. Subscripts denote $H_8$ charge.
+For a colour singlet impose $q+m=0$ and use $Y=m/6$. The two
+spinor–tangent products with the same charge give
+$2_{\pm3}\otimes2_{\pm3}=(1\oplus3)_{\pm6}$.
+The other summands give the following complete decomposition of the
+56-dimensional internal vector-spinor before gauge constraints.
+
+| Charge q | Twist m | Y | Weak dimensions, for each sign |
+|---|---|---|---|
+| +6 or −6 | −6 or +6 | −1 or +1 | $1\oplus3$ |
+| +3 or −3 | −3 or +3 | −1/2 or +1/2 | $3\cdot2\oplus2\cdot4$ |
+| 0 | 0 | 0 | $3\cdot1\oplus4\cdot3\oplus5$ |
+
+Thus $m=-6$ gives one $Y=-1$ singlet together with a charged triplet.
+The two equal doublets in the spinor and tangent bundles provide charge
+doubling. On the five-sphere the spinor is $1_{-1}\oplus2_0\oplus1_{+1}$
+and the tangent is $2_{+1}\oplus2_{-1}\oplus1_0$. Multiplying their
+charged components gives doublets at doubled charge. The product
+singlets occur twice at each charge ±1. The comparison with a canonical
+twist on CP² concerns representation content only.
+
+For three-forms, take exterior powers of the three tangent summands:
+
+- $\Lambda^3 3_0=1_0$.
+- $\Lambda^2 3_0\otimes2_{\pm3}=(2\oplus4)_{\pm3}$.
+- $3_0\otimes\Lambda^2 2_{\pm3}=3_{\pm6}$.
+- $3_0\otimes2_{+3}\otimes2_{-3}=(3\oplus1\oplus3\oplus5)_0$.
+- $\Lambda^2 2_{\pm3}\otimes2_{\mp3}=2_{\pm3}$.
+
+These give $13+2(8)+2(3)=35$ components with **two doublets per odd
+charge**. The mixed part $3_0\otimes2_{\pm3}$ of the symmetric metric
+also supplies a doublet for each sign. The [June independent check](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-12-option-b-completing-the-generation.md#L161-L171) reproduced both decompositions and the five-sphere comparison.
+
+The fields come from functions, metric tensors, forms, spinors and
+vector-spinors of gravity plus flux. The presence of these representations
+leaves the gauge projection, masses, chirality and survival of the triplet,
+isospin-three-halves states and neutral quintet undetermined. A physical
+construction must impose the same twisting rule on every field.

@@ -42,36 +42,28 @@ targets); App-E (dimensional interpolation); §08 (global form).
 **Goal.** Settle kkorchestra's open fork "Which SU(3)?". Under Option A the
 CP² base carries the electroweak SU(3) and colour is absent; all prior physics
 used this reading. Under Option B the base carries colour SU(3)_c and the SO(3)
-fibre carries weak SU(2)_L. The deliverable is a claim-by-claim verdict table.
+fibre carries weak SU(2)_L. The distinction determines which fields can carry the weak current.
 
-**Conclusion.** Option B is dead on X_{1,1} as a Standard-Model carrier. There
-are three proved reasons and one inherited one:
+**Conventions (N0).** Take $H_8=\mathrm{diag}(1,1,-2)$, eigenvalue
+$q_8$, with $\lambda_8=H_8/\sqrt3$. The isotropy is
+$U(1)_{1,1}=Z(U(2))\subset S(U(2)\times U(1))\subset SU(3)$.
+The vertical $\mathfrak m_0$ and base $\mathfrak m_3$ have metric
+parameters $x_1,x_2$, with $t=x_1/x_2-1$. Use $I$ for fibre spin and
+$J=j(j+1)$ for the secular invariant.
 
-1. There is no dynamical hypercharge boson. The isometry group SU(3)×SO(3)
-   has rank 3 against the Standard Model's 4. The only hypercharge-like
-   circle, U(1)_{1,1}, is the quotiented isotropy circle and has no Killing
-   vector.
-2. There is no elementary-scalar Higgs doublet: colour-singlet weak-doublet
-   scalar harmonics do not exist for any line twist.
-3. There is no e_R among Dirac modes: colour-singlet fermions have Y = 0 or
-   sit in the lepton doublet.
-4. Witten's odd-dimension chirality no-go applies to both options.
-
-Both inherited numbers die under Option B. The rigid 1/4 becomes the free
-modulus sin²θ = (1+t)/((1+t)+k_Y). The De Vries assignment fails because the
-j = 1/2 slot is colour-charged, and the inverted assignment gives
-cos²θ = 1.287. Option A remains the only self-consistent reading of X_{1,1},
-as a colourless electroweak toy. Option B's gauge content belongs on the
-M^{pqr} family: "flip the carrier, not the labels". The continuation filled
-e_R (from gravitino components) and the Higgs (from internal tensors) at the
-level of quantum-number slots. That leaves two irreducible obstructions: no
-dynamical U(1)_Y and no chirality. It also derived an electroweak alternation
-along the D5–D6–D7 ladder and a mechanism for the D7 → D6 transition.
+**Scope.** The isometry algebra has rank three. The isotropy circle has
+zero right Killing field. The elementary function and Dirac tests cover
+specific bundles. [The matter calculation](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
+also contains tensor doublets and a charged singlet of the internal
+vector-spinor. A common rule for twists, the Betti current and the
+light spectrum is still needed ([#11](https://github.com/arivero/physres5/issues/11)).
+The six protected option B notes retain the earlier assumptions.
+For the original N0–N12 numbering see the [June note index](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/README.md).
 
 ## Valuable ideas and results
 
 1. **The De Vries assignment requires a colourless electroweak carrier.**
-   Under Option B the j = 1/2 sector consists only of colour-charged states,
+   Under Option B the untwisted j = 1/2 scalar functions carry colour,
    so reading it as the W channel breaks colour.
    *Why:* it fixes which SU(3) the physres5 labels can live in, and supports
    the colourless count of Appendix E.
@@ -96,36 +88,27 @@ along the D5–D6–D7 ladder and a mechanism for the D7 → D6 transition.
    *Bears on:* App-E.
    `notes/2026-06-11-option-b-d5d6d7-ladder.md` (N9)
 
-4. **The D7 → D6 transition is a quintet Higgsing.** The collapse is a
-   Berger-type axis squash of the fibre, and its order parameter is a weak
-   quintet (I = 2) metric modulus. Along it, W^± become massive while W⁰ stays
-   massless. Fibre charges turn into monopole flux r = 2I₃. The W^± leave
-   through a diverging vev (infinite moduli distance); the surviving U(1)
-   leaves through a diverging coupling at zero mass.
-   *Why:* the obvious geometric interpolation parameter runs off the
-   electroweak ray, because the neutral boson stays massless. This is a
-   concrete constraint on the Appendix E map χ: t_dim → t_EW.
-   *Bears on:* App-E, D-EW.
-   `notes/2026-06-12-option-b-ladder-transitions.md` (N12)
+4. **Quintet deformation.** The axial traceless fibre metric transforms
+   with $I=2$. The surviving right circle has a massless vector for
+   positive radius. This path lies outside the electroweak vacuum ray.
+   The ratio of axial and transverse inverse couplings squared scales
+   as $x_\parallel/x_\perp$. Absolute couplings depend on the volume.
 
-5. **Tower scalings at the two ends.** Near D7 the flux tower is a momentum
-   tower, M_r ∝ |r|/R. Near D6 the lowest monopole harmonic (j = |r|/2,
-   eigenvalue j(j+1) − r²/4 = |r|/2) gives M_r² ∝ |r|. Nothing in this bosonic
-   family protects linearity, which is Witten's BPS ingredient.
-   *Why:* this is the only Regge-like material in either project (M² linear in
-   the label at leading order). It is also a concrete Kaluza–Klein case where
-   a j(j+1) Casimir arrives with an isotropy subtraction.
-   *Bears on:* D-filter (branch scaling, Regge survival), A1. N12 §5b
+5. **The flux tower.** In the [ladder calculation](notes/2026-06-11-option-b-d5d6d7-ladder.md#fibre-spectrum-and-collapse)
+   the least scalar eigenvalue at $r=2I_3$ is proportional to
+   $|r|/(2x_\perp)+r^2/(4x_\parallel)$. Nonzero flux decouples toward
+   D6. Enlarging the circle suppresses the second term while the first
+   survives at fixed transverse radius. Only the vertical contribution
+   obeys a pure momentum law across the family.
 
-6. **The Higgs is forced into the internal geometry.** No elementary
-   scalar-field Higgs slot exists on any homogeneous carrier examined
+6. **Tensor candidates for the Higgs.** The function-scalar test in the stated sectors gives no Higgs on the examined carriers
    (X_{1,1}, S⁵×S², M^{111}), by the charge-locking lemma. On X_{1,1} the slot
    appears in internal tensor components (3-form and metric components).
    *Why:* the order-parameter channel h_J of a KK route should be a connection
    or tensor mode. This supports gauge-Higgs, Hosotani and CSDR readings.
    *Bears on:* D-kernel. N6 §2,
    `notes/2026-06-11-option-b-m111-carrier-test.md` (N10) §2,
-   `notes/2026-06-12-option-b-completing-the-generation.md` (N11) §3
+   [tensor decomposition](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#internal-tensors-and-twists) (N11)
 
 7. **Geometry enforces the Standard Model Z₆ charge correlation.** Y = m/6 is
    fixed by the lepton doublet. Every slot then obeys
@@ -145,11 +128,10 @@ along the D5–D6–D7 ladder and a mechanism for the D7 → D6 transition.
    *Why:* any KK, interval or G₂ route to the W/Z ratio must keep the two
    channels inside one simple factor, or derive the modulus.
    *Bears on:* A2, A3, D-kernel.
-   `notes/2026-06-11-option-b-weinberg-angle.md` (N3)
+   [N28](../IDEAS.md#3-closed-routes)
 
 9. **Complementary exclusion among carriers.** The rank-4 carriers gain the
-   hypercharge boson and lose the matter. M^{111} has no SU(2) doublets at any
-   Kaluza–Klein level, and its only massless charged colour/weak singlets are
+   hypercharge boson and lose the matter. The p = q sector tested on M^{111} has no SU(2) doublets, and its only massless charged colour/weak singlets are
    gravitini. S⁵×S² fills 2 of 7 slots. X_{1,1} has rank 3 and fills 5 of 7 in
    the Dirac sector, or all 7 once gravitino and tensor modes are included
    (N11).
@@ -175,19 +157,17 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 ## Open threads
 
 1. The D6 ↔ D5 half of the ladder: does the D5 hypercharge boson leave
-   through the vev exit or the coupling exit? N12 §4, `OPUS_IDEAS.md` #1
+   through the vacuum expectation or a change of coupling?
    [App-E]
 2. The shape of the reduced potential along the quintet direction ("hat
    formation"), seeded by the two Einstein points t = +1 (3-Sasakian) and
-   t = −3/5 (squashed). N12 §5, `OPUS_IDEAS.md` #2
+   t = −3/5 (squashed).
 3. The forced CSDR Higgs computation on X_{1,1}: the sign of the reduced
    potential on the internal-tensor doublets. `OPUS_IDEAS.md` #2 [D-kernel]
 4. The charge-locking lemma as a classification theorem over Castellani's
    list of 7D coset Einstein spaces. `OPUS_IDEAS.md` #3
-5. A protection mechanism for a linear tower in the emergence reading (the
-   missing BPS ingredient). N12 §5b [D-filter]
+5. Determine whether simultaneous transverse and axial scaling can yield a light tower including the base contribution. [D-filter]
 6. The strong-coupling fate of the surviving U(1) at the collapse endpoint.
-   N12 §4
 7. A composite (quark-bilinear) Higgs with its own custodial symmetry under
    Option B. N4 §6
 8. The postulates c = 1 and D†D = j(j+1): unchanged from kkorchestra and

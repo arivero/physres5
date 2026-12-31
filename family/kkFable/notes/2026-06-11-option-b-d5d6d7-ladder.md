@@ -16,14 +16,14 @@ completion within the family is the product/twisted-product direction
 (S⁵×S², M^{p,q,r}) — which retroactively explains the inherited "S⁵×S²
 priority" rule. (Feeds N10.)**
 
-Conventions: N0. Inputs: prior-out/TRANSITION_1D3D_5D7D.md and
-prior-out/D6_FERMION_BRIDGE.md (ladder definitions, cited); N1, N2, N6.
+Conventions in [the summary](../SUMMARY.md). Inputs: [Hopf construction](../../kkorchestra/SUMMARY.md#hopf-correspondence) and
+[fermion bridge](../../kkorchestra/out/D6_FERMION_BRIDGE.md) (ladder definitions, cited); N1, N2, N6.
 
 ## 1. Ladder data (cited)
 
 - D7: SO(3) → X_{1,1} = SU(3)/U(1)_{1,1} → CP².
 - D6: S² → Y_6 = X_{1,1}/SO(2) ≅ SU(3)/T² → CP²; fermion bridge twists:
-  base spin^c flux n (generations: ind D_n = (n²−1)/8), vertical monopole
+  base spin^c flux n (base index: ind D_n = (n²−1)/8), vertical monopole
   degree r (r = 1 weak doublet, r = 0 singlet).
 - D5: M_5(n) = S(O(n)) → CP², the unit circle bundle of the hypercharge
   line; M_5(n) ≅ S⁵/Z_n for n > 0; n = 1 is the Hopf S⁵.
@@ -177,10 +177,50 @@ self-contained prompts):
 
 ## Sources
 
-- prior-out/TRANSITION_1D3D_5D7D.md; prior-out/D6_FERMION_BRIDGE.md (ladder
+- [Hopf construction](../../kkorchestra/SUMMARY.md#hopf-correspondence); [fermion bridge](../../kkorchestra/out/D6_FERMION_BRIDGE.md) (ladder
   definitions, bridge twists (n, r), D5 collapse — all cited as proposals,
   per their own status lines).
 - archive/verification_20260531/T1.md (O(n) along U(1)_{1,1}; M_5(n) circle).
 - N1 (D7 isometry), N2 (flux-Y), N6 (exclusion theorems).
 - PRIOR-AGENTS.md (the S⁵×S² priority rule, here explained).
 - Wilking, Proc. AMS 127 (1999) (D7 maximality).
+
+## Fibre spectrum and collapse
+
+On $X_{1,1}$ the isotropy acts trivially on $\mathfrak m_0$. With
+$B$ the Killing form take the positive coefficients of $-B$ on
+$\mathbb RT_3,\mathfrak m_0^\perp,\mathfrak m_3$ to be
+$x_\parallel,x_\perp,x_2$. The left SU(3) action survives. The right
+SO(3) at $x_\parallel=x_\perp$ reduces to an axial circle when the
+coefficients differ. The traceless deformation is in the quintet of
+$\mathrm{Sym}^2(3)=1\oplus5$. Shrinking the axial orbits gives the
+flag quotient. Under the circle action a weight $I_3$ becomes a section of
+the monopole line with $r=2I_3$ in the covering convention of period
+$4\pi$. Ordinary functions on the SO(3) fibre have integer $I,I_3$ and
+even $r$. Odd $r$ requires additional bundle data.
+
+The scalar fibre Laplacian is $(R_1^2+R_2^2)/x_\perp+R_3^2/x_\parallel$
+in Hermitian-generator conventions. At fixed weight the smallest allowed
+spin is $I=|I_3|$. Therefore
+
+$$
+\lambda_{I,I_3}=\frac{I(I+1)-I_3^2}{x_\perp}+\frac{I_3^2}{x_\parallel},
+\qquad \lambda_{\min}(r)=\frac{|r|}{2x_\perp}+\frac{r^2}{4x_\parallel}.
+$$
+
+At the D6 end $x_\parallel\to0$, fixed nonzero charges have masses
+proportional to $|r|/(2\sqrt{x_\parallel})$ and decouple. This linear
+law follows kinematically. At fixed $r,x_\perp$ a large circle leaves
+the horizontal monopole contribution proportional to $|r|$ in mass
+squared. For the full gap to close, this term and the base spectrum
+also need a scaling law. The D0 comparison concerns the vertical
+momentum alone. This corrects the [original endpoint assignment](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-12-option-b-ladder-transitions.md#L164-L198).
+
+The inertia ratio $g_{T_3}^{-2}/g_W^{-2}=x_\parallel/x_\perp$ and
+the masslessness of the axial gauge field at positive radii survive
+a common normalization. With $V\propto\sqrt{x_\parallel x_\perp^2 x_2^4}$
+the unnormalized transverse inertia $x_\perp V$ also tends to zero
+at fixed $x_\perp,x_2$. A claim about absolute couplings, vector
+masses or the endpoint vacuum needs the physical frame and a potential
+for the quintet. The asymmetric collapse leaves the electroweak
+vacuum ray.

@@ -40,16 +40,15 @@ space $\X=SU(3)/U(1)_{1,1}$, an $SO(3)$ bundle over $\CP^2$ --- and work one sha
 end to end: \emph{which $SU(3)$ does the base carry, the electroweak one (Option A) or QCD
 colour (Option B)?} The answer is a tour of everything a young model builder needs from the
 old toolbox: the isometry$\to$gauge-boson rule, Weinberg's coupling-from-inertia formula,
-coset harmonics and equivariant bundles, spin$^c$ structures and charge parity, index-theorem
-generation counting --- each with the explicit Lagrangian it descends from. Option B turns out
+coset harmonics and equivariant bundles, spin$^c$ structures and charge parity, index theory for
+charged zero modes --- each with the explicit Lagrangian it descends from. Option B turns out
 to reproduce the Standard Model's charge lattice with surgical near-misses: five of seven
 matter slots land exactly, the electron singlet hides in the gravitino sector at the
 canonical-bundle twist, the Higgs is forced out of scalar harmonics into internal tensor
 components, and two obstructions remain irreducible --- there is no room for a dynamical
 hypercharge boson, and no chirality. Chasing those two through the dimensional ladder
 $D5\!-\!D6\!-\!D7$ (total spacetime $9/10/11$) reveals an electroweak alternation, a
-charge-to-flux conversion law, and a transition whose endpoint realizes, at once, the two
-ways a gauge sector can leave a theory: the vacuum running to infinity, or the coupling.
+charge-to-flux conversion law and a metric-dependent tower of charged states.
 We keep $c=1$ but write $\hb$ and $\kappa^2=8\pi G$ explicitly throughout, so the reader can
 see which statements are classical geometry and which are quantum spectroscopy.
 \end{abstract}
@@ -395,7 +394,7 @@ $W=\Delta_7\otimes m$. Decomposing (notes N11, independently verified):
 \]
 because the spinor and tangent bundles of $\X$ \emph{share the same charged doublet}
 $\mathbf 2_{\pm3}$, and $\mathbf 2\otimes\mathbf 2\to\mathbf 1$ \emph{adds the charges}:
-$3+3=6$. The resulting slot is $(\mathbf 1, 0, Y=\mp1)$ at twist $m=\pm6$: the right-handed
+$3+3=6$. The resulting slot is $(\mathbf 1, 0, Y=\pm1)$ at twist $m=\pm6$: the right-handed
 electron, at \emph{twice the lepton-doublet twist} --- in the same unit $Y=m/6$ fixed by $L$,
 with no new freedom. Three remarks make this more than a curiosity:
 \begin{enumerate}
@@ -488,12 +487,12 @@ Option-A-shaped. Colour on the $\CP^2$ isometry is, in a precise sense, the one 
 geometry refuses to subsidize fully.
 
 %======================================================================
-\section{The ladder: transitions, the two exits, and criticality}\label{sec:ladder}
+\section{Fibre collapse and the flux spectrum}\label{sec:ladder}
 %======================================================================
 
 The two irreducible obstructions live on \emph{different rungs} of Figure~\ref{fig:ladder}:
 $D5$ has the hypercharge boson; $D6$ is even-dimensional and can carry a chiral index
-(this is where the generation count $\nu_n=(n^2-1)/8$ lives --- Appendix~\ref{app:index});
+(this is where the base index $\nu_n=(n^2-1)/8$ lives --- Appendix~\ref{app:index});
 $D7$ has the weak group and the matter slots. The Standard Model, on this family, is
 \emph{phase-distributed}. That makes the transitions between rungs the central object, and
 here the 1980s technology connects to thoroughly modern questions.
@@ -511,41 +510,32 @@ $\Phi_5$ --- an order parameter that breaks $SU(2)_L\to U(1)_{T_3}$ geometricall
 Along the family $g(x_\parallel,x_\perp,x_2)$ the reduction gives (schematically but with
 every coefficient's origin visible; $V=\sqrt{x_\parallel x_\perp^2 x_2^4}\cdot v_0$)
 \[
-\mathcal L_4 = \frac{1}{2\kappa^2}R
+\begin{aligned}
+\mathcal L_4 &= \frac{1}{2\kappa^2}R
 \;-\;\frac{x_\parallel V}{4\hat\kappa^2} F^{(T_3)}_{\mu\nu}F^{(T_3)\mu\nu}
 \;-\;\frac{x_\perp V}{4\hat\kappa^2}\big|F^{(W^\pm)}_{\mu\nu}\big|^2
-\;-\;\frac{M_P^2}{2}\,(\partial\sigma)^2
+\\ &\quad-\frac{1}{2}\,(\partial\sigma)^2
 \;-\;M_W^2(\sigma)\,W^+_\mu W^{-\mu}\;-\;V(\sigma)+\dots
+\end{aligned}
 \]
 with $\sigma \propto M_P\log(x_\perp/x_\parallel)$ the canonical quintet modulus and
-$M_W^2 \propto g_2^2\langle\Phi_5\rangle^2$. The $T_3$ boson stays \emph{exactly massless}
-at every $x_\parallel>0$ (it is an isometry of the whole family); the $W^\pm$ are Higgsed by
-an $I_w=2$ vev --- which is \emph{not} the Standard-Model mechanism and protects nothing; it
-is the ladder's own, geometric, Higgsing.
+$M_W^2 \propto g_2^2\langle\Phi_5\rangle^2$ near the symmetric point.
+The $T_3$ generator remains an isometry at every $x_\parallel>0$.
+The quintet expectation breaks the other two weak generators.
 \end{examplebox}
 
-Now send $x_\parallel\to0$ (Gromov--Hausdorff collapse $\X\to Y_6$, curvature bounded) and
-watch the gauge sector leave the theory. It leaves \emph{twice, in the two inequivalent ways
-a gauge sector can leave}:
-\begin{itemize}
-\item \textbf{The vev exit.} For $W^\pm$: $g_W$ stays finite while
-$\sigma\to\infty$ --- infinite distance in moduli space, $M_W\to\infty$. The broken pair
-decouples because \emph{the vacuum runs to infinity}.
-\item \textbf{The coupling exit.} For the surviving $U(1)_{T_3}$: massless the whole way,
-but $1/g_{T_3}^2\propto x_\parallel V\to0$. The boson leaves at \emph{zero mass through
-infinite coupling}.
-\end{itemize}
-One transition, both exits, assigned by representation: broken non-abelian directions exit
-through the vacuum, the surviving abelian through the coupling. Meanwhile the \emph{quantum
-numbers} cross the transition smoothly: collapsing the circle converts the gauged $T_3$
-charge of every mode into the monopole flux label of the limit,
-\begin{equation}
-r \;=\; 2I_3 ,
-\end{equation}
-which is precisely the vertical twist of the $D6$ fermion construction. Charge lattices
-transport; gauge dynamics does not. The open dynamical question of this whole programme is
-now locatable in one sentence: \emph{what is the strong-coupling fate of the abelian factor
-at the endpoint --- confinement, duality, or absorption into the flux sector?}
+% Status: derived for the homogeneous metric, with the potential unspecified.
+The ratio of the two inertias is $x_\parallel/x_\perp$. At fixed
+$x_\perp,x_2$ both $x_\parallel V$ and $x_\perp V$ vanish at collapse.
+Only the ratio survives a common change of normalization. The axial
+isometry still protects the neutral vector for positive radii.
+The absolute coupling and the fate of the charged vectors require a
+choice of frame and a potential for the deformation.
+
+For the right circle the inherited monopole label is $r=2I_3$ in the
+$4\pi$ covering convention. For ordinary functions on $SO(3)$ both
+$I$ and $I_3$ are integral, so $r$ is even. Odd flux requires bundle
+data. This normalization transports the charge label across the quotient.
 
 \begin{figure}[t]
 \centering
@@ -554,76 +544,42 @@ at the endpoint --- confinement, duality, or absorption into the flux sector?}
 \node (D6) at (5.4,0) {\begin{tabular}{c}$Y_6$\\ \scriptsize $SU(3)$ only; $(n,r)$ flux\\ \scriptsize total $D=10$\end{tabular}};
 \node (D7) at (10.8,0) {\begin{tabular}{c}$\X$\\ \scriptsize $SU(3)\times SO(3)_W$\\ \scriptsize total $D=11$\end{tabular}};
 \draw[<-] (D5) -- node[above]{\scriptsize $S^2\to S^1$ (open half)} node[below]{\scriptsize boundary/inflow reading} (D6);
-\draw[->] (D6) -- node[above]{\scriptsize restore $S^1$: tower $M_r\sim \hb|r|/R$} node[below]{\scriptsize charge $\leftrightarrow$ flux: $r=2I_3$} (D7);
+\draw[->] (D6) -- node[above]{\scriptsize restore $S^1$: vertical momentum} node[below]{\scriptsize charge $\leftrightarrow$ flux: $r=2I_3$} (D7);
 % exits annotation
-\node[align=left] at (10.8,-1.9) {\scriptsize $D7\!\to\!D6$ exits:\\[-2pt] \scriptsize $W^\pm$: $\sigma\!\to\!\infty$ (vev)\\[-2pt] \scriptsize $U(1)_{T_3}$: $g\!\to\!\infty$ (coupling)};
+\node[align=left] at (10.8,-1.9) {\scriptsize $D7\!\to\!D6$ collapse:\\[-2pt] \scriptsize $x_\parallel/x_\perp\to0$};
 \node[align=left] at (0,-1.9) {\scriptsize $Y$ boson exists only here;\\[-2pt] \scriptsize at $D6$/$D7$ it is flux $n$.};
-\node[align=left] at (5.4,-1.9) {\scriptsize chiral index lives here:\\[-2pt] \scriptsize $\nu_n=(n^2-1)/8$ generations.};
+\node[align=left] at (5.4,-1.9) {\scriptsize chiral index lives here:\\[-2pt] \scriptsize $\nu_n=(n^2-1)/8$ components.};
 \end{tikzpicture}
-\caption{The electroweak alternation and the transitions. Restoration $D6\to D7$ passes the
-M-theory-style tower test by construction (radius modulus, infinite flux family, gap closing
-as $\hb|r|/R$); the collapse realizes the two exits; the $D6\leftrightarrow D5$ half remains
-open, organized by the same vev-vs-coupling dichotomy.}
+\caption{The electroweak alternation. Only the vertical momentum contribution
+has an inverse-radius gap. The $D5$--$D6$ transition remains open.}
 \label{fig:transitions}
 \end{figure}
 
-\subsection{Criticality: when is a jump a jump?}
+% Status: derived scalar fibre eigenvalues, with no base contribution.
+\subsection{Which end has a linear tower?}
 
-A Higgs field breaks a symmetry only when its potential \emph{has the Mexican-hat shape}; a
-parameter sliding continuously along a fixed potential changes nothing qualitative. The same
-discipline applies to dimensions. Moving along the collapse family at $x_\parallel>0$ is
-sliding a vev: nothing critical happens. The endpoint is different in kind: the dimension
-drops, the isometry group jumps, and an \emph{infinite tower} of states
-($M_r \sim \hb|r|/R$, $R\propto\sqrt{x_\parallel}$) degenerates at once. That tower is
-exactly what distinguishes a genuine dimensional transition from a mere symmetry
-restoration: Witten's IIA/M-theory jump supplied the benchmark (a radius growing with a
-modulus, an infinite charge family, masses $\sim \hb|n|/R$) \cite{Witten95}, and the
-restoration $D6\to D7$ satisfies all three ingredients \emph{literally}, because the circle
-and its momentum tower are real geometry here. In total dimension this is a $10\to11$-type
-jump: continuous control, critically discontinuous endpoint.
+In the axial metric the vertical part of the scalar Laplacian is
+$(R_1^2+R_2^2)/x_\perp+R_3^2/x_\parallel$ in Hermitian conventions.
+Use $R^2=I(I+1)$ and $R_3=I_3$. At fixed $r$, the least allowed
+$I$ is $|I_3|$, giving
+\[
+ \lambda_{I,I_3}=\frac{I(I+1)-I_3^2}{x_\perp}
+                    +\frac{I_3^2}{x_\parallel},\qquad
+ \lambda_{\min}(r)=\frac{|r|}{2x_\perp}+\frac{r^2}{4x_\parallel}.
+\]
+Thus $x_\parallel\to0$ at the $D6$ end sends every fixed nonzero
+charge to large mass, $M_r\sim\hb |r|/(2\sqrt{x_\parallel})$ in the
+fibre normalization. The linear dependence follows from the vertical
+derivative. Increasing $x_\parallel$ at fixed $x_\perp$ leaves the
+horizontal term and gives a square-root dependence at fixed charge.
+The large-charge and large-radius limits need separate treatment.
 
-Where is the hat itself? The potential $V(\sigma)$ on the invariant moduli is not flat: on
-the $t$-axis it has \emph{two} known stationary points --- the two Einstein metrics
-($t=+1$ and $t=-3/5$) --- and the collapse direction is an infinite-distance runaway, not a
-minimum. The sharp open problem, stated so a student could attack it: compute the reduced
-potential $V(x_\parallel,x_\perp,x_2)$ (its $t$-axis restriction is already in the prior
-literature of this programme), and determine which deformations --- flux $n$, curvature
-couplings, a cosmological term --- move, merge, or create its wells. That is the
-hat-formation analysis for a dimension, with the two Einstein points as its first data.
-
-\subsection{Two views of one transition: collapse and emergence}
-
-There is a question the reader should now ask, because Witten taught us all to ask it: we
-\emph{derived} the transition downward ($D7\to D6$, a collapse), but the famous version runs
-upward --- IIA string theory discovering its eleventh dimension as the coupling grows
-\cite{Witten95}. Are both views suitable here? Yes --- and the asymmetry between them is the
-last lesson of the tour.
-
-\emph{The collapse view} takes the geometry as fundamental: the momentum tower
-$M_r\sim\hb|r|/R$ decouples upward, the flux labels are the frozen memory of eaten charges.
-Every step is a theorem of the metric family.
-
-\emph{The emergence view} takes the $D6$ description as fundamental: one observes flux
-sectors labelled by $r$, notices their spectrum organizing into a tower whose gap closes as
-a modulus grows, and \emph{infers} a circle. This is exactly Witten's logic --- but his
-version had a hidden ingredient. The IIA D0-brane tower is BPS: $M_n = |n|/(g_s\ell_s)$,
-exactly linear in the charge, protected all the way to strong coupling. Here, near the $D6$
-end, the lowest monopole-sector masses scale as $M_r\propto \hb\sqrt{|r|}/R_{S^2}$ (the
-lowest monopole harmonic at $j=|r|/2$ has eigenvalue $j(j+1)-r^2/4 = |r|/2$): a
-\emph{square-root} tower. Linearity in $|r|$ holds near the $D7$ end, in the momentum
-regime; whether it survives deep collapse is precisely what supersymmetry guaranteed for
-Witten and nothing guarantees in this bosonic family. So: \emph{collapse view --- a theorem;
-emergence view --- Witten's reading minus the BPS protection}, with a well-posed open
-problem in the gap: find, or exclude, a protection mechanism for the linear tower.
-
-The gauge sector matches gratifyingly across the two readings. In IIA$\,\to\,$M the
-Ramond--Ramond photon \emph{enters from strong coupling} as $R_{11}$ grows (the inertia rule
-again: $1/g^2\propto R_{11}^3$); our $U(1)_{T_3}$ \emph{exits to strong coupling} under
-collapse. Same phenomenon, opposite orientation --- and Witten's case is the existence proof
-that the strong-coupling end of the coupling exit is physics, not pathology. Finally, the
-criticality itself is frame-dependent in a precise sense: seen from $D7$ the endpoint is a
-smooth infinite-distance limit; seen from $D6$ it is the nucleation of a new dimension ---
-one transition, read from the ordered or the disordered side.
+In the IIA comparison the D0 gap $1/(g_s\ell_s)$ closes at strong
+coupling \cite{Witten95}. Here enlarging the circle suppresses the
+vertical momentum. An emergent light tower would also need control of
+the transverse and base eigenvalues. The Einstein points $t=1,-3/5$
+on the isotropic family do not determine the potential for the axial
+deformation. Its stabilization is a separate dynamical question.
 
 %======================================================================
 \section{What the 1980s knew, in six lines}
@@ -642,20 +598,14 @@ scalar harmonic; the electron singlet lives at the canonical twist, in the gravi
 (Where the missing slots were hiding.)
 \item \textbf{Odd dimensions are vector-like.} Chirality needs an even stage or a
 singularity; in this family it lives at $D6$ and must be transported. (The wall.)
-\item \textbf{Dimensions die in two ways.} Vacuum to infinity, or coupling to infinity ---
-and one geometric collapse can realize both at once, while charges convert smoothly to
-fluxes. (The modern question hiding in the old ladder.)
+\item \textbf{The metric fixes the fibre spectrum.} A shrinking circle
+converts the weight into a flux label and lifts charged harmonics.
 \end{enumerate}
 
-The verdict on the fork itself, for the record: Option B is structurally seductive (unbroken
-colour = unbroken base isometry; the charge lattice; the breaking pattern) and dynamically
-impossible on $\X$ (no $Y$ boson, no chirality); Option A is dynamically self-consistent and
-physically sterile (no colour at all). The geometry does not choose a labelling; it sells
-two different incomplete theories, and the price list --- worked out line by line above --- is
-the pedagogy. The constructive residue is a set of well-posed problems: the strong-coupling
-fate of the collapsing abelian, the hat-formation analysis on the moduli potential, the
-boundary/inflow formulation of the $D5\leftrightarrow D6$ half, and the gravitino-borne
-electron as a feature to be tested in any future singular or fluxed completion.
+Option B requires a source for hypercharge beyond the stated isometry
+algebra and a mechanism for chirality. A common rule for twists and
+tensor modes, the fate of the axial gauge field, the reduced potential
+and the $D5$--$D6$ boundary construction are open.
 
 \appendix
 %======================================================================
@@ -698,10 +648,10 @@ $p_1(\CP^2)=3H^2$, $\int_{\CP^2}H^2=1$:
 =\frac{n^2}{8}-\frac18=\frac{n^2-1}{8}:
 \qquad n=3\to1,\quad n=5\to3 .
 \]
-One generation at the canonical twist, three at the next odd flux: generation counting is
-literally counting flux quanta on the colour base. (Under Option B these zero modes are
-coloured --- the index counts quark-like multiplets; the leptons ride the fibre spinor
-structure instead. The division of labour is itself a lesson.)
+These integers count components. At $n=5$ the three holomorphic
+sections of $\mathcal O(1)$ transform as a triplet or its conjugate
+when colour acts on the base. Counting families would require the
+multiplicity of a specified representation in a chiral spectrum.
 
 %======================================================================
 \begin{thebibliography}{99}
@@ -741,12 +691,9 @@ compactifications}, hep-th/9912277.
 
 \vspace{1em}
 \noindent\rule{\textwidth}{0.4pt}\\
-{\small\emph{Provenance.} This document compiles the kkFable derivation notes
-N0--N12 (workspace \texttt{notes/}, ledger \texttt{notes/OPTION-B-VERDICTS.md}), which carry
-the full expansion blocks, counterargument passes, kill criteria, and two independent
-verification passes per load-bearing claim. Sources used beyond the inherited corpus are
-digested in \texttt{sources-local/}. No computer algebra was used in this run; the
-representation-theoretic identities were verified independently by a second model acting as
-a pencil-and-paper collaborator.}
+{\small\emph{Provenance.} The
+\href{https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes}{June collection}
+preserves the original numbering. The matter and ladder notes contain
+the tensor decompositions and the corrected fibre spectrum.}
 
 \end{document}

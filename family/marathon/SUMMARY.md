@@ -17,7 +17,7 @@ branch scaling, Regge intercept survival, SUSY-QM origin.
 - **Method:** written by Claude Fable 5 with no code execution allowed, so every
   closed form was derived symbolically and every decimal computed by hand.
   Two other models checked the work:
-  - a Claude Sonnet subagent verified the bibliography (`refs_notes.md`);
+  - a Claude Sonnet subagent verified the bibliography ([reference annotations](refs.bib));
   - GPT-5.5, run through the Codex CLI, refereed `draft_v1.tex` adversarially
     (`referee_gpt55.md`).
 
@@ -170,7 +170,7 @@ branch scaling, Regge intercept survival, SUSY-QM origin.
 
     *Why:* any significance claim must price these choices.
     *Bears on:* physres5's status and tests section.
-13. **Attribution trace** (`refs_notes.md`, `refs.bib`). The line runs:
+13. **Attribution trace** ([reference annotations](refs.bib)). The line runs:
     - from H. de Vries's Physics Forums post #44 of November 2004 (thread "All
       the lepton masses from G, π, e"; the permalink was live on 2026-07-02),
     - through de Vries–Rivero, hep-ph/0503104,

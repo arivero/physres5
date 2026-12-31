@@ -28,8 +28,8 @@ intercept survival, SUSY-QM origin).
 - **Two tracks.** A Codex track wrote about 100 gate notes, 23 progress
   reports (2026-05-25 01:30 to 2026-05-26 17:56), an early article
   `devries-kk-article.tex` (17 pp) and the final 80-page `codexVersion.tex`.
-  A Claude track wrote the 48-page `claudeFinal.tex` (2026-05-25 12:08) and
-  then the PRL companion (4-page Letter, 7-page Supplemental Material).
+  A Claude track wrote the 48-page [Claude draft](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex) (2026-05-25 12:08) and
+  then the [PRL companion](https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/prl-devries-electroweak) (4-page Letter, 7-page Supplemental Material).
 
 - **Relation to siblings.** `dv2/prior-work/` is a snapshot of this workspace
   taken 2026-05-25 12:14: 74 files identical, 18 in older versions, and one
@@ -52,13 +52,10 @@ threshold window.
 
 **Final conclusion.**
 
-1. The workspace gives a clean *conditional* construction of A1. Take one
-   first-order map `A_j=sum_a T_a^(j) (x) e_a` with `A_j^dag A_j = J`. Add
-   its own auxiliary Schur term to get the block
-   `[[0,A^dag],[A,-A A^dag]]`. On `V_j (+) Im A_j` this block projects
-   exactly onto `[[0,sqrt J],[sqrt J,-J]]`. The negative diagonal has
-   coefficient `c=1` if one assumes a single Stueckelberg portal with unit
-   current metric. Nothing in the workspace derives that assumption.
+1. For $A_j^\dagger A_j=J$ the block on $V_j\oplus\mathrm{im}\,A_j$
+   has off-diagonal $\sqrt J$. A difference of energies with a common
+   norm also supplies $-A_jA_j^\dagger$. A single mixing leaves its
+   diagonal coefficient free. See [the corrected derivation](../../manuscript/sections/E_signed_currents.tex).
 
 2. The Claude track stated this as a normal-form theorem: four axioms force
    A(J) uniquely. It went further. It read the negative branch as the
@@ -90,11 +87,7 @@ principles against it.
    - On `V_j (+) Im A_j`, `H_j=[[0,A_j^dag],[A_j,-A_j A_j^dag]]` projects
      exactly onto A(J). The condition `tr = det = -J` is equivalent to
      `c=1`.
-   - This is the only operator-level construction of A1 in the lineage. It
-     reads directly as physres5's kernel entries `Sigma_hh=0`,
-     `Sigma_aa=J`, `Sigma_ha Sigma_ah=J`.
-   - Files: `d10-current-schur-action-gate.md`,
-     `d10-boundary-schur-devries-block.md`, PRL Supplemental Sec. III.
+   - The [boundary manuscript](devries-regge-kk-research-project/codexVersion.tex) gives the operator and its extra diagonal assumption.
    - *Bears on:* A1, D-kernel.
 
 2. **Rigidity controls.**
@@ -104,8 +97,7 @@ principles against it.
      Sugawara `L0` weighting (`c=1/2`) gives 0.3014.
    - Any source route therefore has to land on the unshifted algebraic
      Casimir.
-   - Files: `claudeFinal.tex` Sec. 8 and App. G,
-     `d10-current-action-normalization-gate.md`, PRL Supplemental Sec. IV.
+   - See the [coefficient comparison](#coefficient-and-geometry) and the [current metric](devries-regge-kk-research-project/d10-current-action-normalization-gate.md).
    - *Bears on:* A1, D-kernel, D-filters (a square-root operator whose
      square is a curvature-shifted Laplacian fails).
 
@@ -117,7 +109,7 @@ principles against it.
      `j(j+1)/(k+2)`.
    - This is the lineage's only mechanism that both truncates the channel
      set and supplies the unit Casimir.
-   - File: `regge-evidence-memo.md`.
+   - File: [current normalization](devries-regge-kk-research-project/d10-current-action-normalization-gate.md).
    - *Bears on:* A1, A3, D-filters (the finite branch removes `j=3/2`).
 
 4. **Borel-Weil weak sectors and photon protection.**
@@ -125,7 +117,7 @@ principles against it.
      neutral section with `Q eta_0 = 0` keeps the photon massless.
    - Borel-Weil alone gives the whole tower: it supplies the labels but
      does not select them.
-   - Files: `d6-connes-electroweak-hessian-test.md`, `codexVersion.tex`
+   - Files: `codexVersion.tex`
      Sec. 2.
    - *Bears on:* A3, D-assign.
 
@@ -136,8 +128,7 @@ principles against it.
    - So the W label `J=3/4` is the doublet Casimir, not the literal
      broken-vacuum orbit norm. Any map from `x_+(3/4)` to the W pole must
      carry an explicit branch-quotient conversion.
-   - Files: `conversation-harvest-gaps.md`,
-     `d6-connes-electroweak-hessian-test.md`.
+   - Files: [electroweak assignment](../IDEAS.md#4-assignment-and-the-electroweak-ray-a3-d-assign).
    - *Bears on:* A3, D-assign.
 
 6. **Finite-sheet (Connes) dictionary and a signature test.**
@@ -145,12 +136,12 @@ principles against it.
      `m_H^2 = 4 lambda_F v_F^2`, and the standard W/Z/photon Hessian.
    - The Schur interface Hessian has `det = tr = -J`. It therefore cannot be
      identified with the Higgs-potential Hessian.
-   - File: `connes-finite-hessian-schur-comparison.md`.
+   - File: [claim ledger, C101](devries-regge-kk-research-project/claim-ledger.md).
    - *Bears on:* D-partner (the scalar functional for `x_-` must live
      elsewhere), D-assign.
 
 7. **Global form at the D9 endpoint.** Explicit `Z6 -> Z3` charge-lattice
-   descent to `(SU(3)_c x U(1)_Q)/Z3`. File: `d9-q-global-form-gate.md`.
+   descent to `(SU(3)_c x U(1)_Q)/Z3`. File: [claim ledger, C20 and C98](devries-regge-kk-research-project/claim-ledger.md).
    *Bears on:* physres5 Sec. 8, D-partner (the alpha endpoint needs the
    charge lattice).
 
@@ -160,7 +151,7 @@ principles against it.
      needs the absolute lengths.
    - The de Vries angle becomes the charged-channel target
      `u = L_2^2/L_Y^2 = tan^2 theta = 0.2871691363`.
-   - File: `alpha-em-prediction-and-history.md`.
+   - File: [claim ledger, C15](devries-regge-kk-research-project/claim-ledger.md).
    - *Bears on:* D-partner, D-assign (the ray needs `g'/g` as an output).
 
 9. **Partner-branch identities.**
@@ -176,7 +167,7 @@ principles against it.
     - `sin^2(j_a,j_b) = 1 - x_+(J_a)/x_+(J_b)` gives 0.30684 for
       `(1/2,3/2)`, 0.10778 for `(1,3/2)` and 0.34852 for `(1/2,2)`.
     - A retained `j=3/2` state sits at 96.54 GeV.
-    - File: `claudeFinal.tex` App. G.
+    - File: [Claude draft](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex) App. G.
     - *Bears on:* D-filters.
 
 11. **Hosotani single-coupling route.**
@@ -190,7 +181,7 @@ principles against it.
     - *Bears on:* A1, D-kernel, D-partner (a Wilson-line scalar as a
       candidate for `F_sc`).
 
-12. **Idea catalogue** (`conversation-harvest-gaps.md`, 34 items dropped by
+12. **Idea catalogue** ([original conversations](../IDEAS.md#11-questions-from-the-original-conversations), 34 items dropped by
     the first harvest). Those relevant to physres5:
     - G2: de Vries as a pole-mass secular condition (A2).
     - G5: the curl `*d` on coexact one-forms of `S3`, a first-order square
@@ -212,6 +203,38 @@ principles against it.
 
 See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and scope of each exclusion.
 
+## Coefficient and geometry
+
+For $X_+(J;c)=(\sqrt{c^2J^2+4J}-cJ)/2$, form the angle from the ratio
+of the positive roots. The original scan held the mixing fixed while
+varying the negative diagonal. The slope at one is −0.140.
+
+| c | 0.50 | 0.90 | 0.95 | 1.00 | 1.05 | 1.10 |
+|---|---:|---:|---:|---:|---:|---:|
+| sin²θ | 0.3014 | 0.2375 | 0.2302 | 0.2231 | 0.2162 | 0.2095 |
+| tan²θ | 0.4314 | 0.3114 | 0.2990 | 0.2872 | 0.2758 | 0.2650 |
+
+The [archived comparison](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/claudeFinal.tex#L780-L795) used a running-width input. See Sec. III of the active manuscript for the pole test.
+
+The choice of CP² × CP¹ uses minimal coset factors. A classification would
+have to test the effective gauge group of nontrivial CP¹ fibrations, the
+flag SU(3)/T², (CP¹)³ and S² × S⁴. The flag alone lacks the separate weak
+SU(2). The diagonal connection and its charge normalization $y=6Y$
+require extra bundle data. In an unbroken direct product any invariant
+bilinear pairing a weak generator with Y vanishes, since every generator
+of the simple factor is a sum of commutators and $[T_a,Y]=0$.
+A mixed response after breaking needs its own operator and the
+[neutral-current test](https://github.com/arivero/physres5/issues/21).
+
+Freund–Rubin spectra of the form $M^2/m^2=A C_2+B\pm D\sqrt{C_2+E}$
+motivate a two-mode reduction with mixing proportional to $\sqrt{C_2}$.
+The flux and curvature shifts must be calculated. In the quoted seven-sphere
+example with the Hodge Laplacian the combination is
+$\Delta_1+12m^2\pm6m\sqrt{\Delta_1+4m^2}$.
+On the three-sphere the unshifted factor comes from the scalar gradient.
+The transverse curl squared carries $4J+1$. The spin and normalization
+tests are independent of selecting a compact manifold.
+
 ## Open threads
 
 - **The coefficient lock (A1).** Gate G1 ("derive the boundary/current
@@ -223,11 +246,11 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
   current.
 
 - **Absolute alpha from `L_Q`** (D-partner). The diagnostic
-  `L_Q^2/L_2^2 = 64` needs `k_alpha = 4.648` for closure.
+  `L_Q^2/L_2^2 = 64` exceeds the historical `k_alpha = 4.648`. See the [two subtraction branches](devries-regge-kk-research-project/claim-ledger.md#neutral-current-reconstruction).
 
 - **Hosotani coefficients** `(f_H^2, mu_Gamma, w_H)` and the potential
   `V_H`. The model values in the note (`cos x_* = -8/33`, `x_full = 1.8377`)
-  assume equal charged amplitudes.
+  assume equal charged amplitudes and a positive Fourier coefficient. The periodic boson has the opposite sign. See [#13](https://github.com/arivero/physres5/issues/13).
 
 - **Full finite spectral triple with fermions** (gate G10).
 

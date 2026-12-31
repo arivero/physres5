@@ -29,8 +29,7 @@ Source names are the folder names under `family/`.
 2. **Complete the attribution.** The bibliography cites Rivero,
    hep-ph/0606171, only. Add H. de Vries, Physics Forums post #44, November
    2004 (thread "All the lepton masses from G, π, e"), and de Vries–Rivero,
-   hep-ph/0503104. A verified record is in `marathon/refs.bib` and
-   `marathon/refs_notes.md`. For the Regge framing of Sec. 6, Veneziano
+   hep-ph/0503104. A verified record is in [the marathon bibliography](marathon/refs.bib). For the Regge framing of Sec. 6, Veneziano
    (1968) and Chew–Frautschi are the primary sources (physres6 reference
    audit); Sec. 6 now cites them through Tong's notes.
 3. **Price the coincidence.** A trials-corrected look-elsewhere statement is
@@ -114,7 +113,7 @@ constraint on the unit requires an independent scale measurement.
 
 1. The single-portal block H_j = [[0, A†],[A, −AA†]] on
    V_j ⊕ Im A_j with A†A = J is an algebraic construction
-   (chats-regge-kk, PRL supplement). A mixing αA and diagonal −g²
+   ([boundary manuscript](chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex)). A mixing αA and diagonal −g²
    give x² + g²x − α²J = 0. Eliminating the second field leaves one
    field, so the claimed retained block needs another interaction.
 2. Relative-gain Hessian: the gain E(q,0) − E(q,p) with
@@ -343,7 +342,7 @@ Each result applies under the assumptions in its row. Follow the proof links to 
    difference, a finite trace, a constraint or saddle action, a
    determinant/gluing source, or the disk-level Hom one-square term from the
    Payen endpoint action with D8 DBI/WZ (kkorchestra thread 1; dvFable
-   candidate (i); dv2; weak §6.2; chats-regge-kk gate G1).
+   candidate (i); dv2; weak §6.2; the boundary quadratic action).
 3. The squashed-S³ computation (physres6 `OPUS_IDEAS` #1): **done
    2026-09-23**, verdict in `calculations/squashed_s3_verdict.md`. Curvature
    and Wilson lines cannot give −J, and squashing only moves the labels. The
@@ -368,3 +367,25 @@ Each result applies under the assumptions in its row. Follow the proof links to 
 9. Lean formalization of Sec. 1 (physres5 `OPUS_IDEAS.md` #2).
 10. Global form and line operators: whether any global form admits j = 3/2
     while keeping the assignment (dvFable candidate (g)).
+
+## 11. Questions from the original conversations
+
+The identifiers refer to the [conversation index and extracts](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/chats-regge-kk/devries-regge-kk-research-project/conversation-harvest-gaps.md). Each entry is a proposal. Numbers after the conversation ID are line ranges in the original transcript.
+
+| ID | Conversation | Question to retain |
+|---|---|---|
+| G4 | 09:408–493 | Can Freund–Rubin flux mixing of form degrees give √J while curvature fixes the diagonal −J? Compare $M^2=\Delta_L-4m^2$ with the required dimensionless trace and determinant. |
+| G8 | 01:9889–9909, 10221–10292 | Test the EPJC footnote charge lift $Q=(2Y_1/3-Y_2)/5$. Which kinetic metric glues this line to $T_3+Y$? |
+| G9 | 01:3177, 3316–3403 | In the lens space $L(6,q)$, can a Heegaard gluing fix rational mixing of $T_3$ and $Y$? Only $q=1$ was used. |
+| G10 | 15:347–628 | Sample the two spins at $(q/2,p)$ and form $s^2_{q,p}=1-x_+(J(q/2))/x_+(J(p))$. The point $(1,1)$ is the proposed pair. Test the $p^{-3}$ spacing for neighbouring high spins. |
+| G11 | 06:2348, 2655–2663, 3765 | Compare the Koide and Sumino square-root mass weights with the matrix element √J. Which operator would relate them? |
+| G12 | 06:2341–2351 | Compare generation proposals using division algebras, $J_3(\mathbb O)$ and triality, the $\mathbb Z_{16}$ anomaly and symmetric mass generation, or p-adic and adelic structures. |
+| G13 | 10:9–11, 325–327 | What charge would an emergent electromagnetic current see for a proposed −4/3 chiral state? Test the dark matter interpretation against that coupling. |
+| G14 | 07:11, 314–471, 538–621 and 15:11, 169–345 | Equal massive poles lie outside the fixed de Vries ray. Distinguish M-circle reduction from the weak-circle duality or open projection by the D0 tower and Neumann zero mode. |
+| G18 | 09:569–678, 1413–1478 | Can a Sen-type tachyon condensate connect an intercept scale near 100 GeV to a hadronic slope near $(1\,\mathrm{GeV})^{-2}$? The assignment of $1/\alpha=135.3$ to the lower scale needs matching. |
+| G19 | 04:800–973 | The quoted Torrente–Luján NNLO boundary gives 123.19 and 177.81 GeV. Compare with branch magnitudes 122.39 and 176.16 and with the 2026 inputs 125.13(11) and 172.60 GeV. |
+| G24 | 01:5337–5343, 7091–7111, 7235–7239 | Check scalar $y+r=0$ and vector $y+\eta+r=0$ modulo six. Exact matching requires cancellation of a Berger term $d y^2$. |
+| G28 | 01:6113–6181, 7788–7884 | Separate the historical ratio residual of order $10^{-4}$ from a common scale threshold of order 2.4%. Test the latter with independent charge and muon matching. |
+| G31 | 06:875–881 | Test Zimmermann reduction in a finite unified theory via RG-invariant functions $g_i(g), y(g), \lambda(g)$. |
+| G33 | 01:9992–10058, 10373–10391 | Ask whether protections $P_D$ for the top and $P_M$ for neutrinos meet at $K_6$ with M2 and M5 charges in $\Lambda^3\mathbf9$ of dimension 84. |
+| G34 | 16:968–998, 1099–1135, 1209–1221 | Test the positive-flavour solution of $r=2p-1$, $(p-r)^2=1$ with $p=2,r=3$, a spectator top, an $SO(32)\to SU(5)$ interpretation, a +4/3 diagnostic and ordered $(Y,T_3)$ pairs. |

@@ -43,7 +43,7 @@
 \maketitle
 
 % CONTROL: Proof gates for this manuscript are recorded in
-% codexVersion-proof-gates.md. Keep gate lists, completion audits, and task
+% claim-ledger.md. Keep gate lists, completion audits, and task
 % bookkeeping outside the typeset text.
 
 \begin{abstract}
@@ -237,7 +237,7 @@ Thus the physical normalization is the statement
 \]
 
 % CONTROL: The derivation of the D10 current metric is gate 3 in
-% codexVersion-proof-gates.md.
+% claim-ledger.md.
 
 \section{The Stueckelberg Normalization}
 
@@ -270,41 +270,25 @@ The single-coupling condition is the equality
   \beta_{\rm diag}=\alpha_{\rm mix}^2.
 \]
 
-\begin{proposition}[Stueckelberg Schur normalization]
+% Status: derived conditional form. A single mixing does not fix c.
+\begin{proposition}[Normalization of the retained block]
 \label{prop:stueckelberg}
-Suppose the order-parameter scalar \(\phi\) in the spin-\(j\) sector has
-vanishing fluxless mass and couples to the background through a single
-Stueckelberg coupling
+Let \(A_j^\dagger A_j=J\) and retain both amplitudes with canonical
+metrics. The difference of energies
+\(\|\phi\|^2-\|\phi-A_j^\dagger a\|^2\) gives the block
 \[
-  a^\dagger A_j\phi+\hbox{h.c.},
-\]
-where the same \(A_j\) satisfies \(A_j^\dagger A_j=J\).  The reduced
-fluctuation block is the single-operator Schur completion
-\[
-  \begin{pmatrix}
-  0&A_j^\dagger\\
-  A_j&-A_jA_j^\dagger
-  \end{pmatrix},
-\]
-and the coefficient in the deformed block is
-\[
-  c=1.
+  \begin{pmatrix}0&A_j^\dagger\\ A_j&-A_jA_j^\dagger\end{pmatrix}.
 \]
 \end{proposition}
-
 \begin{proof}
-The fluxless diagonal term of \(\phi\) vanishes by hypothesis.  The single
-coupling gives the mixing operator \(A_j\).  The rank-one self-energy generated
-by the same coupling is \(-A_jA_j^\dagger\), so projection to
-\({\rm Im}\,A_j\) gives the block
-\[
-  \begin{pmatrix}
-  0&\sqrt J\\
-  \sqrt J&-J
-  \end{pmatrix}.
-\]
-The ratio of the diagonal coefficient to the square of the off-diagonal
-coefficient is therefore \(1\).
+Expansion gives \(2{\rm Re}\langle a,A_j\phi\rangle-\|A_j^\dagger a\|^2\).
+On the normalized image the off-diagonal entry is \(\sqrt J\) and the
+last diagonal entry is \(-J\). The common norm fixes \(c=1\) in
+this functional. A single mixing of strength \(\alpha\) with diagonal
+\(-g_0^2\) has polynomial \(X^2+g_0^2 X-\alpha^2J\).
+Eliminating \(a\) leaves only the scalar form
+\(\alpha^2\|A_j\phi\|^2/g_0^2\). The retained diagonal requires its
+own action term.
 \end{proof}
 
 The same one-coupling pattern has a standard higher-dimensional home in
@@ -321,9 +305,8 @@ Thus the gauge--Higgs coupling uses the algebraic current operator
   A_j=\sum_aT_a^{(j)}\otimes e_a,\qquad A_j^\dagger A_j=J.
 \]
 The shifted curl eigenvalue belongs to the cotangent-bundle control operator;
-the gauge--Higgs coupling supplies the bare-Casimir normalization needed by the
-Schur block.  The Schur completion itself is then the D10 boundary/current
-statement.
+the bare Casimir describes the algebraic current. The local action must still
+supply the retained quadratic form.
 
 The coefficient test is local.  Let
 \[
@@ -341,9 +324,10 @@ where \(e_a\) is the same current frame used in \(A_j\).  Then
   \qquad
   \frac{\partial^2U_H}{\partial\xi^a\partial\xi^b}\bigg|_0
   =
-  -\mu_\Gamma^2T_a^{(j)}T_b^{(j)}.
+  -\frac{\mu_\Gamma^2}{2}\{T_a^{(j)},T_b^{(j)}\}.
 \]
-Thus the Wilson-line expansion gives
+For a constant normalized generator along the path, the contracted
+second derivative gives the following expansion coefficients,
 \[
   \alpha_{\rm mix}=\mu_\Gamma,\qquad
   \beta_{\rm diag}=\mu_\Gamma^2,\qquad
@@ -358,8 +342,8 @@ the first two insertions on \(\eta_0\) vanish.  The Hosotani cycle must
 therefore come from the retained transverse weak/current or Chan--Paton
 boundary-complex sector.
 
-The proposition separates two issues.  The ratio \(c=1\) follows from the
-single Stueckelberg Schur structure.  The de Vries number additionally uses the
+The proposition assumes a common norm for the two energies. The Wilson
+coefficients alone do not establish this assumption.  The de Vries number additionally uses the
 bare-Casimir argument \(J\) in \(\Xp(J)\).  The curvature-shifted alternatives
 provide numerical controls:
 \[
@@ -466,7 +450,7 @@ and the endpoint group is
 
 % CONTROL: Detailed finite-triple audits live in
 % connes-kk-higgs-vacuum-bridge.md,
-% connes-finite-hessian-schur-comparison.md, and
+% claim-ledger.md, and
 % connes-determinant-one-full-lift-audit.md.
 
 \section{Finite-Higgs Sheet And Scalar Vacuum}
@@ -642,7 +626,7 @@ The reduced radial coefficient skeleton retained for the one-scale pass is
 The stationary calculation must pair this HKT scaling block with the finite
 quartic \(V_F\) and the localized boundary term \(V_\Gamma\).
 % CONTROL: Coefficient extraction and the stationarity proof remain in
-% d10-one-scale-potential-gate.md and project-status-gates-audit.md.
+% d10-one-scale-potential-gate.md and claim-ledger.md.
 The gauge Hessian uses the same vacuum vector:
 \[
   K_{AB}^{\rm gauge}
@@ -780,7 +764,7 @@ Its null eigenvector is proportional to \((L_2,L_Y)\), giving
 \]
 and its nonzero eigenvalue is \(M_Z^2=(C^2v_{\rm EW}^2/4)G_{\rm EW}\).
 % CONTROL: Boundary-frame neutral matrix propagation is audited in
-% codexVersion-proof-gates.md and progressReport10.tex.
+% claim-ledger.md and progressReport10.tex.
 The localized boundary frame admits a general neutral length matrix
 \[
   {\cal L}_{\Gamma}
@@ -1858,7 +1842,7 @@ of the internal boundary image gives
 The complement gap can then be written as \(M_\perp^2=\lambda_{\perp,j}\)
 up to the common boundary kinetic normalization.
 % CONTROL: Complement-kernel and density audit lives in
-% codexVersion-proof-gates.md.
+% claim-ledger.md.
 With the shared density, the finite projector acts fibrewise:
 \[
   {\cal H}_{\Gamma,j}
@@ -1964,7 +1948,7 @@ block on \(V_j\oplus{\rm Im}\,A_j\).  The orthogonal image complement is
 gapped by \(M_\perp^2\).
 
 % CONTROL: The concrete derivation of y, its sign, and its coefficient lives
-% in codexVersion-proof-gates.md and the D10 boundary notes.
+% in claim-ledger.md and the D10 boundary notes.
 
 \section{RR/Current Boundary Length}
 
@@ -3668,7 +3652,7 @@ Equivalently,
 Thus \(R_\Gamma\) is the direct threshold-suppression coordinate for this
 localized row.
 % CONTROL: The auxiliary ratio chi_H tracks the local Hosotani scale match.
-% It belongs to codexVersion-proof-gates.md, the Hosotani auxiliary note,
+% It belongs to claim-ledger.md, the Hosotani auxiliary note,
 % and connes-kk-scale-normalization-bridge.md.
 An endpoint trace metric therefore gives
 \[
@@ -4737,13 +4721,15 @@ take the localized oscillator block to have eigenvalues
   \qquad
   \ell\in\mathbb Z,
 \]
-on \(P_r^\chi\otimes E_\chi\).  The Euclidean complex-boson Gaussian gives
-the positive one-loop sign
+on \(P_r^\chi\otimes E_\chi\).  For the proposed interior minimum the required Fourier sign is
 \[
   \sigma_\chi=+1.
 \]
-After Schwinger parameterization and Poisson resummation, the
-angle-dependent term is
+For a periodic complex boson, the Schwinger representation of the log
+determinant has a minus sign. Its curvature at the proposed interior
+extremum has the opposite sign. The calculation below is conditional
+on a tower giving the displayed positive coefficient. Its angle-dependent
+term is
 \[
   V_\chi(x)
   =
@@ -7777,8 +7763,8 @@ A D10 realization that hosts the branch operator supplies the displayed
 boundary system.  The absolute electromagnetic normalization, the neutral
 mass, and the Schur coefficient are outputs once \({\cal B}_\Gamma\) is
 computed.
-% CONTROL: Candidate-filter audits remain in codexVersion-proof-gates.md,
-% project-status-gates-audit.md, and progressReport10.tex.
+% CONTROL: Candidate-filter audits remain in claim-ledger.md,
+% claim-ledger.md, and progressReport10.tex.
 
 \begin{proposition}[Boundary-current closure constraint]
 \label{prop:d10currentunit}
@@ -7815,7 +7801,7 @@ finite \(\SU(2)\) Casimir \(\sum_aT_a^{(j)}T_a^{(j)}=j(j+1)\bm1\).
 \end{proof}
 
 % CONTROL: Derive theta_Gamma^a, dnu_Gamma, and L_2,Gamma from the localized
-% D10 boundary action in codexVersion-proof-gates.md and Report 10.
+% D10 boundary action in claim-ledger.md and Report 10.
 
 \section{Product-To-Flag Interface}
 

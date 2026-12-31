@@ -6,20 +6,20 @@ This memo records what the classical KK sources currently prove or constrain. It
 
 ## Sources Actually Inspected
 
-The PDFs are scanned, so the first pass used page-image inspection rather than full OCR.
+The original audit inspected page images of the scans. File names in the table identify sources in the upstream collection.
 
 | Source | Local file | Inspected pages | Evidence extracted |
 |---|---|---:|---|
-| R. Coquereaux and A. Jadczyk, "Harmonic expansion and dimensional reduction in G/H Kaluza-Klein theories," CERN-TH-4023/84, Class. Quantum Grav. 3 (1986) 29-42. | [coquereaux-jadczyk-1986-harmonic-expansion-gh-kk.pdf](references/classical-kk-1980s/coquereaux-jadczyk-1986-harmonic-expansion-gh-kk.pdf) | 1-4 | Generalized Peter-Weyl/Frobenius harmonic expansion for matter fields, tensor/spinor reduction, Laplace and Dirac operators, and the `N(H)/H` gauge issue. |
-| A. Jadczyk, "On the effective gauge group from G/H spontaneous compactification," CERN-TH-4332/85. | [jadczyk-1985-effective-gauge-group-gh.pdf](references/classical-kk-1980s/jadczyk-1985-effective-gauge-group-gh.pdf) | 1-4 | Two reduction schemes: a `G`-invariant scheme with `N(H)/H` gauge bosons, and a non-`G`-invariant scheme with a larger local effective group involving `N(H)/H` and `Aut G`. Also confirms non-unique truncation. |
-| R. D'Auria and P. Fre, "On the spectrum of the N=2 SU(3) x SU(2) x U(1) gauge theory from D=11 supergravity," CERN-TH-3861, Class. Quantum Grav. 1 (1984) 447-468. | [dauria-fre-1984-spectrum-su3-su2-u1-d11.pdf](references/classical-kk-1980s/dauria-fre-1984-spectrum-su3-su2-u1-d11.pdf) | 1-4 | D=11 Freund-Rubin compactification with `SU(3) x SU(2) x U(1)` and `N=2`, spectra on `M^{pqr}` spaces, an extra `U(1)` vector multiplet from `B_2=1`, and explicit warning that full towers/multiplets matter. |
-| M. J. Duff, "Modern Kaluza-Klein Theories," Imperial/TP/83-84/45, lectures delivered at the Kaluza-Klein Workshop, Chalk River, August 1983. | [duff-1984-modern-kaluza-klein-theories-kek-8408052.pdf](references/classical-kk-1980s/duff-1984-modern-kaluza-klein-theories-kek-8408052.pdf) | 1-5 | States the three possible KK origins of spin-1 gauge bosons: metric/isometry fields, spin-connection/tangent-space composite fields, or higher-dimensional Yang-Mills fields inserted by hand. Also records Witten's `d=11` max/min observation and focuses attention on `S^7`, `M^{pqr}`, and broken vacua. |
-| S. Weinberg, "Charges from Extra Dimensions," Phys. Lett. B 125 (1983) 265-269. | [weinberg-1983-charges-from-extra-dimensions-inspire.json](references/charge-normalization/weinberg-1983-charges-from-extra-dimensions-inspire.json) | abstract metadata | Gives the rms-circumference prescription for calculating gauge couplings from compact dimensions. This is the source-backed form of the `D=9` alpha gate. |
-| Z. F. Ezawa and I. G. Koh, "Are the SU(3) X SU(2) X U(1) Interactions From the D=11 Supergravity the Strong and Electroweak Interactions?", Phys. Lett. B 142 (1984) 153-156. | [ezawa-koh-1984-d11-su3-su2-u1-couplings-inspire.json](references/charge-normalization/ezawa-koh-1984-d11-su3-su2-u1-couplings-inspire.json) | abstract metadata | Reports that direct `D=11` supergravity coupling strengths are drastically different from extrapolated strong/electroweak strengths. This is a warning against declaring raw `M^{pqr}` isometry matching successful. |
-| D. Bailin and A. Love, "Coupling Constant Ratios From the Kaluza-Klein Manifolds M(pqr)," Phys. Lett. B 144 (1984) 359-364. | [bailin-love-1984-mpqr-coupling-ratios.pdf](references/charge-normalization/bailin-love-1984-mpqr-coupling-ratios.pdf) | equations 52, 54, 55 | Gives the `M^{pqr}` coupling-ratio formulas used in [mpqr-weak-angle-scan.md](mpqr-weak-angle-scan.md). The formulas allow close weak-angle matches but do not select the labels. |
-| B. L. Hu and T. C. Shen, "Weak Angle From Kaluza-Klein Theory With Deformed Internal Space," Phys. Lett. B 178 (1986) 373-378. | [hu-shen-1986-weak-angle-deformed-internal-space-inspire.json](references/charge-normalization/hu-shen-1986-weak-angle-deformed-internal-space-inspire.json), [hu-shen-1986-weak-angle-digitalcommons.html](references/charge-normalization/hu-shen-1986-weak-angle-digitalcommons.html) | abstract metadata | Establishes a classical-KK precedent in which an electroweak coupling ratio is related to an internal deformation/shape parameter. The exact formula remains missing until the full paper is obtained. |
-| M. J. Duff, "Supergravity, Kaluza-Klein and superstrings," CERN-TH-4568/86. | [duff-1986-supergravity-kk-superstrings.pdf](references/classical-kk-1980s/duff-1986-supergravity-kk-superstrings.pdf) | 1-2 | Reviews the merger of supergravity/KK with string theory and notes applications of KK techniques to strings on group manifolds. |
-| M. J. Duff, B. E. W. Nilsson, C. N. Pope, and N. P. Warner, "Kaluza-Klein approach to the heterotic string (II)," CERN-TH-4357/86. | [duff-nilsson-pope-warner-1986-kk-heterotic-string-ii.pdf](references/classical-kk-1980s/duff-nilsson-pope-warner-1986-kk-heterotic-string-ii.pdf) | 1-2 | Heterotic gauge bosons can be approached through a KK compactification of a higher-dimensional bosonic string on group manifolds `SO(32)` or `E8 x E8`; consistency requires scalar fields. |
+| R. Coquereaux and A. Jadczyk, "Harmonic expansion and dimensional reduction in G/H Kaluza-Klein theories," CERN-TH-4023/84, Class. Quantum Grav. 3 (1986) 29-42. | `coquereaux-jadczyk-1986-harmonic-expansion-gh-kk.pdf` | 1-4 | Generalized Peter-Weyl/Frobenius harmonic expansion for matter fields, tensor/spinor reduction, Laplace and Dirac operators, and the `N(H)/H` gauge issue. |
+| A. Jadczyk, "On the effective gauge group from G/H spontaneous compactification," CERN-TH-4332/85. | `jadczyk-1985-effective-gauge-group-gh.pdf` | 1-4 | Two reduction schemes: a `G`-invariant scheme with `N(H)/H` gauge bosons, and a non-`G`-invariant scheme with a larger local effective group involving `N(H)/H` and `Aut G`. Also confirms non-unique truncation. |
+| R. D'Auria and P. Fre, "On the spectrum of the N=2 SU(3) x SU(2) x U(1) gauge theory from D=11 supergravity," CERN-TH-3861, Class. Quantum Grav. 1 (1984) 447-468. | `dauria-fre-1984-spectrum-su3-su2-u1-d11.pdf` | 1-4 | D=11 Freund-Rubin compactification with `SU(3) x SU(2) x U(1)` and `N=2`, spectra on `M^{pqr}` spaces, an extra `U(1)` vector multiplet from `B_2=1`, and explicit warning that full towers/multiplets matter. |
+| M. J. Duff, "Modern Kaluza-Klein Theories," Imperial/TP/83-84/45, lectures delivered at the Kaluza-Klein Workshop, Chalk River, August 1983. | `duff-1984-modern-kaluza-klein-theories-kek-8408052.pdf` | 1-5 | States the three possible KK origins of spin-1 gauge bosons: metric/isometry fields, spin-connection/tangent-space composite fields, or higher-dimensional Yang-Mills fields inserted by hand. Also records Witten's `d=11` max/min observation and focuses attention on `S^7`, `M^{pqr}`, and broken vacua. |
+| S. Weinberg, "Charges from Extra Dimensions," Phys. Lett. B 125 (1983) 265-269. | `weinberg-1983-charges-from-extra-dimensions-inspire.json` | abstract metadata | Gives the rms-circumference prescription for calculating gauge couplings from compact dimensions. This is the source-backed form of the `D=9` alpha gate. |
+| Z. F. Ezawa and I. G. Koh, "Are the SU(3) X SU(2) X U(1) Interactions From the D=11 Supergravity the Strong and Electroweak Interactions?", Phys. Lett. B 142 (1984) 153-156. | `ezawa-koh-1984-d11-su3-su2-u1-couplings-inspire.json` | abstract metadata | Reports that direct `D=11` supergravity coupling strengths are drastically different from extrapolated strong/electroweak strengths. This is a warning against declaring raw `M^{pqr}` isometry matching successful. |
+| D. Bailin and A. Love, "Coupling Constant Ratios From the Kaluza-Klein Manifolds M(pqr)," Phys. Lett. B 144 (1984) 359-364. | `bailin-love-1984-mpqr-coupling-ratios.pdf` | equations 52, 54, 55 | Gives the `M^{pqr}` coupling-ratio formulas used in [the coupling calculation](#couplings-on-the-einstein-family). The formulas allow close weak-angle matches but do not select the labels. |
+| B. L. Hu and T. C. Shen, "Weak Angle From Kaluza-Klein Theory With Deformed Internal Space," Phys. Lett. B 178 (1986) 373-378. | `hu-shen-1986-weak-angle-deformed-internal-space-inspire.json`, `hu-shen-1986-weak-angle-digitalcommons.html` | abstract metadata | Establishes a classical-KK precedent in which an electroweak coupling ratio is related to an internal deformation/shape parameter. The exact formula remains missing until the full paper is obtained. |
+| M. J. Duff, "Supergravity, Kaluza-Klein and superstrings," CERN-TH-4568/86. | `duff-1986-supergravity-kk-superstrings.pdf` | 1-2 | Reviews the merger of supergravity/KK with string theory and notes applications of KK techniques to strings on group manifolds. |
+| M. J. Duff, B. E. W. Nilsson, C. N. Pope, and N. P. Warner, "Kaluza-Klein approach to the heterotic string (II)," CERN-TH-4357/86. | `duff-nilsson-pope-warner-1986-kk-heterotic-string-ii.pdf` | 1-2 | Heterotic gauge bosons can be approached through a KK compactification of a higher-dimensional bosonic string on group manifolds `SO(32)` or `E8 x E8`; consistency requires scalar fields. |
 
 ## Source-Backed Constraints
 
@@ -233,6 +233,30 @@ D=10/D=9 target: specify the breaking layer that introduces v and gives M_W, M_Z
 
 This matters for the de Vries interpretation. The `j=1/2` and `j=1` labels can be used in the parent only as representation/coupling-ratio targets. Calling them physical `W` and `Z` masses is premature until the lower-dimensional breaking mechanism is built.
 
+## Couplings on the Einstein family
+
+In the Bailin–Love conventions (52), (54) and (55) for $M^{pqr}$,
+with $pqr\ne0$, use the root $0<\beta<1/2$ of
+
+$$
+4\beta^3-6\beta^2+(9/4+q^2/p^2)\beta-q^2/(2p^2)=0 .
+$$
+
+With their integer $n$ and the proposed identification $g_1=g_Y$,
+
+$$
+\frac{g_3^2}{g_2^2}=\frac{2(3-4\beta)^2(1+\beta)}{9(2-3\beta)},\qquad
+\frac{g_1^2}{g_3^2}=\frac{27p^2 n^2(2-3\beta)}{4(1-2\beta) r^2}.
+$$
+
+Multiplication gives $g_1^2/g_2^2=3p^2n^2(3-4\beta)^2(1+\beta)/[2r^2(1-2\beta)]$.
+The control $p=q=r=n=1$ gives $\beta=1/4$ and $g_Y^2/g_2^2=15$.
+The denominator in the charge lattice still needs an independent
+identification ([#21](https://github.com/arivero/physres5/issues/21)).
+The small scan with $p,q\le30,r\le300,n\le3$ counted 138, 12 and 2
+distinct shapes $q/p$. See [N16](../../IDEAS.md#3-closed-routes) for the
+larger label count and [SC1](claim-ledger.md) for the status of (12,14,91,1).
+
 ## Revised Structure Suggested By The Evidence
 
 The evidence-aligned replacement for the global parent is:
@@ -323,7 +347,7 @@ v,M_W,M_Z,U(1)_{\rm em}\quad\hbox{at the D=9 boundary}.
 
 1. Read enough of D'Auria/Fre to extract the exact `M^{pqr}` metric/coset data and the scalar/vector/form eigenvalue formulas.
 2. Use the local Weinberg PDF to refine the `D=9` alpha convention checks beyond the abstract-level rms rule.
-3. Use the local Bailin/Love PDF and [mpqr-weak-angle-scan.md](mpqr-weak-angle-scan.md) to constrain the `M^{pqr}` labels; the next problem is the selector, not source acquisition.
+3. Use the local Bailin/Love PDF and [the coupling calculation](#couplings-on-the-einstein-family) to constrain the `M^{pqr}` labels; the next problem is the selector, not source acquisition.
 4. Inspect Witten's realistic-KK obstruction before making any claim about fermions/chirality.
 5. Decide whether the `D=10` interface is Type IIA from the M-circle or heterotic/group-manifold from the Duff-Nilsson-Pope-Warner construction.
 6. Use the Appelquist-Chodos-Freund book index when accessible; the Archive metadata is local, but the full index/OCR is not.

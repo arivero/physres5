@@ -70,8 +70,7 @@ format, about 2400 words):
 
 ## Valuable ideas and results
 
-1. **Scale-tie chain with closed-form couplings**
-   (`calculations/alpha_derivation_attempt.md`).
+1. **Scale-tie chain with closed-form couplings** ([Table I](manuscript/main.tex)).
    - The equivalences: v = √2·M₋(2) ⟺ g² = x₊(3/4)·x₊(2) ⟺
      g_Z = √(g²+g′²) = x₊(2) = √3 − 1 ⟺ v = (1+√3)·M_Z ⟺ μ² = v·M_Z/2.
    - Consequences: g′² = x₊(2)(x₊(2) − x₊(3/4)),
@@ -82,9 +81,8 @@ format, about 2400 words):
    *Why:* it names the one extra hypothesis that an α claim needs and puts it in
    closed form.
    *Bears on:* D4 alpha endpoint; uses A3.
-2. **Reciprocal invariant** (`calculations/reciprocal_invariant.md`).
-   tr Q = det Q ⟺ 1/x₊ + 1/x₋ = 1 ⟺ 1/M₊² + 1/M₋² = 1/μ² ⟺ tr Q(J)⁻¹ = 1/μ²
-   at every level. Each gauge mass is therefore the parallel combination of μ²
+2. **Reciprocal invariant**.
+   For J > 0, tr(Q/μ²) = det(Q/μ²) gives 1/x₊ + 1/x₋ = 1 and tr Q(J)⁻¹ = 1/μ². With positive mass magnitudes this reads 1/M₊² − 1/M₋² = 1/μ². Each gauge mass is therefore the parallel combination of μ²
    and its partner.
    *Why:* the inverse operator has the same trace at every level, and that
    single condition is something a source route could deliver in one step.
@@ -97,7 +95,7 @@ format, about 2400 words):
    to one datum plus a sign.
    *Bears on:* A1; D3; D5 SUSY-QM origin.
 4. **Broken N=2 SUSY-QM reading and a positivity obstruction**
-   (`manuscript/main.tex`, `calculations/squashed_s3_attempt.md`).
+   ([letter](manuscript/main.tex) and [sphere test](../../calculations/squashed_s3_verdict.md)).
    - {d, δ} = Δ pairs φ with dφ/√J at eigenvalue J, with mixing √J. The −J
      entry breaks the degeneracy.
    - The Hodge Laplacian is non-negative while det Q = −J < 0, so Q(J) cannot
@@ -111,8 +109,7 @@ format, about 2400 words):
    obstruction shows where −J has to come from.
    *Bears on:* D5 SUSY-QM origin; A1.
 
-5. **S³ = SU(2) fingerprint** (`calculations/kk_free_thoughts.md` §1,
-   `reviews/advisor.md` §2). J = 3/4 needs half-integer harmonics. S³ carries
+5. **S³ = SU(2) fingerprint**. J = 3/4 needs half-integer harmonics. S³ carries
    them by Peter–Weyl; S² has integer l only. Henkel–Lauret (arXiv:2605.05406,
    Lemma 2.1 and Prop. 3.3) write the S³ 1-form Laplacian as a Casimir
    diagonal, a connection cross-term and a curvature term 2q(R). That is the
@@ -121,7 +118,7 @@ format, about 2400 words):
    names a concrete computation.
    *Bears on:* A3; D3.
 
-6. **Branch inversion and brane scaling** (`calculations/branch_duality.md`).
+6. **Branch inversion and brane scaling**.
    x → −J/x (M² → −μ⁴J/M²) swaps the two branches and has no real fixed point.
    Against spin s, M₊ → μ stays bounded (D0-like) and M₋ grows like s
    (space-filling). The inversion therefore pairs all-Dirichlet with
@@ -137,7 +134,7 @@ format, about 2400 words):
    referee B caught it.
    *Bears on:* D5 Regge intercept survival.
 
-8. **KK-fixing mechanism** (`calculations/kk_fixing_concept.md`). Couplings are
+8. **KK-fixing mechanism**. Couplings are
    geometric and the radius is a modulus (Witten 1981, pp. 424–425). The order
    parameter is therefore proposed as the stabilizer (the Higgs = radion
    reading). Its negative mode is admissible above the Breitenlohner–Freedman
@@ -146,14 +143,13 @@ format, about 2400 words):
    fixed at all.
    *Bears on:* D4 alpha endpoint and partner branch.
 
-9. **Derived-versus-assigned ledger** (`context/claims_ledger.md`, Table I of
-   the Letter). Every quantitative sentence has a row tagged derived, assigned,
+9. **Derived-versus-assigned ledger** ([Table I of the letter](manuscript/main.tex)). Every quantitative sentence has a row tagged derived, assigned,
    coincidence or cited.
    *Why:* the referees found the overclaims by checking the prose against this
    ledger, which makes it a ready template.
    *Bears on:* physres5's status ledger (`09_status_and_tests.tex`).
 
-10. **Reference audit** (`reviews/reference_audit.md`). The audit:
+10. **Reference audit**. The [archived audit](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/physres6/reviews/reference_audit.md) records the following evidence.
     - gives page-level quotes from Witten 1981;
     - confirms that Rivero 2006 already contains α⁻¹ = 135.28 and the vacuum
       hint;
@@ -211,10 +207,9 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 
   The referee reports reviewed a draft older than the first commit, so their
   line numbers do not match the copied text.
-- **Berger-sphere computation** (OPUS_IDEAS 1, advisor §2). Apply Henkel–Lauret
-  Prop. 3.3 to the metric g(a,b,c), scan the squashing and a Wilson-line phase,
-  and test whether tr = det = −J holds at the s = 1/2 and s = 1 levels. A hit
-  would deliver A1 and A3 together; a miss would rule out tree-level squashing.
+- **Berger sphere.** The [squashing calculation](../../calculations/squashed_s3_verdict.md)
+  and [uniqueness result](../../calculations/s3_uniqueness.md) isolate a common
+  current coupling. Its physical normalization remains open.
 - **Running-α inversion** (OPUS_IDEAS 2). Use Jegerlehner's Δα_had
   (arXiv:0807.4206) to find the scale Q* where 1/α(Q*) = 135.29, with its band.
   Given the cross-check above, the result measures the scale tie's offset in v.

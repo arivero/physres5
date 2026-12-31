@@ -476,8 +476,7 @@ in `references/pdfs/`.
   fixed-width/complex-pole mass definition cited by HEPfit.
 - Steinhauser, Phys. Lett. B 429, 158 (1998) — three-loop
   \(\Delta\alpha_{\rm lept}(M_Z^2)=0.031497687\).
-- Archived physres6 claims ledger, `family/physres6/context/claims_ledger.md`,
-  rows 9 and 12 — provenance of the scale tie \(v=\sqrt2M_-(2)\) and
+- [physres6 summary, item 1](../family/physres6/SUMMARY.md#valuable-ideas-and-results) and [Table I](../family/physres6/manuscript/main.tex) give the provenance of the scale tie \(v=\sqrt2M_-(2)\) and
   \(1/\alpha=135.29\); `m_t`, `M_H`, `G_F` and \(\alpha(0)\) reference values.
 
 ## Complete Bernstein representation -- added 2026-11-26 for issue #2

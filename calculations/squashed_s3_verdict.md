@@ -1,6 +1,6 @@
 # Squashed S³ and the de Vries block: verdict (2026-09-23)
 
-**Question** (physres6 `OPUS_IDEAS.md` #1; `family/physres6/calculations/squashed_s3_attempt.md`).
+**Question** ([physres6, sphere-normalization problem](../family/physres6/SUMMARY.md#open-threads)).
 Can a squashed (Berger) three-sphere, possibly with a Wilson line, produce
 Q(J) = μ²[[0, √J], [√J, −J]] at s = ½ and s = 1 with a single μ, with the −J
 entry coming from the curvature term 2q(R)?

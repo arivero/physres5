@@ -28,8 +28,8 @@ spectrum in which the quadratic mass terms of the scalar seed sector are
 \emph{locked} by the SU(2) Casimir invariants of two internal channels: a
 doublet ($\md$) and a triplet ($\mt$, adjoint). For each channel we
 postulate a $2\times 2$ mass-squared seed matrix in the
-elementary/composite basis with a protected zero on the diagonal, an
-off-diagonal entry $\sqrt{\Cas(R)}\,m_0$, and a tachyonic diagonal entry
+elementary/composite basis with an assumed zero on the diagonal, an
+off-diagonal entry $\sqrt{\Cas(R)}\,m_0^2$, and a tachyonic diagonal entry
 $-\Cas(R)\, m_0^2$. Diagonalisation gives four closed-form eigenvalues.
 We then \emph{postulate} the identifications
 $M_W^2 = m_0^2\,\lambda_{\md,+}$, $M_Z^2 = m_0^2\,\lambda_{\mt,+}$,
@@ -44,9 +44,8 @@ $m_{h,{\rm bare}} = 122.39$~GeV. The remaining EW observable in
 $\{m_h, v/\sqrt{2}\}$ is matched to $0.04\%$ by the cross-irrep
 negative-branch trace identity $m_h^2 + (v/\sqrt{2})^2 =
 m_0^2(|\lambda_{\md,-}| + |\lambda_{\mt,-}|)$ at the
-$(5~\text{GeV})^2$ level. The doublet half of the spurion $\Delta$
-is reproduced to $1\,\%$ by the one-loop top Coleman--Weinberg
-shift at cutoff $m_0$~\cite{ColemanWeinberg1973, Haba2016BosonicSeesaw};
+$(5~\text{GeV})^2$ level. The doublet comparison uses a regulator-dependent top-loop
+estimate with a chosen sign at the cutoff $m_0$~\cite{ColemanWeinberg1973, Haba2016BosonicSeesaw};
 the triplet half receives only a $\sim\!15\times$-too-small contribution
 from gauge loops alone, leaving the bidirectional picture's triplet
 shift as an empirical feature without a natural one-loop mechanism. A representation-selection
@@ -152,7 +151,7 @@ mechanism (negative determinant). What we add is the
 \section{The Casimir-locked seed}
 
 Introduce a single mass scale $m_0$ and assume that the EWSB sector
-contains two protected internal channels carrying the SU(2) irreps $\md$
+contains two internal channels carrying the SU(2) irreps $\md$
 and $\mt$. For each irrep $R$, introduce two scalars $\Phi^R_e, \Phi^R_c$
 in the \emph{elementary/composite basis} of partial
 compositeness~\cite{Caracciolo2012}, with the quadratic seed
@@ -173,28 +172,12 @@ compositeness~\cite{Caracciolo2012}, with the quadratic seed
 The Casimir is normalised by $T^a T^a = \Cas(R)\,\mathbf{1}_R$ with
 generators obeying $[T^a, T^b] = i\epsilon^{abc} T^c$; the doublet has
 $T^a = \sigma^a/2$ giving $\Cas(\md) = 3/4$, and the adjoint triplet has
-$\Cas(\mt) = 2$. Three structural conditions specify
-Eq.~\eqref{eq:seed} up to the dimensionless coefficients $a, b$:
-(i) one diagonal entry is set to zero, conventionally the elementary
-$(1,1)$ slot, by a gauge or discrete symmetry that protects it from a
-bilinear mass; (ii) the trace polynomial in $\Cas(R)$ has no constant
-term and minimal Casimir power, fixing the $(2,2)$ entry as $-b\,\Cas(R)$;
-(iii) the off-diagonal mixing scales with the SU(2) generator norm
-$\sqrt{\Cas(R)} = t_R$, the lowest odd power of the Casimir consistent
-with the group-theoretic content.
-
-\paragraph{Status of $a = b = 1$.} The coefficient $a$ can be absorbed
-into a rescaling of $m_0$ by canonically normalising the kinetic term of
-the protected $(1,1)$ field; setting $a = 1$ is therefore a convention,
-not a prediction. The coefficient $b$ has no analogous reparameterisation
-and is, at present, an independent postulate: $b = 1$ is the simplest
-non-trivial integer Wilson coefficient in the polynomial expansion of
-$m_{22}$ in $\Cas$, and we have not found a symmetry argument
-(custodial-SU(2) Ward identity, trace condition, or kinetic
-normalisation) that uniquely fixes it. The ``Casimir-locked'' label
-refers to the \emph{shape} of Eq.~\eqref{eq:seed} -- both entries scale
-with the same $\Cas(R)$ with no $R$-dependent coefficients --
-not to a derivation of $b$. We work with $a = b = 1$ throughout.
+$\Cas(\mt) = 2$. The zero entry in Eq.~\eqref{eq:seed}, the absence of a constant
+term in the trace and the square-root dependence of the mixing are
+assumptions. Scalar parity preserves the diagonal mass term. A common
+mass rescaling removes $a>0$ and leaves $b/a$. We take $a=b=1$.
+Throughout, $m_{h,\rm bare}$ denotes the scale of the negative doublet
+eigenvalue. The curvature for a canonical quartic potential is given in Q2.
 
 For SU(2), $\Cas(\md) = 3/4$ and $\Cas(\mt) = 2$. The two seed blocks are
 \begin{equation}
@@ -212,7 +195,7 @@ and $\lambda^2 + 2\lambda - 2 = 0$ have closed-form roots
   \lambda_{\mt,\pm} = -1 \pm \sqrt{3},
 \label{eq:eigs}
 \end{equation}
-giving four protected mass-squared scales in units of $m_0^2$:
+giving four signed eigenvalues in units of $m_0^2$:
 \[
   +\,\tfrac{\sqrt{57}-3}{8},\quad
   -\,\tfrac{\sqrt{57}+3}{8},\quad
@@ -226,7 +209,7 @@ directions. Along $a = b$ the model is gauge-trivial: the rescaling is
 absorbed into $m_0$ and predictions are unchanged. Orthogonal to this
 direction (the $a/b$ ratio), the model is fine-tuned at the $\sim 10^{-3}$
 level: $\partial(\delta m_h / m_h)/\partial(a/b)\big|_{(1,1)}
-\simeq +0.67$, so a $1\%$ misalignment of $a$ vs $b$ shifts $m_h$ by
+\simeq -0.67$, so a $1\%$ misalignment of $a$ vs $b$ shifts $m_h$ by
 $\sim 0.67\%$. The $0.04\%$ accuracy on $m_h$ requires $a/b = 1$ to
 $\sim\!6 \times 10^{-4}$. The Casimir lock is therefore the operational
 postulate that the off-diagonal mixing $\sqrt{\Cas(R)}$ and the diagonal
@@ -373,7 +356,7 @@ standard deviation; we make no claim about $10^{-10}$-precision
 experimental matching. With $M_Z = 91.1880$~GeV
 (PDG~\cite{PDG2024}) as input, the ansatz fixes
 $m_0 = M_Z/\sqrt{\sqrt{3}-1} = 106.578$~GeV and outputs
-$M_W = 80.375$~GeV, to be compared with the PDG value $80.3692(11)$ GeV
+$M_W = 80.375$~GeV, to be compared with the PDG value $80.3692(133)$ GeV
 (deviation $0.007\%$). Since $M_Z$ was used to set $m_0$, the
 non-trivial output here is $M_W$ alone --- the ratio $M_W/M_Z$ is the
 single new numerical statement.
@@ -685,47 +668,29 @@ $Y=0$ SU(2)$_L$ triplet sector, $\Phi^t_+$ has:
 \item \emph{No direct $Z\Phi^t_+\Phi^t_+$ vertex:} the triplet covariant
   derivative gives only $g\, T^a (D Z)^b (D Z)^c \epsilon^{abc}$, which
   does not contain a neutral-neutral $\Phi^t$ pair.
-\item \emph{Higgs portal $\lambda_{dt}$ generates production} through
-  the doublet--triplet mixing $\sin^2\theta_{\rm mix} \sim \lambda_{dt}\,v^2 / (M_h^2 - M_{\Phi^t_+}^2)$
-  $\simeq 12.6\,\lambda_{dt}$.
+\item A quartic portal $\lambda_{dt}|H|^2|\Phi^t|^2$ at zero triplet
+  expectation supplies no bilinear mixing. An independent term must
+  give the off-diagonal mass $\delta m^2$.
 \end{itemize}
-$\Phi^t_+$ is therefore both gauge-phobic and fermion-phobic in the bare
-limit; observability is controlled entirely by $\lambda_{dt}$.
 
-\paragraph{LEP HZ$^\prime$ constraint.} The combined
-ALEPH+DELPHI+L3+OPAL Higgs-strahlung search (LHWG-Note-2005-01) yields
-$\sigma(e^+e^- \to Z h^\prime)/\sigma_{\rm SM}(m=91~{\rm GeV}) < 0.15$
-in the $91$~GeV window, hence
-$\sin^2\theta_{\rm mix} < 0.15$, i.e.\
-\begin{equation}
-  \lambda_{dt} \;<\; 0.012
-  \qquad (\text{LEP HZ}^\prime, \text{combined}).
-\end{equation}
-This is the strongest current constraint and is automatically satisfied
-by the $\rho$-parameter requirement from Section~5 that the triplet
-sector remain custodially-protected (any $\lambda_{dt}$ exceeding the
-LEP bound would also produce a triplet VEV exceeding the
-$\rho$-parameter limit).
-
-\paragraph{LHC diphoton.} The ATLAS search for a low-mass scalar in the
-$65$--$110$~GeV window~\cite{Khan2018Triplet, Katayose2021TripletDM}
-sets $\sigma(pp \to h^\prime) \times \mathrm{BR}(h^\prime \to
-\gamma\gamma) < 100$~fb at $13$~TeV. With SM-Higgs-like gluon-fusion
-production (${\sim}80$~pb at $91$~GeV) and SM-Higgs-like diphoton
-branching ratio ($\sim 1.4\times 10^{-3}$ at $91$~GeV), the SM-strength
-signal is $\sim 112$~fb, just at the edge of the experimental bound.
-This translates to $\sin^2\theta_{\rm mix} < 0.89$, weaker than the LEP
-bound by an order of magnitude.
-
-\paragraph{Verdict.} The 91~GeV neutral scalar is \emph{not} excluded by
-current data. The LEP HZ$^\prime$ bound $\lambda_{dt} < 0.012$ is
-already required by the $\rho$-parameter constraint, so the model
-needs no additional tuning to evade existing limits. A future $e^+e^-$
-Higgs factory at $\sqrt s = 240$~GeV (FCC-ee, CEPC) would probe
-$\sin^2\theta_{\rm mix}$ to $\sim 10^{-3}$ and $\lambda_{dt}$ to
-$\sim 10^{-4}$ -- a definitive direct test of this prediction. Open
-Question Q4 of Section~\ref{sec:status} is therefore answered
-affirmatively: the model survives.
+% Status: conditional recast with archived illustrative rate inputs.
+For a nondegenerate pair with small mixing the production factor is
+\[
+ \sin^2\theta_{\rm mix}\simeq
+ \frac{|\delta m^2|^2}{(M_h^2-M_{\Phi^t_+}^2)^2}.
+\]
+The archived LEP illustration assumes a Higgs-strahlung rate below
+$0.15$ of the Standard Model rate at $91$~GeV and unchanged decay
+fractions. This bounds the mixing under those assumptions.
+The original conversion to $\lambda_{dt}<0.012$ used a linear
+dependence of the squared sine and a factor $12.6$. The ratio
+$v^2/(M_h^2-M_{\Phi^t_+}^2)$ is about $8.24$ for the quoted masses.
+The diphoton illustration compares an assumed limit of $100$~fb
+with $80$~pb times $1.4\times10^{-3}$, giving a rate fraction of
+about $0.89$. Both illustrative limits need primary experimental
+sources and a decay model. A reach of $10^{-3}$ in the mixing
+fraction at $240$~GeV would still need a calculation of the portal
+coupling to translate it into a quartic bound.
 
 \section{Status of the derivation and open questions}
 \label{sec:status}
@@ -772,36 +737,26 @@ We summarise here, transparently, what this draft does and does not show.
   showing the CW minimum lands on $v_H = 246.22$~GeV with $m_0 =
   106.57$~GeV (requires fixing $N_{\rm HC}$, fermion content, Yukawa
   structure -- multi-week model-building).
-\item[Q2.] (\emph{Largely answered in
-  \texttt{lagrangian/Q2\_potential\_minimisation.py}.}) Under the
-  canonical real-scalar normalisation $V = \tfrac{1}{2} m^2 |\Phi|^2 +
-  (\lambda_h/4) |\Phi|^4$, the bare Higgs mass-squared is fixed by the
-  TACHYONIC EIGENVALUE OF THE SEED ALONE: $m_{h,\rm bare}^2 = m_0^2
-  |\lambda_-(2)|$, with NO contribution from the quartic couplings at
-  tree level. The quartics determine the Higgs VEV $v$ via an effective
-  combination $\lambda_h^{\rm eff} = \lambda_{ee} p_e^2 + \lambda_{cc}
-  p_c^2 + \lambda_{ec}\, p_e p_c + \lambda_{ec}'\, (c_e^- c_c^-)^2$,
-  weighted by the mixing-angle projections. For $v_{\rm SM}=246.22$~GeV
-  this requires $\lambda_h^{\rm eff} = 0.247$ -- one equation for four
-  bare quartics, leaving a 3-parameter family of viable Lagrangians.
-  Whether the partial-compositeness UV uniquely fixes $\lambda_h^{\rm
-  eff}$ remains the natural follow-up; the standard composite-Higgs
-  expectation $\lambda_h \sim N_c y_t^4 / 16\pi^2 \sim 0.06$ is $\sim
-  4\times$ smaller, a manifestation of the well-known ``small
-  $\lambda_h$ problem'' of composite Higgs.
+% Status: derived in the canonical one-field approximation.
+\item[Q2.] Write $n=m_0^2|\lambda_-(2)|$. For
+  $V=-n\phi^2/2+\lambda_h^{\rm eff}\phi^4/4$, stationarity gives
+  $\lambda_h^{\rm eff} v^2=n$ and $V''(v)=2n$. The scale
+  $\sqrt n=122.39$~GeV gives a curvature mass of about $173.1$~GeV.
+  In the archive's projection,
+  $\lambda_h^{\rm eff}=\lambda_{ee}p_e^2+\lambda_{cc}p_c^2+
+  \lambda_{ec}p_e p_c+\lambda_{ec}'(c_e^-c_c^-)^2$.
+  The input $v=246.22$~GeV gives $\lambda_h^{\rm eff}\simeq0.247$
+  for this $n$, hence one constraint on four quartics.
+  Interpreting $n$ directly as a squared Higgs mass requires a separate
+  matching assumption.
 \item[Q3.] Which definition of $\sin^2\theta_W$ is being matched? The
   algebraic value $0.22310$ from Eq.~\eqref{eq:sin2thW} should be
   compared against the on-shell scheme value
   $\sin^2\theta_W^{\rm OS} = 1 - M_W^2/M_Z^2 = 0.22290(28)$. The
   agreement is at the $1\sigma$ level, not at $10^{-10}$.
-\item[Q4.] (\emph{Answered in Sec.~\ref{sec:91GeV}.}) The 91.2~GeV
-  neutral scalar $\Phi^t_+$ has no tree-level Yukawa couplings and no
-  direct $Z\Phi^t_+\Phi^t_+$ vertex; it is fermion- and gauge-phobic.
-  The LEP HZ$^\prime$ combined search constrains
-  $\lambda_{dt} < 0.012$, automatically satisfied by the
-  $\rho$-parameter requirement. The state is \emph{not} excluded by
-  current data; FCC-ee/CEPC at $\sqrt{s} = 240$~GeV would probe it
-  definitively.
+\item[Q4.] Determine the mixing and branching fractions of the
+  $91$~GeV candidate and match them to the searches in
+  Sec.~\ref{sec:91GeV}. The illustrative rate bounds alone leave this open.
 \item[Q5.] Are Eqs.~\eqref{eq:gauge_id} and~\eqref{eq:higgs_bare} a
   consequence of a UV-complete partial-compositeness or top-seesaw
   construction (\textit{cf.}~\cite{Caracciolo2012, Chivukula1998}), or
@@ -847,7 +802,7 @@ emerges naturally; full derivation is multi-week work, deferred.
 \item SU(2)$_L$ gauged as a subgroup of a global symmetry of the HC sector.
 \item Composite scalar $\chi_R$: bound state of HC fermions, in the
   irrep $R$ of SU(2)$_L$.
-\item Elementary scalar $\psi_R$: SM-like partner with protected
+\item Elementary scalar $\psi_R$: SM-like partner with assumed
   diagonal zero (the $(1,1)$ entry).
 \item Mixing operator generated by an adjoint-charged spurion
   $\epsilon^A$:
@@ -857,40 +812,18 @@ emerges naturally; full derivation is multi-week work, deferred.
   \end{equation}
 \end{itemize}
 
-\paragraph{Result.} The off-diagonal mixing in the $(\psi, \chi)$ basis,
-upon projecting Eq.~\eqref{eq:Lmix} onto the $\Cas(R)$ component using
-$\langle T^A T^A\rangle_R = \Cas(R)\,\mathbf{1}_R$, evaluates to
+% Status: conditional mixing ansatz.
+\paragraph{Projection test.} A unit real adjoint direction $u^A$
+has $\|u^A T_R^A\|_{\rm op}=j$, whereas the squared norm summed over
+all three generators is $j(j+1)$. The singlet trace of one generator
+vanishes. Thus the proposed mixing $y|\epsilon|\sqrt{\Cas(R)}$ needs
+a normalized tensor channel. If one assumes this mixing and
+$a m_0^2=y|\epsilon|$, the condition $a=b$ gives
 \begin{equation}
-  M_{\rm mix} \;=\; y\,|\epsilon|\,\sqrt{\Cas(R)}.
+  m_\chi^2=y|\epsilon|\Cas(R).
+  \label{eq:ab_condition}
 \end{equation}
-Comparing with the Casimir-locked seed $a\,\sqrt{\Cas(R)}\,m_0^2$ gives
-$a\,m_0^2 = y\,|\epsilon|$. The composite mass-squared in the
-$(\chi)$ entry is $-m_\chi^2$, comparing with $-b\,\Cas(R)\,m_0^2$ gives
-$b\,m_0^2 = m_\chi^2 / \Cas(R)$. Therefore the Casimir lock $a = b$
-holds in this UV completion if and only if
-\begin{equation}
-  m_\chi^2 \;=\; y\,|\epsilon|\,\Cas(R),
-\label{eq:ab_condition}
-\end{equation}
-i.e., the composite mass-squared is proportional to the same coupling
-$y\,|\epsilon|$ that generates the elementary--composite mixing, with
-prefactor $\Cas(R)$. This is a strong constraint on the HC dynamics, but
-physically motivated: it holds if both $m_\chi^2$ and the mixing
-descend from the \emph{same} higher-dimensional operator above
-$\Lambda_{\rm HC}$, a generic feature of partial-compositeness
-constructions.
-
-\paragraph{Conceptual amusement.} It is worth noting that the chat
-draft (Section~10) dismissed the reading $j = $ Lorentz spin --- the
-labels are internal SU(2)$_L$ representation indices, not propagating
-spin --- and the partial-compositeness origin sketched above
-\emph{vindicates} that dismissal in a structurally interesting way: the
-$j$ labels are the SU(2)$_L$ charges of \emph{composite scalar bound
-states} (the $\chi_R$). They are structurally analogous to the isospin
-labels of QCD mesons (a pion is a $J=0$ scalar with $I=1$, a kaon is
-$J=0$ with $I=1/2$, etc.). The Casimir-locked spectrum is the analogue
-of an isospin tower of hypercolor mesons. Same group theory; different
-physical referent.
+This equality is an input to the following consistency check.
 
 \subsection*{The full chain UV $\to$ $M_W^2, M_Z^2$ (closure check)}
 
@@ -904,17 +837,13 @@ in five stages:
 \begin{enumerate}
 \item \emph{UV Lagrangian}: SU($N$)$_{\rm HC}$ + SO(5)/SO(4) coset +
    partial-compositeness mixings $y\,\epsilon^A \psi_R T^A_R \chi_R$.
-\item \emph{Casimir lock}: PC mixings produce the off-diagonal
-   $y\,|\epsilon|\,\sqrt{\Cas(R)}$; the lock $a = b$ requires
-   $m_\chi^2 = y\,|\epsilon|\,\Cas(R)$ (Eq.~\eqref{eq:ab_condition}),
-   yielding the canonical seed Eq.~\eqref{eq:seed} with
-   $m_0^2 = y\,|\epsilon|$.
-\item \emph{Doublet sector EWSB}: in canonical scalar normalisation
-   $V = \tfrac{1}{2} m^2 |\Phi|^2 + (\lambda_h/4)|\Phi|^4$, the seed
-   eigenvalue $m_0^2 \lambda_-(2)$ \emph{is} the bare physical
-   Higgs mass-squared, no factor-of-2 shift. EWSB on the doublet's
-   tachyonic mode $\Phi_-^d$ produces $v_H = 246.22$~GeV after
-   the spurion-shifted potential is minimised.
+\item Assume mixing $y|\epsilon|\sqrt{\Cas(R)}$.
+   Equation~\eqref{eq:ab_condition} then gives the seed
+   \eqref{eq:seed} for $a=b=1$ and $m_0^2=y|\epsilon|$.
+\item \emph{Doublet sector EWSB}: the scalar fit identifies the
+   magnitude with a mass squared. The canonical potential in Q2 gives
+   twice the magnitude as its curvature. A source must match the
+   quadratic coefficient and quartic in the same field normalization.
 \item \emph{Coleman--Weinberg minimisation}: the SO(5)/SO(4) potential
    $V(h) = a \sin^2(h/f) - b \sin^2(h/f)\cos^2(h/f)$ has minimum
    $y_* = \sin^2(h/f) = (b-a)/(2b)$, $v_H = f\,\sqrt{y_*}$, with

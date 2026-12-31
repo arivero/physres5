@@ -58,11 +58,19 @@ The quadratic Casimir is normalised so that $T^a T^a = C_2(R)\,\mathbf{1}_R$ wit
 
 \subsection{The three conditions and the most general form}
 
-Three conditions specify Eq.~(\ref{eq:seed}) up to the coefficients. (i)~$\det M_R^2 < 0$, so that one eigenvalue is tachyonic and the seesaw has a candidate Higgs slot. (ii)~The trace $\mathrm{Tr}\,M_R^2$ is a polynomial in $C_2(R)$ with leading order $C_2(R)$, and no constant term. (iii)~A discrete chiral or gauge symmetry protects one diagonal entry, conventionally the $(1,1)$ slot, against acquiring a bilinear mass. Under (iii) one diagonal entry is zero. Under (ii) plus the additional postulate that the polynomial has no constant term, the other diagonal entry is $-b\,C_2(R)\,m_0^2$. Condition (i) is then automatic provided the off-diagonal entry is non-zero. The minimal-power-of-Casimir choice $m_{12}=a\sqrt{C_2(R)}\,m_0^2$ is the unique odd-power form consistent with the group-theoretic content; higher odd powers ($C_2^{3/2}$, etc.) are excluded by minimality.
+% Status: assumptions on the seed, derived determinant.
+The first diagonal entry in Eq.~(\ref{eq:seed}) is set to zero.
+Then $\det M_R^2=-|m_{12}|^2$ for any mixing, so the determinant
+condition fixes neither the magnitude nor its dependence on the representation.
+A linear trace permits $c_0-b\,m_0^2 C_2(R)$. We set $c_0=0$ and choose
+$m_{12}=a\,m_0^2\sqrt{C_2(R)}$ as the lowest odd power of the generator
+norm. Both choices require additional input.
 
 \subsection{Status of $a=b=1$}
 
-The coefficient $a$ can be absorbed into a rescaling of $m_0$ by canonically normalising the kinetic term of the protected $(1,1)$ field; setting $a=1$ is therefore a convention, not a prediction. The coefficient $b$ has no analogous reparameterisation. None of the natural group-theoretic candidates we examined --- a Wess--Zumino-style covariant-derivative argument, a custodial-$\mathrm{SU}(2)$ Ward identity, a trace condition on $M_R^2$, or a $(1,1)$ kinetic-normalisation --- rigorously fixes $b$. We therefore record $b=1$ as an independent postulate, the simplest non-trivial integer Wilson coefficient in the polynomial expansion of $m_{22}$ in $C_2$. The ``Casimir-locked'' label refers to the \emph{shape} of Eq.~(\ref{eq:seed}) --- both entries scale with the same $C_2(R)$ with no $R$-dependent dimensionless coefficients --- not to a derivation of $b$.
+For $a>0$ the replacement $m_0^2\mapsto a m_0^2$ absorbs the
+mixing coefficient and leaves $b/a$ in the second diagonal. We assume
+$b/a=1$. The two fields have canonical kinetic terms throughout.
 
 \subsection{Eigenvalues}
 
@@ -166,23 +174,44 @@ The shift required to bring $m_{h,\mathrm{bare}}=122.3809$~GeV to $m_{h,\mathrm{
 \end{equation}
 An earlier description of $\Delta$ as a ``trace-preserving spurion'' is technically incorrect. A literal trace-preserving perturbation $\delta\lambda_+ + \delta\lambda_-=0$ with $\delta\lambda_-=-(26.42\,\mathrm{GeV})^2$ would shift $\delta\lambda_+=+(26.42\,\mathrm{GeV})^2$ and move $M_W$ from $80.369$~GeV to $84.600$~GeV --- a $4.23$~GeV mismatch, $\sim 325\sigma$ outside the PDG value. A determinant-preserving shift fails by $\sim 1.9$~GeV.
 
-The only shift consistent with $m_h\!:\!122.38\to 125.20$~GeV and $M_W$ left at $80.369$~GeV to PDG precision is a \emph{rank-1, eigenstate-aligned} spurion proportional to the projector $P_-=|v_-\rangle\langle v_-|$ onto the tachyonic eigenvector of Eq.~(\ref{eq:seed}). In the $(a=b=1)$ doublet basis,
+Within Hermitian rank-one perturbations the shift preserving the positive
+eigenvalue must be proportional to $P_-=|v_-\rangle\langle v_-|$.
+For a perturbation $\eta uu^\dagger$, evaluating the determinant at
+the old positive eigenvalue gives a factor
+$\eta|\langle v_+,u\rangle|^2(\lambda_--\lambda_+)$.
+A general symmetric perturbation can also rotate both eigenvectors.
+In the $(a=b=1)$ doublet basis,
 \begin{equation}\label{eq:P}
 P_- \;=\; \begin{pmatrix} \tfrac{1}{2}-\tfrac{\sqrt{57}}{38} & -\tfrac{2\sqrt{19}}{19} \\ -\tfrac{2\sqrt{19}}{19} & \tfrac{1}{2}+\tfrac{\sqrt{57}}{38}\end{pmatrix},\qquad \mathrm{Tr}\,P_-=1,\;\det P_-=0,
 \end{equation}
 and the operative perturbation is $\delta M_2^2 = -\Delta\,P_-$ with $\Delta>0$. This shift is spectator-preserving: it leaves $\lambda_+=M_W^2$ untouched and lowers $\lambda_-$ by exactly $\Delta$, lifting $m_h$ by $\Delta$ in mass-squared.
 
+The quoted bare mass is the square root of the magnitude of the negative
+eigenvalue. For a canonical radial potential $-n\phi^2/2+\lambda\phi^4/4$
+with $n>0$, the minimum has $\lambda v^2=n$ and curvature $2n$. The
+mass identification in the fit therefore needs a separate scalar map.
+
 \subsection{Mechanism for $\Delta$}\label{sec:mech}
 
 Five candidate mechanisms were tested against $\Delta=(26.42\,\mathrm{GeV})^2$. Two land within an order of magnitude with at most one TeV-scale auxiliary; the remaining three miss by factors $27$ to $1500$ at their natural scales.
 
-\paragraph{M4 --- one-loop top Coleman--Weinberg at cutoff $\Lambda=m_0$.} The quadratically-divergent top-loop contribution, regulated by a hard cutoff at the seed scale $m_0$, evaluates to
+\paragraph{M4. Cutoff estimate.} The historical comparison uses the signed subtraction
 \begin{equation}\label{eq:M4}
 \Delta_{M4,\,\mathrm{quad}} \;=\; -\frac{3y_t^2}{8\pi^2}\bigl(m_0^2 - m_t^2\bigr) \;=\; (26.2766\,\mathrm{GeV})^2,
 \end{equation}
-using $y_t=\sqrt{2}\,m_t/v_{\mathrm{SM}}=0.99196$, $m_0=106.57$~GeV, and $m_t=172.7$~GeV. The result is $0.989$ of the required $(26.4189\,\mathrm{GeV})^2$ --- agreement at the $1\%$ level with no auxiliary scale. The seed scale fixed by the doublet anchor in Sec.~\ref{sec:fitB} turns out to be exactly the cutoff at which the top loop produces $\Delta$ of the right size. The result is regulator-dependent (the quadratic divergence is not defined in $\overline{\mathrm{MS}}$); the agreement may be coincidence, or it may indicate that $m_0$ is the physical matching scale of the construction. The log piece of the same Coleman--Weinberg expression gives $\Delta_{M4,\,\mathrm{log}}=(32.82\,\mathrm{GeV})^2$, $1.54\times$ the target --- within an order of magnitude but a poorer fit.
+with $y_t=\sqrt{2}\,m_t/v_{\rm SM}=0.99196$, $m_0=106.57$~GeV
+and $m_t=172.7$~GeV. Its ratio to the fitted shift is 0.989. The
+subtraction fixes the sign by assumption and places the cutoff below
+the top mass. This is a regulator-dependent estimate. A radiative
+prediction requires the finite matching term in the same scheme.
 
-\paragraph{M3 --- dim-6 $|H|^4$ EFT alternative.} A $c_6(H^\dagger H)^3/\Lambda_d^2$ operator generated at a UV scale $\Lambda_d$ shifts $m_h^2$ by $\Delta_{M3}\sim c_6\,(v/\sqrt{2})^4/\Lambda_d^2$. For $c_6=1$, the required $\Delta=(26.42\,\mathrm{GeV})^2$ corresponds to $\Lambda_d=1.15$~TeV; for $c_6=4$ (the standard normalisation of the $(H^\dagger H)^3$ operator), $\Lambda_d=2.30$~TeV. Both lie in the TeV range and are consistent with current EW precision and direct-search bounds. M3 is the natural EFT statement: any UV completion that couples to the Higgs as a dim-6 operator at $\Lambda_d\sim 1$--$2$~TeV generates $\Delta$ of the right size.
+\paragraph{M3. Dimension-six potential.}
+For $X=H^\dagger H$, adding $c_6 X^3/\Lambda_d^2$ to the potential
+and readjusting the quadratic term to hold $v$ fixed shifts the
+curvature by $3c_6 v^4/\Lambda_d^2$ at fixed quartic. The values
+$1.15$ and $2.30$~TeV in the initial comparison used the dimensional
+estimate $c_6(v/\sqrt2)^4/\Lambda_d^2$ for $c_6=1,4$, respectively.
+The Wilson coefficient requires a source calculation.
 
 The remaining three mechanisms fall short. M1 (tree-level SUSY soft mass) misses by $\sim 1500\times$ at natural SUSY scales and requires anomaly-mediated tuning at $\Lambda_{\mathrm{SUSY}}\sim 10$~TeV. M2 (compositeness threshold at $\Lambda_c\sim 1$~TeV) misses by $\sim 27\times$. M5 (trace-anomaly piece $|\beta_\lambda|\Lambda^2$) is numerically degenerate with M4 and not independent.
 
@@ -214,7 +243,13 @@ The $2\times 2$ scalar mass-squared structure of Eq.~(\ref{eq:seed}) is closely 
 
 We retain the adversarial findings as honest disclosure. The construction has the following load-bearing weaknesses.
 
-\paragraph{(a) The seed structure is engineered, not derived.} The matrix Eq.~(\ref{eq:seed}) has the $(1,1)$ entry zero, the $(2,2)$ entry equal to $-C_2(R)\,m_0^2$, and the off-diagonal equal to $\sqrt{C_2(R)}\,m_0^2$. There is no symmetry argument that uniquely forces this assignment; the Casimir appears at three positions with three different powers $\{0,\tfrac12,1\}$. Replacing the $(1,1)$ zero with $\epsilon m_0^2$ for any $\epsilon=O(0.05)$ breaks the eigenvalue ratio that delivers $M_W/m_0$ and $m_{h,\mathrm{bare}}/m_0$. The model has no structural robustness against the most natural perturbations of its own ansatz. An exploratory analysis of candidate renormalisable Lagrangians finds the following partial picture. The $(1,1)=0$ slot is naturally protected by a $\mathbb{Z}_2$ or by chiral protection of an elementary scalar in a partial-compositeness setting~\cite{Caracciolo2013PC}. The $(2,2)=-C_2(R)\,m_0^2$ scaling is reproduced automatically by $\Phi_R^\dagger T^a T^a\Phi_R$, either as a renormalisable mass operator or as the composite-mass term arising from gauging $\mathrm{SU}(2)_W$ inside the global symmetry of a confining hypercolor sector. The $\sqrt{C_2(R)}$ off-diagonal, however, is the structural obstruction: it is not produced by any single-adjoint-spurion mixing of the form $\epsilon^a\,\Psi^\dagger T^a\chi$ --- such a contraction saturates at $j(R)=(\dim R-1)/2<\sqrt{C_2(R)}=\sqrt{j(j+1)}$ --- and the natural candidate Wigner--Eckart resolution (in which $\Psi$ and $\Phi_R$ are realised as the singlet and rep-$R$ sub-blocks of a single parent multiplet $R'\supset\mathbf{1}\oplus R$ of $G\supset\mathrm{SU}(2)_W$) is \emph{ruled out} by an explicit calculation. For the doublet ($R=2$), the matrix element of $T^a$ between $\mathbf{1}$ and $\mathbf{2}$ vanishes identically by the SU(2) selection rule $\mathbf{1}\otimes\mathbf{1/2}=\mathbf{1/2}\oplus\mathbf{3/2}$, since $T^a$ is a $j=1$ tensor and the bilinear has no singlet projection. For the triplet ($R=3$) in the natural SO(4) bidoublet parent, the broken generator $T_A^a$ does connect $\mathbf{1}$ and $\mathbf{3}$, but with $\sum_a|\langle\mathbf{1}|T_A^a|\mathbf{3}\rangle|^2 = 3 \neq C_2(3)=2$. More fundamentally, the seed identity $|M^2_{12}|^2 = C_2(R)\,m_0^4 = -M^2_{22}\,m_0^2$ ties two distinct Wilson coefficients (off-diagonal mixing and diagonal mass) to one another, and no single reduced matrix element can encode such a relation. The $\sqrt{C_2(R)}$ off-diagonal therefore remains an engineered Wilson-coefficient relation; equivalent reformulations include a non-renormalisable operator $S\sqrt{\Phi_R^\dagger T^a T^a\Phi_R}$ or a rep-dependent kinetic normalisation $\tilde\Phi_R\equiv\Phi_R/\sqrt{C_2(R)}$, but neither is a derivation.
+\paragraph{(a) Assumptions of the seed.}
+For a scalar $S$, the parity $S\mapsto-S$ preserves $S^2$ and
+forbids mixing linear in $S$ with an even field. A scalar mass
+term is allowed for each representation. In partial compositeness
+\cite{Caracciolo2013PC} an independent protection mechanism would be
+required. The invariant $\Phi_R^\dagger T^aT^a\Phi_R$ supplies $C_2(R)$
+with a free signed coefficient. The $\sqrt{C_2(R)}$ off-diagonal, however, is the structural obstruction: it is not produced by any single-adjoint-spurion mixing of the form $\epsilon^a\,\Psi^\dagger T^a\chi$ --- such a contraction saturates at $j(R)=(\dim R-1)/2<\sqrt{C_2(R)}=\sqrt{j(j+1)}$ --- and the natural candidate Wigner--Eckart resolution (in which $\Psi$ and $\Phi_R$ are realised as the singlet and rep-$R$ sub-blocks of a single parent multiplet $R'\supset\mathbf{1}\oplus R$ of $G\supset\mathrm{SU}(2)_W$) is \emph{ruled out} by an explicit calculation. For the doublet ($R=2$), the matrix element of $T^a$ between $\mathbf{1}$ and $\mathbf{2}$ vanishes identically by the SU(2) selection rule $\mathbf{1}\otimes\mathbf{1/2}=\mathbf{1/2}\oplus\mathbf{3/2}$, since $T^a$ is a $j=1$ tensor and the bilinear has no singlet projection. For the triplet ($R=3$) in the natural SO(4) bidoublet parent, the broken generator $T_A^a$ does connect $\mathbf{1}$ and $\mathbf{3}$, but with $\sum_a|\langle\mathbf{1}|T_A^a|\mathbf{3}\rangle|^2 = 3 \neq C_2(3)=2$. More fundamentally, the seed identity $|M^2_{12}|^2 = C_2(R)\,m_0^4 = -M^2_{22}\,m_0^2$ ties two distinct Wilson coefficients (off-diagonal mixing and diagonal mass) to one another, and no single reduced matrix element can encode such a relation. The $\sqrt{C_2(R)}$ off-diagonal therefore remains an engineered Wilson-coefficient relation; equivalent reformulations include a non-renormalisable operator $S\sqrt{\Phi_R^\dagger T^a T^a\Phi_R}$ or a rep-dependent kinetic normalisation $\tilde\Phi_R\equiv\Phi_R/\sqrt{C_2(R)}$, but neither is a derivation.
 
 \paragraph{(b) $M_W$ is anchored, not predicted.} The ``prediction'' $M_W=80.369$~GeV is a one-parameter fit of $m_0$ to $M_W$. What the model genuinely predicts at $\sim 0.01\%$ accuracy is the \emph{ratio} $M_W:M_Z:m_{h,\mathrm{bare}}$ --- equivalently, the small dispersion of the four eigenvalues~(\ref{eq:eig23}) across the doublet--triplet pair. The Standard Model already predicts $M_W$ from $(M_Z,G_F,\alpha)$ at sub-permille accuracy via electroweak radiative corrections; the Casimir-locked scheme adds no new content at this level, beyond reparametrising one experimental ratio.
 
@@ -224,7 +259,7 @@ We retain the adversarial findings as honest disclosure. The construction has th
 
 \paragraph{(e) The model is silent on the $M_W\to M_Z$ limit and on the electromagnetic coupling.} The Casimir-locked seesaw is purely algebraic: it produces a mass spectrum from representation invariants $C_2(R)$, but it introduces no gauge fields, no couplings $g,g'$, and no Weinberg angle as a function of couplings. The ratio
 \begin{equation}\label{eq:cosw}
-\frac{M_W^2}{M_Z^2}\;=\;\frac{\lambda_+(2)}{\lambda_+(3)}\;=\;\frac{(\sqrt{57}-3)/8}{\sqrt{3}-1}\;=\;0.7770
+\frac{M_W^2}{M_Z^2}\;=\;\frac{\lambda_+(2)}{\lambda_+(3)}\;=\;\frac{(\sqrt{57}-3)/8}{\sqrt{3}-1}\;=\;0.7769
 \end{equation}
 is \emph{hard-wired} by the doublet and triplet Casimirs; numerically it matches PDG $\cos^2\theta_W$ to $10^{-4}$, but it is fixed by the choice of representations rather than dialled by a continuous parameter. Two consequences follow. (i)~The model admits no continuous limit in which $M_W\to M_Z$: custodial-style degeneracy would require choosing two representations whose upper eigenvalues coincide, which is impossible for distinct $\mathrm{SU}(2)$ irreps because $\lambda_+(R)$ is strictly monotonic in $C_2(R)$. There is no Casimir-side analogue of the SM custodial limit $g'\to 0$. (ii)~The unbroken $\mathrm{U}(1)_{\mathrm{EM}}$ subgroup, the photon, the running of $\alpha_{\mathrm{em}}$, and the matching $e=g\sin\theta_W$ have no analogue inside the seed. They must be supplied by an external SM-like gauge layer wrapped around the algebraic mass-spectrum core.
 
@@ -239,7 +274,7 @@ is \emph{hard-wired} by the doublet and triplet Casimirs; numerically it matches
 
 We have presented a minimal algebraic ansatz in which the electroweak gauge-boson and bare-Higgs spectrum follows from two $2\times 2$ Casimir-locked seeds labelled by the two lowest non-trivial $\mathrm{SU}(2)_W$ irreducible representations, sharing a single seed scale $m_0$. Fit~B fixes $m_0=106.5702$~GeV by anchoring the doublet upper eigenvalue to $M_W^2$ and predicts $M_Z$ and $m_{h,\mathrm{bare}}$ at the $10^{-4}$ level. A rank-1 eigenstate-aligned spurion $\Delta=(26.4189\,\mathrm{GeV})^2$ --- naturally generated by the one-loop top Coleman--Weinberg shift at cutoff $m_0$, with Haba \emph{et al.}~\cite{Haba2016} supplying the closest mechanistic precedent for such a radiatively-generated bosonic-seesaw spurion, and equivalently encoded by a dim-6 $|H|^4$ EFT at $\Lambda_d\sim 1$--$2$~TeV --- lifts the bare Higgs to the physical pole. The construction is purely electroweak in scope; the fermion sector, neutrino masses, mixing angles, and gauge couplings are not addressed.
 
-The next derivable items are: (i)~a UV mechanism that fixes $b=1$ from a symmetry rather than as a postulate; (ii)~a derivation of Rule~A from a parent group structure such as the $\mathrm{SO}(32)\supset\mathrm{SO}(28)\times\mathrm{SO}(4)$ chain that produces $\{2,3\}$ as the \emph{minimal} doublet/triplet content; (iii)~since the natural Wigner--Eckart derivation of the $\sqrt{C_2(R)}$ off-diagonal in a single parent multiplet is ruled out (Sec.~\ref{sec:caveats}(a)), the question becomes whether \emph{two} operators (mixing and diagonal mass) generated by the same UV portal --- e.g.\ a higher-dimensional operator $\mathcal{O}_{\rm UV}\sim(\Psi^\dagger T^a\chi)(\bar Q T^a Q)/\Lambda_{\rm UV}^2$ shared between the elementary--composite mixing and the composite mass term --- can naturally produce the Wilson-coefficient relation $|m_{12}|^2/|m_{22}| = m_0^2$ characteristic of the seed; this is the central open derivation problem and the natural target for a partial-compositeness UV completion in the spirit of Ref.~\cite{Caracciolo2013PC}; (iv)~a fermion-mass spurion derivation that mirrors the rank-1 $\Delta$ structure of Sec.~\ref{sec:spurion} and ties an extended Yukawa sector to the seed at the Lagrangian level; (v)~a Lagrangian completion that wraps $\mathrm{SU}(2)_W\times\mathrm{U}(1)_Y$ gauge fields around the algebraic mass-spectrum core and recovers $\cos^2\theta_W=0.7770$ as a dynamical output, addressing the silence noted in Sec.~\ref{sec:caveats}(e).
+The next derivable items are: (i)~a UV mechanism that fixes $b=1$ from a symmetry rather than as a postulate; (ii)~a derivation of Rule~A from a parent group structure such as the $\mathrm{SO}(32)\supset\mathrm{SO}(28)\times\mathrm{SO}(4)$ chain that produces $\{2,3\}$ as the \emph{minimal} doublet/triplet content; (iii)~since the natural Wigner--Eckart derivation of the $\sqrt{C_2(R)}$ off-diagonal in a single parent multiplet is ruled out (Sec.~\ref{sec:caveats}(a)), the question becomes whether \emph{two} operators (mixing and diagonal mass) generated by the same UV portal --- e.g.\ a higher-dimensional operator $\mathcal{O}_{\rm UV}\sim(\Psi^\dagger T^a\chi)(\bar Q T^a Q)/\Lambda_{\rm UV}^2$ shared between the elementary--composite mixing and the composite mass term --- can naturally produce the Wilson-coefficient relation $|m_{12}|^2/|m_{22}| = m_0^2$ characteristic of the seed; this is the central open derivation problem and the natural target for a partial-compositeness UV completion in the spirit of Ref.~\cite{Caracciolo2013PC}; (iv)~a fermion-mass spurion derivation that mirrors the rank-1 $\Delta$ structure of Sec.~\ref{sec:spurion} and ties an extended Yukawa sector to the seed at the Lagrangian level; (v)~a Lagrangian completion that wraps $\mathrm{SU}(2)_W\times\mathrm{U}(1)_Y$ gauge fields around the algebraic mass-spectrum core and recovers $\cos^2\theta_W=0.7769$ as a dynamical output, addressing the silence noted in Sec.~\ref{sec:caveats}(e).
 
 % ---------------------------------------------------------------
 \begin{acknowledgments}
@@ -274,7 +309,7 @@ Prog.\ Theor.\ Exp.\ Phys.\ \textbf{2024}, 083C01 (2024).
 \bibitem{CalmetOliver2007}
 X.~Calmet and J.~F.~Oliver,
 \emph{A Seesaw Mechanism in the Higgs Sector},
-Eur.\ Phys.\ J.\ C \textbf{50}, 113--118 (2007),
+Europhys.\ Lett.\ \textbf{77}, 51002 (2007),
 \href{https://arxiv.org/abs/hep-ph/0606209}{arXiv:hep-ph/0606209}.
 
 \bibitem{Kim2005}
@@ -290,8 +325,8 @@ Phys.\ Rev.\ D \textbf{59}, 075003 (1999),
 \href{https://arxiv.org/abs/hep-ph/9809470}{arXiv:hep-ph/9809470}.
 
 \bibitem{Haba2016}
-N.~Haba, H.~Ishida, R.~Takahashi, and Y.~Yamaguchi,
-\emph{Gauge coupling unification in a classically scale invariant model},
+N.~Haba, H.~Ishida, N.~Okada, and Y.~Yamaguchi,
+\emph{Bosonic seesaw mechanism in a classically conformal extension of the Standard Model},
 Phys.\ Lett.\ B \textbf{754}, 349--352 (2016),
 \href{https://arxiv.org/abs/1508.06828}{arXiv:1508.06828}.
 

@@ -23,8 +23,8 @@
 - Use affirmative exposition. Correct technical errors directly. Avoid rhetorical negative/contrast formulas and adjectival positioning.
 - Keep Lean-style notes in `notes/lean/` for obligations, theorem targets, and expert-trigger prompts. These notes are working memory kept outside Lean compilation.
 - Maintain referee/advisor review loops, including the score table, so conceptual quality and open gaps are visible across iterations.
-- For every substantial loop, call two GPT-5.5 referee subagents and one GPT-5.5 advisor subagent before implementation; record their reports in `reviews/`.
-- After each completed referee/advisor/implementation loop, run a lightweight editor subagent below GPT-5.5 for banned contrast formulas, journalistic language, adjectival positioning, and Physical Review D prose drift. Record the report in `reviews/`, resolve alerts, compile, run prose scans, and commit the loop checkpoint.
+- Use the [GPT-6 model assignments](../AGENTS.md#agent-models) for all roles. For every substantial loop, call two independent referee subagents and one advisor subagent before implementation. Record their reports in `reviews/`.
+- After each completed referee/advisor/implementation loop, run the lightweight editor subagent for banned contrast formulas, journalistic language, adjectival positioning, and Physical Review D prose drift. Record the report in `reviews/`, resolve alerts, compile, run prose scans, and commit the loop checkpoint.
 - Each substantial loop includes random recall: inspect one random bibliography
   or source-inventory entry and one random local note or Lean-style note, then
   record any equation, test, fragment gap, or issue-ledger consequence.

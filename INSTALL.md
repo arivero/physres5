@@ -21,6 +21,6 @@ codex --cd . --ask-for-approval on-request "Read AGENTS.md and codex_tasks/T00_b
 
 Push this directory as a Git repository, connect it in Codex web, and launch tasks from `codex_tasks/`. Start with `T00_bootstrap_repo.md`.
 
-## GPT-5.5 Pro review
+## GPT-6 concept review
 
-After Codex completes T02--T08, paste `prompts/06_gpt55pro_concept_review.md` with the compiled manuscript and review files.
+After Codex completes T02–T08, give the [concept review prompt](prompts/06_concept_review.md), compiled manuscript and review files to the reviewer specified in [Agent models](AGENTS.md#agent-models).

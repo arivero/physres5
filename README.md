@@ -1,6 +1,6 @@
 # DeVries String agentic manuscript project
 
-This repository is a Codex-ready research workspace for turning the current DeVries String paper into a complete manuscript of up to 50 pages.  It is organized so that Codex can work in parallel on analytical calculations, source audits, manuscript expansion, LaTeX compilation, and referee-style criticism, while GPT-5.5 Pro is used as the high-level conceptual reviewer.
+This repository is a Codex-ready research workspace for turning the current DeVries String paper into a complete manuscript of up to 50 pages. The [GPT-6 model assignments](AGENTS.md#agent-models) cover analytical calculations, source audits, manuscript expansion, LaTeX compilation, independent referees, conceptual review and editing.
 
 ## Spin and the two negative branches
 
@@ -69,7 +69,7 @@ The massive replicas of the chain supply the vector of a 16-state supersymmetry 
 - `manuscript/` — REVTeX source, sections, macros, figures, and bibliography.
 - `calculations/` — analytical notes, numerical checks, and tests.
 - `codex_tasks/` — task packets to paste into Codex Cloud or assign to separate Codex agents.
-- `prompts/` — prompts for Codex, GPT-5.5 Pro, referee review, and chapter work.
+- `prompts/` — prompts for Codex, [concept review](prompts/06_concept_review.md), referee review and chapter work.
 - `context/` — project memory, source inventory, style rules, and completion criteria.
 - `references/pdfs/` — source PDFs copied from the sandbox.
 - `family/` — curated work from the sibling de Vries–Rivero projects (dv2, dvFable, physres6, marathon, kkorchestra, kkFable, signed-dv, golden, weak, and the chats workspace). Start with `family/IDEAS.md`; `family/README.md` maps the folders.

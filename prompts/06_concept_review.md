@@ -1,4 +1,6 @@
-# Prompt: GPT-5.5 Pro concept review
+# Concept review
+
+Use the GPT-6 concept reviewer specified in [Agent models](../AGENTS.md#agent-models).
 
 Read the compiled manuscript and the files `PROJECT_BRIEF.md`, `OPEN_ISSUES.md`, and `reviews/referee_report_round1.md`. Evaluate whether the conceptual innovation is stated sharply enough. Focus on:
 

@@ -613,8 +613,8 @@
 ## Review cycle
 
 - Run the referee/advisor cycle in `reviews/referee_advisor_cycle.md` after each substantial rewrite.
-- Each substantial loop must call two GPT-5.5 referee subagents and one GPT-5.5 advisor subagent before implementation.
-- Each substantial loop must also call a lightweight editor subagent below GPT-5.5 to flag banned contrast formulas, journalistic language, adjectival positioning, and prose outside Physical Review D style.
+- Follow the [GPT-6 model assignments](../AGENTS.md#agent-models). Each substantial loop must call two referee subagents and one advisor subagent before implementation.
+- Each substantial loop must also call the lightweight editor subagent to flag banned contrast formulas, journalistic language, adjectival positioning, and prose outside Physical Review D style.
 - Each substantial loop must also inspect one random bibliography or source-inventory entry and one random local note or Lean-style note, then record any equation, test, fragment gap, or issue-ledger consequence.
 - The score table records Loop 48 with the local \(G_2\) flow-overlap target
   and current-review scores.

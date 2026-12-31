@@ -51,11 +51,12 @@ These elements are useful for the workspace.  They should live in appendices, re
 
 ## Review-Loop Rule
 
-Every substantial rewrite loop must call three subagents before implementation:
+Every substantial rewrite loop requires three subagents before implementation.
+Use the [GPT-6 model assignments](../AGENTS.md#agent-models).
 
-1. **Referee A subagent, GPT-5.5.** Skeptical PRD referee focused on correctness, scheme discipline, and overclaiming.
-2. **Referee B subagent, GPT-5.5.** Independent PRD referee focused on string/Kaluza--Klein/\(G_2\) depth, source control, and manuscript structure.
-3. **Advisor subagent, GPT-5.5.** Research advisor focused on conceptual synthesis, new mechanisms, and high-risk improvements.
+1. **Referee A.** Skeptical PRD referee focused on correctness, scheme discipline, and overclaiming.
+2. **Referee B.** Independent PRD referee focused on string/Kaluza--Klein/\(G_2\) depth, source control, and manuscript structure.
+3. **Advisor.** Research advisor focused on conceptual synthesis, new mechanisms, and high-risk improvements.
 
 Record their outputs in `reviews/` before editing.  Then implement revisions that improve derivational clarity, source traceability, or paper-like exposition.
 Each loop after Loop 48 must also satisfy a closure-output gate: issue closure,

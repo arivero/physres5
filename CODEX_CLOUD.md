@@ -14,7 +14,7 @@ Codex Cloud execution therefore uses the supported repository path:
 
 ## Recommended cloud task order
 
-Run these as separate Codex Cloud tasks or as a staged sequence.
+Run these as separate Codex Cloud tasks or as a staged sequence. Use the [GPT-6 model assignments](AGENTS.md#agent-models) for each task and review role.
 
 1. `codex_tasks/T00_bootstrap_repo.md`
 2. `codex_tasks/T01_source_audit_and_bib.md`

@@ -4,14 +4,16 @@ This file records the autonomous improvement loop to run after each manuscript p
 
 ## Cycle protocol
 
-1. **Referee A subagent pass.** Call a GPT-5.5 subagent as a skeptical PRD referee focused on correctness, scheme discipline, and overclaiming. Record:
+Use the [GPT-6 model assignments](../AGENTS.md#agent-models) for each pass.
+
+1. **Referee A subagent pass.** Call a skeptical PRD referee focused on correctness, scheme discipline, and overclaiming. Record:
    - central claim;
    - strongest source-supported result;
    - weakest inference;
    - hidden assumptions;
    - exact revisions or calculations needed.
-2. **Referee B subagent pass.** Call a second GPT-5.5 subagent as an independent PRD referee focused on string/Kaluza--Klein/\(G_2\) depth, source control, and manuscript structure. Record the same fields as Referee A.
-3. **Advisor subagent pass.** Call a GPT-5.5 subagent as an advisor trying to improve the paper after reading both referee reports. Record:
+2. **Referee B subagent pass.** Call an independent PRD referee focused on string/Kaluza--Klein/\(G_2\) depth, source control, and manuscript structure. Record the same fields as Referee A.
+3. **Advisor subagent pass.** Ask the advisor to read both referee reports and propose improvements to the paper. Record:
    - one new conceptual route;
    - one string/Kaluza-Klein mechanism to test;
    - one source to read;
@@ -25,15 +27,14 @@ This file records the autonomous improvement loop to run after each manuscript p
      equation;
    - a source-backed theorem statement added with its target equation and
      stated obstructions.
-6. **Editor pass.** Call a lightweight editor subagent, configured below GPT-5.5, to flag banned contrast patterns, journalistic language, hype, adjectival positioning, and deviations from Physical Review D prose. Store the report in `reviews/`, resolve alerts, and run the prose scans.
+6. **Editor pass.** Call the lightweight editor subagent to flag banned contrast patterns, journalistic language, hype, adjectival positioning, and deviations from Physical Review D prose. Store the report in `reviews/`, resolve alerts, and run the prose scans.
 7. **Random recall pass.** Choose at least one random bibliography or source-inventory entry and one random local note or Lean-style note. Inspect them with the recall skills, then record any equation, test, source-fragment gap, or issue-ledger consequence in `reviews/`, `context/`, or `notes/lean/`.
 8. **Surprise recall pass.** If the advisor pass is conceptually exhausted, use `skills/surprise-source-recall/SKILL.md` to search adjacent local fragments and, if needed, web sources.
 9. **Notes pass.** Add Lean-style obligations in `notes/lean/` for unresolved derivations.
 
-The three subagent calls are mandatory for every substantial loop: two referee subagents and one advisor subagent, all configured to GPT-5.5. Store their reports in `reviews/` before implementation.
-The editor pass is mandatory for every substantial loop. Use a faster model tier
-than GPT-5.5 so the editor functions as a style sentinel with a separate scope
-from the conceptual referees.
+Every substantial loop requires two independent referee subagents and one
+advisor subagent. Store their reports in `reviews/` before implementation.
+The separate editorial pass is also mandatory after implementation.
 The physics result requirement is mandatory for every substantial loop after
 Loop 48.  Sharpening a theorem target counts only when it adds the equation to
 be derived, the obstructions that would rule the route out, and a named next

@@ -6,6 +6,20 @@ Work as a research assistant for a speculative high-energy-physics manuscript. P
 
 Active phase: conceptual manuscript development. Prioritize source reading, section architecture, physical interpretation, explicit assumptions, open analytical obligations, referee/advisor critique cycles, and Lean-style notes. Verification for this phase is LaTeX compilation with `make manuscript`. Leave numerical scripts, numerical sanity checks, and `make numbers` for a user-approved calculation phase.
 
+## Agent models
+
+Use GPT-6 models for all tasks and subagents in this project. These assignments apply to the task packets, prompts and [review cycle](reviews/referee_advisor_cycle.md).
+
+| Task or role | Preferred model |
+|---|---|
+| Planning, analytical research (T02–T07), implementation, manuscript writing and integration (T09) | `gpt-6.3-astra` |
+| Referees A and B (T08), advisor and concept review | `gpt-6.3-astra` |
+| Source audit and bibliography (T01), literature searches and recall | `gpt-6.2-sol` |
+| Bootstrap (T00), LaTeX builds, prose scans and routine verification | `gpt-6.1-terra` |
+| Lightweight editorial review | `gpt-6-luna` |
+
+For tasks spanning several roles, use the model assigned to each role. If a preferred version is unavailable, use another GPT-6 version for that role. Keep the existing fallback for routine checks when Terra is unavailable.
+
 ## Core construction
 
 Use
@@ -55,8 +69,8 @@ Use Lean-style notes in `notes/lean/` when useful to trigger expert review. Thes
 Progress discipline: avoid fake work. Each work block should leave manuscript text, source inventory, conceptual notes, review records, or explicit open issues in a better state.
 After each completed referee/advisor/implementation loop, compile the manuscript,
 run the relevant prose scans, and commit the loop as a checkpoint.
-Each substantial loop also uses a lightweight editor subagent, configured below
-GPT-5.5, to flag banned contrast formulas, journalistic language, adjectival
+Each substantial loop also uses the lightweight editor subagent listed above
+to flag banned contrast formulas, journalistic language, adjectival
 positioning, and prose outside Physical Review D style. Store the editor report
 in `reviews/`, resolve alerts, then run the prose scans.
 Each substantial loop also includes a small recall pass: choose at least one

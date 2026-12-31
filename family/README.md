@@ -1,36 +1,43 @@
-# family/: curated sibling projects
+# The de Vries–Rivero family
 
-physres5 is the umbrella repository for the de Vries–Rivero electroweak
-relation sin²θ = 1 − x₊(3/4)/x₊(2) = 0.22310132. Between May and July 2026
-about fifteen local workspaces explored the same relation. This folder
-keeps their lasting work in one place: each subfolder holds verbatim copies
-of project-authored papers, notes and scripts, plus a `SUMMARY.md` written
-during curation on 2026-09-23.
+The ten projects below study the proposed pole relation
+$1-x_+(3/4)/x_+(2)$. Start with [the shared results](IDEAS.md).
+[Section 3](IDEAS.md#3-closed-routes) gives the calculation and scope of each
+closed route. The links in that table point to the evidence before consolidation.
 
-**Start with [`IDEAS.md`](IDEAS.md).** It merges the results of all ten
-folders, lists each idea once with every project that found it, and opens
-with five concrete actions for the manuscript.
+## Canonical files
 
-## Contents
+| Project | Read first | What to use it for |
+|---|---|---|
+| [chats-regge-kk](chats-regge-kk/SUMMARY.md) | [Boundary-current manuscript](chats-regge-kk/devries-regge-kk-research-project/codexVersion.tex) and [claim ledger](chats-regge-kk/devries-regge-kk-research-project/claim-ledger.md) | Current normalization, geometric couplings and the assumptions behind the pole map. |
+| [dv2](dv2/SUMMARY.md) | [D10 calculations](dv2/paper/d10-new-advances-2026-05-25.tex) and [vacuum construction](dv2/paper/d10-unified-boundary-current-vacuum.tex) | Contact terms, the current metric and endpoint charge balance. |
+| [dvFable](dvFable/SUMMARY.md) | [Tests of the quadratic coefficients](dvFable/SUMMARY.md) | Hypotheses, admissible deformations and the June registration. |
+| [physres6](physres6/SUMMARY.md) | [Electromagnetic coupling](physres6/manuscript/main.tex) | The extra assumption connecting the compactification scale and the vacuum. |
+| [marathon](marathon/SUMMARY.md) | [Casimir ladder](marathon/main.tex) and [references](marathon/refs.bib) | Root identities, conjugates, tower and historical attribution. |
+| [kkorchestra](kkorchestra/SUMMARY.md) | [Relative gain](kkorchestra/notes/Relative_Gain_Source_Action_Admission_Test.md), [custodial lecture](kkorchestra/out/M3_DOUBLET_CUSTODIAL_LECTURE.tex), [reduction](kkorchestra/out/ELECTROWEAK_REDUCTION_STATUS_REPORT.md) | A two-channel Hessian, its normalization and geometric tests. |
+| [kkFable](kkFable/SUMMARY.md) | [Matter representations](kkFable/notes/2026-06-11-option-b-hypercharge-locus-and-matter.md) and [ladder](kkFable/notes/2026-06-11-option-b-d5d6d7-ladder.md) | Charge selection, tensor modes and metric dependence of flux energies. |
+| [signed-dv](signed-dv/SUMMARY.md) | [Signed spectrum](signed-dv/draft/fused_manuscript.tex) and [current pole comparison](../manuscript/sections/E_signed_currents.tex) | Opposite shifts, scalar normalization and the observable sum. |
+| [golden](golden/SUMMARY.md) | [The quantized quartic](golden/SUMMARY.md) | Two original scale choices, proposed tests and corrections. |
+| [weak](weak/SUMMARY.md) | [Scalar seed](weak/PAPER.tex) and [extended model](weak/model/paper/main.tex) | Potential curvature, mixing and parameter count. Use the corrected normalization in the summary. |
 
-| Folder | Source (local, 2026-09-23) | Git | What it holds | Canonical document | Verdict |
-|---|---|---|---|---|---|
-| [`chats-regge-kk/`](chats-regge-kk/SUMMARY.md) | `~/chats/devries-regge-kk-research-project`, `~/chats/prl-devries-electroweak` | none | Claude and Codex tracks from a ChatGPT corpus; claim ledger; gate notes | `claudeFinal.tex` (48 pp), `codexVersion.tex` (80 pp), PRL letter + supplement | conditional construction of A1; its physical readings were withdrawn by dv2 and dvFable |
-| [`dv2/`](dv2/SUMMARY.md) | `~/dv2` | local only | clean restart, seven milestones, D10 boundary-current route | `paper/d10-new-advances-2026-05-25.tex` (13 pp) | parked: scoped no-prediction theorem |
-| [`dvFable/`](dvFable/SUMMARY.md) | `~/dvFable` | local only | pre-registered forcing tests with scripts | none (no terminal state reached) | every candidate principle leaves r = γ/α free |
-| [`physres6/`](physres6/SUMMARY.md) | `~/physres6` | local only | PRL spin-off: KK moduli fix sin²θ and α | `manuscript/main.tex` (3 pp) | major revision; α follows from the scale tie |
-| [`marathon/`](marathon/SUMMARY.md) | `~/marathon` | none | hand-derived synthesis paper | `main.tex` (14 pp) | exact algebra verified; significance left to a trials audit |
-| [`kkorchestra/`](kkorchestra/SUMMARY.md) | `~/kkorchestra` | none | CP²/Aloff–Wallach KK programme | NCG translation (26 pp), custodial lecture (8 pp) | labels get a geometric home; the matrix stays underived |
-| [`kkFable/`](kkFable/SUMMARY.md) | `~/kkFable` | local only | Option-B re-derivation on X_{1,1} | `out/OPTIONB_X11_DIDACTIC.tex` (14 pp) | Option B dead; electroweak alternation on the ladder |
-| [`signed-dv/`](signed-dv/SUMMARY.md) | `~/signed-dv-custodial-project`, `~/hans` | local only | signed roots and the κ = 3/8 correction | `draft/fused_manuscript.tex` (16 pp, EPJ Plus) | GO from internal critic, unsubmitted; κ an ansatz |
-| [`golden/`](golden/SUMMARY.md) | `~/golden2`, `~/golden` | local only | quantized quartic, superstrings and KK | `golden2/quartic_strings_kk.md` (40 pp) | referee: "Mathematical interest: LOW" |
-| [`weak/`](weak/SUMMARY.md) | `~/weak` | local only | Casimir-locked seesaw as a particle model | `PAPER.tex` (6 pp) | ansatz; strongest list of failed field-theory routes |
+## Using the archive
 
-None of the sibling repositories has a remote; this folder is their only
-off-machine copy. The complete projects (git histories, chats, third-party
-PDFs, run outputs) moved on 2026-09-23 into `~/physres5lineage/`, which stays
-off GitHub; the paths in the table and in each `SUMMARY.md` are their
-locations before the move.
+Edit the canonical file for each result. Keep an issue-dependent source until
+its question is settled. In particular [#11](https://github.com/arivero/physres5/issues/11)
+covers six option B notes, [#13](https://github.com/arivero/physres5/issues/13)
+the Hosotani calculation and [#16](https://github.com/arivero/physres5/issues/16)
+the D6 fermion bridge. The coefficient count in [#12](https://github.com/arivero/physres5/issues/12)
+was settled by the signed-current calculation. The outstanding remarks are in
+[#23](https://github.com/arivero/physres5/issues/23).
+
+The [September collection at the pre-triage revision](https://github.com/arivero/physres5/tree/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family)
+preserves earlier drafts, reports and file manifests. For example, use
+`git show f1d01bc:family/dv2/SUMMARY.md` for its original file list. Some
+source notes cited by those projects were never imported. Their references
+identify provenance and require independent verification before use.
+The active [manuscript](../manuscript/main.pdf) now places the chain tests
+in Appendix C and the signed branches in Appendix D. Older project labels
+refer to the [earlier layout](../manuscript/mainlargo.pdf).
 
 ## Lineage
 
@@ -48,35 +55,3 @@ In `~/physres5lineage/` the projects keep their dependencies: dvFable
 symlinks dv2 and kkFable symlinks kkorchestra (relative links), and
 kkorchestra's notes cite PDFs under the old path `~/physres6/references/`,
 now `~/physres5lineage/physres6/references/`.
-
-## Curation rules
-
-- Copied files are byte-identical to their sources and keep the source's
-  relative layout; links to files that were left out dangle.
-- Left in the sources: raw chat and conversation transcripts, third-party
-  PDFs and transcriptions (cited by arXiv id in each `SUMMARY.md`), agent
-  PROMPT/OUT logs (their verdicts are summarized), `OPUS_IDEAS.md` files
-  (folded into the summaries and `IDEAS.md`), and build files.
-- `SUMMARY.md` files use the physres5 tags A1–A3 and the Appendix D targets;
-  each lists what was copied and what was left out.
-- Curator checks added during curation are marked as such, for example
-  `signed-dv/curator_checks.py` (checks C1–C9) and the cross-checks in the
-  physres6, marathon and kkorchestra summaries.
-
-## De-duplication (2026-09-23)
-
-- Removed during de-duplication: the pandoc PDF of kkorchestra's status report
-  (its Markdown source carries the same text); kkFable's `OPUS_IDEAS.md`; the
-  PDF of golden, the companion of golden2; the PDF of weak's 15-page
-  `model/paper/main.tex`, the companion of `PAPER.tex`. Companions keep
-  their source for the sections the summaries cite.
-- Results that several projects found independently are merged in
-  `IDEAS.md`; the per-project summaries keep their own statements.
-- Duplicates kept on purpose: `physres6/manuscript/macros.tex` and
-  `references.bib` (needed for a standalone build), and the small
-  per-project scripts that recompute x±(J), which their own check runners
-  call. The canonical implementation is `calculations/devries_spectrum.py`
-  at the repository root.
-
-Projects that only cite the relation (dualsm, phys3, phys4, koide-formula,
-pdghist, physres1) stay outside this folder.

@@ -8,7 +8,7 @@ Active phase: conceptual manuscript development. Prioritize source reading, sect
 
 ## Agent models
 
-Use GPT-6 models for all tasks and subagents in this project. These assignments apply to the task packets, prompts and [review cycle](reviews/referee_advisor_cycle.md).
+Use GPT-6 models for all tasks and subagents in this project. These assignments apply to the task packets, prompts and review cycle.
 
 | Task or role | Preferred model |
 |---|---|
@@ -66,17 +66,30 @@ Use affirmative exposition. Prefer equations, explicit assumptions, derived cons
 Do not use rhetorical contrast formulas. Avoid phrases such as “not X, but Y,” “X, not Y,” “not merely X,” “rather than,” and close variants — the canonical example is the Bond formula “shaken, not stirred.” This pattern is heavy in pretraining (it saturates referee reports and review prose), so it recurs across models and must be suppressed per sentence. Correct technical errors directly. Avoid adjectival positioning where an equation, assumption, consequence, or test can do the work.
 Use Lean-style notes in `notes/lean/` when useful to trigger expert review. These notes are not compiled; they record obligations, assumptions, and open derivations.
 
-Progress discipline: avoid fake work. Each work block should leave manuscript text, source inventory, conceptual notes, review records, or explicit open issues in a better state.
-After each completed referee/advisor/implementation loop, compile the manuscript,
-run the relevant prose scans, and commit the loop as a checkpoint.
-Each substantial loop also uses the lightweight editor subagent listed above
-to flag banned contrast formulas, journalistic language, adjectival
-positioning, and prose outside Physical Review D style. Store the editor report
-in `reviews/`, resolve alerts, then run the prose scans.
-Each substantial loop also includes a small recall pass: choose at least one
-random bibliography or source-inventory entry and one random local note or
-Lean-style note, inspect them, and record any equation, test, source-fragment
-gap, or issue-ledger consequence.
+## Review cycle
+
+For substantial manuscript revisions, ask two independent referees to assess
+the physics and source support. Ask the advisor to read both assessments
+before implementation. After editing, have the lightweight editor check
+contrast formulas, journalistic language, adjectival positioning and Physical
+Review D style. Resolve alerts and run the relevant prose scans. For recall,
+inspect a random bibliography or inventory entry and a random local or
+Lean-style note. Incorporate any useful equation, test or source gap.
+Compile the manuscript and commit each completed loop.
+
+## Reports and files
+
+1. Keep referee, advisor, editor and recall reports outside the tree. Put accepted changes in the manuscript or notes. Add one line per loop to the commit message explaining what was accepted or rejected and why.
+2. Record open findings in a GitHub issue with their assumptions, numbers and closure criteria. Keep dependent files until that issue closes.
+3. Keep one canonical file per result. Use [the family index](family/README.md) or `notes/` to locate it. Move every hypothesis, number and dated prediction before deleting the superseded files in the same commit. Apply this rule throughout `family/`. When in doubt, keep the file.
+4. Save any isolated useful line from a deleted file in an issue and cite the issue in the commit. Quote any discarded remark in the commit message.
+
+## Negative results
+
+5. Aim for a construction, a derivation or a number. A closed route leaves the task open. It earns no completed loop, issue closure or reported progress.
+6. Give each closed route one row in [family/IDEAS.md §3](family/IDEAS.md#3-closed-routes) with the route, calculation, scope and proof pinned to a commit and lines. Keep it out of separate files, ledgers, verdict tables and sections.
+7. Require a calculation for each row. Omit searches without a result, missing derivations, untried ideas and referee opinions. Extend an existing row first. Delete a row when its hypothesis fails.
+8. Start a loop aimed at ruling something out only when the owner requests that test.
 
 ## Repository commands
 

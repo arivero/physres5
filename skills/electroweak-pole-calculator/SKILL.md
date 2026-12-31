@@ -17,4 +17,4 @@ Use this skill for W/Z mass-ratio calculations and scheme checks.
 
 ## Output
 
-Create or update `reviews/electroweak_numbers_report.md`.
+Update the canonical pole comparison with the input definitions, propagated uncertainties and source citations. Return the check results in chat. Keep reports out of the repository under the review policy in `AGENTS.md`.

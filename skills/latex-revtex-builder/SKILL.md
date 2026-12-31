@@ -17,4 +17,4 @@ Use this skill for LaTeX compilation, bibliography, and page-count checks.
 
 ## Output
 
-Create `reviews/build_report.md`.
+Return the build status, page count and actionable errors in chat. Keep reports out of the repository under the review policy in `AGENTS.md`.

@@ -4,7 +4,7 @@ This repository is a Codex-ready research workspace for turning the current DeVr
 
 ## Spin and the two negative branches
 
-[Appendix D](manuscript/sections/E_signed_currents.tex) of the [manuscript](manuscript/main.pdf) derives the doublet and adjoint blocks of one signed functional. An exchange between two normalized singlets gives $\kappa\le 3/8$, with equality for complete exchange. The choice of exchange and the identification with the weak currents remain hypotheses. The [dated tests](reviews/signed-branch-tests-2026-12-31.md) compare the sum $F^2+m_H^2$ independently of $\kappa$ and distinguish the measured W from the charged pole derived from the positive roots.
+[Appendix D](manuscript/sections/E_signed_currents.tex) of the [manuscript](manuscript/main.pdf) derives the doublet and adjoint blocks of one signed functional. An exchange between two normalized singlets gives $\kappa\le 3/8$, with equality for complete exchange. The choice of exchange and the identification with the weak currents remain hypotheses. The [dated tests](notes/signed-branch-tests-2026-12-31.md) compare the sum $F^2+m_H^2$ independently of $\kappa$ and distinguish the measured W from the charged pole derived from the positive roots.
 
 The neutral residues determine a charged mass and a tree Fermi scale. With one charged pole and a common momentum-independent kinetic form, the measured charge and Fermi constant would require a negative heavy neutral contribution at the proposed ratio. The appendix calculates the leading gauge logarithms of massive vectorlike pairs and a possible charged-singlet contribution to muon decay. The vacuum spectrum and lepton couplings needed for full matching are open.
 

@@ -23,4 +23,4 @@ Push this directory as a Git repository, connect it in Codex web, and launch tas
 
 ## GPT-6 concept review
 
-After Codex completes T02–T08, give the [concept review prompt](prompts/06_concept_review.md), compiled manuscript and review files to the reviewer specified in [Agent models](AGENTS.md#agent-models).
+After Codex completes T02–T08, give the [concept review prompt](prompts/06_concept_review.md), compiled manuscript and current review findings to the reviewer specified in [Agent models](AGENTS.md#agent-models).

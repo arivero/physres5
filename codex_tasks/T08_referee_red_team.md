@@ -2,21 +2,16 @@
 
 ## Goal
 
-Find weaknesses before the final expansion.
+Identify the assumptions, calculations and observable tests needed for the next revision.
 
 ## Instructions
 
-1. Read the full manuscript.
-2. Create `reviews/referee_report_round1.md` with:
-   - strongest claims;
-   - unsupported claims;
-   - equations that require derivation;
-   - likely referee objections;
-   - concrete revisions.
-3. Create `reviews/falsification_tests.md` with tests that can disconfirm the proposal.
-4. Mark each manuscript section as derived, cited, conjectural, or open.
-5. Do not rewrite the full manuscript in this task.
+1. Read the full manuscript and follow the [review cycle](../AGENTS.md#review-cycle).
+2. Ask the two independent referees to identify the strongest supported claims, unsupported claims, equations requiring derivation and concrete revisions.
+3. Give both assessments to the advisor. Return the resulting priorities and tests in chat.
+4. Mark each manuscript section as derived, cited, conjectural or open. Incorporate accepted tests into the relevant section or canonical note.
+5. Track unresolved findings in issues with their assumptions and closure criteria. Keep reports out of the tree. Summarize decisions and reasoning in the commit.
 
 ## Done when
 
-The review files exist and include actionable revisions.
+The next revision has a specific calculation or observable to address, and accepted changes are recorded with their supporting evidence.

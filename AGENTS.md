@@ -77,6 +77,8 @@ inspect a random bibliography or inventory entry and a random local or
 Lean-style note. Incorporate any useful equation, test or source gap.
 Compile the manuscript and commit each completed loop.
 
+The [review archive](reviews/README.md) explains how to recover earlier reports.
+
 ## Reports and files
 
 1. Keep referee, advisor, editor and recall reports outside the tree. Put accepted changes in the manuscript or notes. Add one line per loop to the commit message explaining what was accepted or rejected and why.

@@ -22,9 +22,14 @@
 - The string-theory framing should recover the older dual-model and Kaluza-Klein particle-structure ambition while keeping conjectures labeled.
 - Use affirmative exposition. Correct technical errors directly. Avoid rhetorical negative/contrast formulas and adjectival positioning.
 - Keep Lean-style notes in `notes/lean/` for obligations, theorem targets, and expert-trigger prompts. These notes are working memory kept outside Lean compilation.
-- Maintain referee/advisor review loops, including the score table, so conceptual quality and open gaps are visible across iterations.
-- Use the [GPT-6 model assignments](../AGENTS.md#agent-models) for all roles. For every substantial loop, call two independent referee subagents and one advisor subagent before implementation. Record their reports in `reviews/`.
-- After each completed referee/advisor/implementation loop, run the lightweight editor subagent for banned contrast formulas, journalistic language, adjectival positioning, and Physical Review D prose drift. Record the report in `reviews/`, resolve alerts, compile, run prose scans, and commit the loop checkpoint.
+- Use the [GPT-6 model assignments and review cycle](../AGENTS.md#agent-models).
+  For substantial changes, obtain two independent referee assessments and an
+  advisor synthesis before implementation. Use the lightweight editor after
+  editing. Resolve alerts, compile and run prose scans.
+- Keep reports and scores out of the tree. Record decisions and rationale
+  in the commit and integrate useful results in the canonical text. Track
+  open findings in issues. See [the review archive](../reviews/README.md)
+  for the historical reports, score table and recovery instructions.
 - Each substantial loop includes random recall: inspect one random bibliography
   or source-inventory entry and one random local note or Lean-style note, then
   record any equation, test, fragment gap, or issue-ledger consequence.
@@ -141,7 +146,7 @@
   \(\partial_{\alpha_H}^2V_{\rm eff}\), with CHM boundary bookkeeping and
   Haba-Oda/Bucci scalar/radion addresses.  The direct `..` read is recorded in
   `context/parent_directory_loop32_read.md`; reports are in
-  `reviews/normalization_loop32_*.md`.
+  [the review archive](../reviews/README.md) (loop 32).
 - Loop 33 makes O1 a strict ordered-sampling package.  The electroweak source
   variable must supply
   \[
@@ -160,7 +165,7 @@
   map.  Coquereaux supplies generalized-connection grading vocabulary; CHM is
   the active normalization arena.  The direct `..` read is recorded in
   `context/parent_directory_loop33_read.md`; reports are in
-  `reviews/normalization_loop33_*.md`.
+  [the review archive](../reviews/README.md) (loop 33).
 - Loop 34 makes O4 an entry-by-entry source-kernel ledger.  The first pass/fail
   theorem is the hatted CHM current entry
   \[
@@ -182,7 +187,7 @@
   The Hodge/SUSY-QM route is the companion square-root entry target; \(G_2\)
   is the local-operator audit; endpoint/Chan--Paton is the matrix arena.  The
   direct `..` read is recorded in `context/parent_directory_loop34_read.md`;
-  reports are in `reviews/normalization_loop34_*.md`.
+  reports are in [the review archive](../reviews/README.md) (loop 34).
 
 - Loop 35 tightened O17 into a photon-zero endpoint theorem target.  The
   manuscript now asks for one source datum
@@ -200,7 +205,7 @@
   \(U(1)_{\rm em}\) kinetic normalization, and running/matching convention.
   Salam--Strathdee and Witten supply the Kaluza--Klein gauge-kinetic source
   trail; Jegerlehner and Martin--Robertson supply the running/scheme trail.
-  Reports are in `reviews/normalization_loop35_*.md`.
+  Reports are in [the review archive](../reviews/README.md) (loop 35).
 
 - Loop 36 tightened O18/O19 into a shared sector-duality target:
   \[
@@ -214,7 +219,7 @@
   ledger entry.  The D0/space-filling branch-scaling labels are admissibility
   diagnostics pending a primary rotating-\(p\)-brane exponent source,
   negative-branch reading, and a Neumann--Dirichlet boundary map.  Reports are
-  in `reviews/normalization_loop36_*.md`.
+  in [the review archive](../reviews/README.md) (loop 36).
 
 - Loop 37 normalized remaining O1/O10 body prose.  Sec. IV now states a CHM
   single-source interval theorem diagram
@@ -228,7 +233,7 @@
   manuscript-facing source claims: Witten for the \(D=11\) endpoint, CHM for
   interval boundary data, six-dimensional string sources for the colourless
   \(D=6\) arena, and local \(G_2\) references for singular-source tests.
-  Reports are in `reviews/normalization_loop37_*.md`.
+  Reports are in [the review archive](../reviews/README.md) (loop 37).
 - Loop 38 tightens O20/Target X.  Rendered Witten pages 665--666 now supply the
   source-equation audit for \(d+d^*\), \(d_t\), \(H_t\), and the Hessian term.
   The Hodge/SUSY-QM square-root entry is source-backed as a theorem template;
@@ -331,17 +336,16 @@
 
 ## Resume state after context renewal
 
-- Renewal checklist: read the repository-root `AGENTS.md`, then this memory file, then `OPEN_ISSUES.md`, `context/source_inventory.md`, `context/concept_claims_matrix.md`, and `reviews/referee_advisor_cycle.md` before making manuscript claims.
+- Renewal checklist: read the repository-root `AGENTS.md`, then this memory file, then `OPEN_ISSUES.md`, `context/source_inventory.md`, `context/concept_claims_matrix.md` and the review cycle in `AGENTS.md` before making manuscript claims.
 - Active instruction hierarchy for this workspace: preserve precision; label assumptions, conjectures, derived consequences, and open analytical obligations; keep the DeVries relation kinematical until a dynamical derivation is supplied.
 - The active thread target remains the long Physical Review D version of at least sixty readable pages unless the user explicitly revises the goal.
 - Conceptual work has priority: source reading, manuscript architecture, physical interpretation, theorem targets, referee/advisor critique cycles, and Lean-style notes.
 - Verification in the current phase means `make manuscript`. Calculation commands are reserved for a user-approved calculation phase.
 - Style rule for renewal: use affirmative exposition; correct technical errors directly; avoid rhetorical contrast formulas and adjectival positioning.
-- Current compiled draft: `manuscript/main.pdf`, last known length 99 pages after the Loop 39 `make manuscript`.
-- The 60-page long-version target has been reached in page count. Continue improving derivational force and source audit quality in future passes.
+- The 99 pages at Loop 39 referred to a former long layout. Use `manuscript/main.pdf` for the current text and `manuscript/mainlargo.pdf` for the historical extended version.
 - Recently expanded sections: pole-scheme ledger, electroweak assignment theorem target, radical placement ledger, dual-model lineage, expanded Kaluza-Klein interval route, toy boundary operator, endpoint gauge-data and brane-Higgsing dictionary, expanded G2 localization, three-route comparison, expanded negative-branch scalar-functional analysis, theorem-target appendix, flavor boundary, global-form constraints, and status ledger.
 - Pending next work: choose one matrix entry in the route comparison and push it toward a derivation from endpoint, interval, or \(G_2\) source data.
-- Editorial next work: run `reviews/paper_normalization_plan.md` to turn the reference draft from workshop/scaffolding prose into paper prose.
+- For editorial work follow the current [review cycle](../AGENTS.md#review-cycle). The former normalization plan is available through the [review archive](../reviews/README.md).
 - Added pending reconstruction issue O10: the canonical full-gauge interpolation is total \(D=11\to D=10\to D=9\), corresponding to internal KK \(7\to6\to5\), from full \(SU(3)\times SU(2)\times U(1)\) through a DeVries six-dimensional interior to \(SU(3)\times U(1)_{\rm em}\). Treat this as source-audit pending; start from `/home/codexssh/phys3/sources/unbroken_susy.md` lines 69--71 and Witten 1981 fragments.
 - Also preserve the colourless electroweak count: total \(D=7\to D=6\to D=5\), corresponding to internal KK \(3\to2\to1\), with six-dimensional superstrings as the middle-dimensional source anchor.
 - Round 2 converted O10 into a dimensional Schur-complement target: the \(D=10/6\) middle line must provide \(\mathcal B(t_\star)\), \(\mathcal H_J=\operatorname{span}\{h_J,a_J\}\), \(K_J(t_\star,\lambda)\), and the pole-matching rule.

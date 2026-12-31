@@ -8,4 +8,4 @@ You are working on the DeVries String manuscript. Read the assigned `codex_tasks
 4. tests to run;
 5. risks and status labels.
 
-Do not edit files until the plan is complete. After editing, run the specified checks and write a short report in `reviews/`.
+Do not edit files until the plan is complete. After editing, run the specified checks and summarize the results in chat. Put the decisions and their rationale in the commit message.

@@ -1,6 +1,6 @@
 # signed-dv family: signed de Broglie–de Vries roots and the κ = 3/8 correction
 
-**Pole comparison, 31 December 2026.** The [dated tests](../../reviews/signed-branch-tests-2026-12-31.md)
+**Pole comparison, 31 December 2026.** The [dated tests](../../notes/signed-branch-tests-2026-12-31.md)
 use the 2026 Z pole and the observable Fermi scale. They give
 κ_H = 0.3720 ± 0.0149 and κ_F = 0.37631 ± 0.00072 with W derived from
 the positive roots. The second difference from 3/8 is 1.82 standard

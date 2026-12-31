@@ -16,7 +16,7 @@ scaling argument for the transverse and base terms.
 ## Signed branches and scalar normalization, 31 December 2026
 
 The [calculation](manuscript/sections/E_signed_currents.tex) and
-[dated comparison](reviews/signed-branch-tests-2026-12-31.md) settle three
+[dated comparison](notes/signed-branch-tests-2026-12-31.md) settle three
 questions about the archived arguments.
 
 - [#12](https://github.com/arivero/physres5/issues/12). The single mixing leaves one field after elimination. The difference of two quadratic energies gives the retained signed form. With a free mass scale the ratio sees one shape parameter. The [stationarity test](family/IDEAS.md) applies to the zeros of the derivative on the physical interval.

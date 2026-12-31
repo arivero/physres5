@@ -13,9 +13,9 @@ Use this skill for open issues O1-O7.
 2. Write assumptions explicitly.
 3. Derive symbolically as far as possible.
 4. If the derivation fails, state the missing assumption.
-5. Update `calculations/*.md`, the relevant manuscript section, and `OPEN_ISSUES.md`.
+5. Update the canonical calculation or manuscript section and the relevant open issue.
 6. Run tests and compile.
 
 ## Output
 
-Create `reviews/analytic_gap_<issue>.md`.
+Put the derivation in the canonical manuscript section or note and track any remaining gap in the corresponding issue. Keep reports out of the repository under the review policy in `AGENTS.md`.

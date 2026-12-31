@@ -2,7 +2,7 @@
 
 Use the GPT-6 concept reviewer specified in [Agent models](../AGENTS.md#agent-models).
 
-Read the compiled manuscript and the files `PROJECT_BRIEF.md`, `OPEN_ISSUES.md`, and `reviews/referee_report_round1.md`. Evaluate whether the conceptual innovation is stated sharply enough. Focus on:
+Read the compiled manuscript, `PROJECT_BRIEF.md`, `OPEN_ISSUES.md` and the current referee findings supplied in the conversation. Evaluate whether the conceptual innovation is stated sharply enough. Focus on:
 
 1. why the DeVries relation is a pole-spectrum statement;
 2. whether the electroweak projective-angle interpretation is coherent;

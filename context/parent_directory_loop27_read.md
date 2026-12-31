@@ -49,4 +49,4 @@ manuscript claims.
 - `manuscript/sections/D_theorem_targets.tex`
 - `OPEN_ISSUES.md`
 - `notes/lean/CHMCurrentEntry.lean`
-- Loop 27 referee/advisor reports in `reviews/`
+- Loop 27 referee/advisor reports in the [review archive](../reviews/README.md)

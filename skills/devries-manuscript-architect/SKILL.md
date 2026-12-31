@@ -17,4 +17,4 @@ Use this skill when asked to plan, restructure, or expand the full manuscript.
 
 ## Output
 
-Create a report in `reviews/architect_report.md` with the plan, page allocation, and next tasks.
+Return the plan, page allocation and next tasks in chat. Keep reports out of the repository under the review policy in `AGENTS.md`.

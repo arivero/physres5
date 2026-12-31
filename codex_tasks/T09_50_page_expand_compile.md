@@ -12,8 +12,8 @@ Produce the full manuscript draft.
 4. Move long algebra to appendices.
 5. Add a final `Status of the analytical program` section that lists what has been solved and what remains.
 6. Run `make manuscript`.
-7. Record page count in `reviews/final_build_report.md`.
+7. Report the page count, commands, results and remaining issues in chat.
 
 ## Done when
 
-The manuscript compiles to 35–50 pages and the final report states commands run, page count, and remaining open issues.
+The manuscript compiles to 35–50 pages and the chat summary states commands run, page count, and remaining open issues.

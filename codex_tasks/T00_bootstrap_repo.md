@@ -19,7 +19,7 @@ Verify repository structure, build commands, and source inventory before manuscr
 2. Run `make numbers`, `make test`, and `make manuscript`.
 3. Repair only build/test breakage.
 4. Do not expand physics prose in this task.
-5. Create `reviews/T00_bootstrap_report.md` summarizing:
+5. Return a short summary in chat covering the following items.
    - commands run;
    - results;
    - any repair made;

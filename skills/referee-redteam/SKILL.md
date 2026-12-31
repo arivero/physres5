@@ -17,4 +17,4 @@ Use this skill after major manuscript edits.
 
 ## Output
 
-Create `reviews/referee_report_roundN.md` and `reviews/falsification_tests.md`.
+Return the referee assessment and proposed tests in chat. Incorporate accepted tests into the canonical text and track open findings in issues. Keep reports out of the repository under the review policy in `AGENTS.md`.

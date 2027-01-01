@@ -1,0 +1,1105 @@
+\section{Weak currents and two lengths on a finite graph}
+\label{app:finite-currents}
+% Status: derived classical model and inverse tests. The auxiliary
+% representations, end law and gauge normalization are hypotheses.
+% Gravitational embedding and radiative protection remain open.
+
+On two uniform paths with aligned doublets, two identified pairs
+of massive neutral vectors predict both light masses and the next
+charged mass at tree level. The inverse uses a known subdivision,
+two distinct level numbers and an assignment of the longer path.
+It leaves the coefficient selecting the light mass ratio free.
+With additional polarization at the junction, a related test
+predicts a charged line shape from neutral data.
+
+The internal geometry is a finite path with dynamical edge lengths.
+One portion carries weak gauge fields, the other hypercharge.
+Identify points at equal fractional distance from their junction by
+a set of scalar doublets. A constant vacuum in these coordinates has
+a useful property. The two light massive vectors have constant profiles
+in their respective gauge factors. Their light vertices then have
+the one-doublet normalization at finite length. In the lens model
+the charged harmonic had a nonconstant squared modulus. This change
+in the wave functions removes the angular factor in
+Eq.~\eqref{eq:lens-four}.
+
+Adjacent weak and Abelian gauge chains appear in
+Ref.~\cite{AdjacentMoose2004}, Fig.~1 and Eqs.~(2.1)--(2.4).
+A localized Higgs on a common flat interval gives the boundary
+kernels of Ref.~\cite{Barbieri2004LEP}, Sec.~5.1. We consider two
+lengths, a finite number of sites and two distinct choices of where
+the scalar couples. The two-length variation and current inversion
+draw on Refs.~\cite{KKLengthPressure,KKCurrentInverse}. Here they
+are calculations in a four-dimensional effective action on a fixed
+Minkowski base. We specify all the metric variables of this action.
+A higher-dimensional gravitational completion would add field equations.
+
+\subsection{Equilibrium of the two lengths}
+\label{sec:finite-strain}
+
+Take $N\ge2$ cells on each portion. Use $Y,L$ for the Abelian and
+weak sides and $d_Y,d_L>0$ for their lengths. Introduce a reference
+length $\ell$ and dimensionless edge lengths $h_e>0$ in units of
+$\ell$. From the exterior end of $Y$ measure two distances,
+\begin{equation}
+ x_{3/4}=d_Y/\ell,\qquad x_2=(d_Y+d_L)/\ell .
+ \label{eq:finite-distances}
+\end{equation}
+The subscripts specify which probe terminates at the junction and
+which continues to the other end. In the gauge calculation the
+junction will be site zero on both sides.
+
+Use two copies of one positive strain energy. Let $V$ carry auxiliary
+spin $j$, $J=j(j+1)$, $T^{(j)} n=(T_a n)_a$ and $\|n\|=1$.
+Set $\mathcal H=V\oplus(V\otimes\mathbb C^3)$ and
+\begin{equation}
+ U=(n,0),\quad V_0=(0,T^{(j)} n),\quad
+ \widehat T=1_4\otimes T^{(j)} .
+\end{equation}
+Use $\mathcal H\simeq\mathbb C^4\otimes V$ in the last definition.
+Then $\widehat T^\dagger\widehat T=J\,1_{\mathcal H}$,
+$\|V_0\|^2=J$ and $\langle V_0,U\rangle=0$.
+These fields are electroweak singlets. The chosen spins are the
+first two nonzero covering labels of Appendix~\ref{app:lens-poles}.
+Their use in the boundary data and the nested paths of
+Eq.~\eqref{eq:finite-distances} are inputs.
+
+For each path let $\Phi$ take values in $\mathcal H$ at its nodes.
+With fixed dimensionless $\delta,b>0$ impose
+\begin{align}
+ \Phi_{\rm start}&=\delta V_0,\qquad
+ \Phi_{\rm end}=\widehat T^\dagger\psi,\nonumber\\
+ {\cal V}_J&=\sum_{e\ {\rm on\ path}}
+ \frac{\|\Delta_e\Phi-h_e U\|^2}{h_e}
+ +\frac{\|\psi\|^2}{b}.
+ \label{eq:finite-strain}
+\end{align}
+Here $\Delta_e$ follows the path orientation.
+A common positive energy density multiplies the dimensionless
+potential. The first term assigns a preferred gradient. The last
+allows the endpoint to move. The mechanism of a scalar with boundary
+energies has a warped gravitational precedent in
+Ref.~\cite{GoldbergerWise1999}. The finite action above uses a
+different boundary law.
+
+For fixed endpoints the minimizing slope is constant by
+Cauchy--Schwarz, so the sum is
+$\|\widehat T^\dagger\psi-\delta V_0-x U\|^2/x$ at its minimum, with
+$x=\sum h_e$ on this path. Fixing $q_b=\widehat T^\dagger\psi$ costs
+at least $\|q_b\|^2/(bJ)$ at the end, attained by
+$\psi=\widehat T q_b/J$. Minimizing over $q_b$ yields
+\begin{align}
+ q_b&=\frac{bJ}{x+bJ}(\delta V_0+xU),\nonumber\\
+ {\cal V}_{J,\min}(x)&=\frac{x^2+\delta^2 J}{x+bJ},\nonumber\\
+ {\cal V}'_{J,\min}(x)&=\frac{x^2+2bJx-\delta^2J}{(x+bJ)^2}.
+ \label{eq:finite-pressure}
+\end{align}
+The unique positive equilibrium and its curvature are
+\begin{align}
+ x_J&=b\left(\sqrt{J^2+(\delta/b)^2J}-J\right),\nonumber\\
+ {\cal V}''_{J,\min}(x_J)&=\frac{2}{x_J+bJ}>0 .
+ \label{eq:finite-lengths}
+\end{align}
+The equation $x_J^2=J(\delta^2-2b x_J)$ gives strict increase
+with $J$, so both portions have positive length. For the common
+end law $\delta=2b$ one obtains
+\begin{equation}
+ x_J=2b x_+(J),\qquad
+ \frac{d_Y}{d_Y+d_L}=C_* .
+ \label{eq:finite-fraction}
+\end{equation}
+This derives the positive root as an equilibrium distance.
+The other root is outside the space of metrics.
+The ratio $\delta/(2b)$ specifies a displacement relative to an
+end compliance. A measurement of the imposed displacement and the
+linear response $q_b$ in Eq.~\eqref{eq:finite-pressure} can test the
+law without a mass measurement. The Casimir algebra alone allows a
+continuous change of that ratio.
+
+For definiteness add
+$\xi\sum_{i=L,Y}\sum_{e\in i}(h_e-d_i/(N\ell))^2$ to the potential
+in the same units, with $\xi>0$. Use kinetic terms with positive
+canonical metric for the independent real components of the strain
+fields, and kinetic metric $f_d^2\,1_2$ for
+$(\log(d_Y/\ell),\log(d_L/\ell))$. Give the zero-sum shape
+coordinates on each side a separate positive constant kinetic metric.
+The minimizing lengths are uniform within each portion. The Hessian
+in the strain fields at fixed lengths is positive since a zero
+variation would have zero endpoint cost and zero slope everywhere
+with fixed start. Its Schur complement has length block
+\begin{equation}
+ {\cal J}^{T}
+ \operatorname{diag}\left(\frac{2}{x_J+bJ}\right)
+ {\cal J},\qquad
+ {\cal J}=\ell^{-1}\begin{pmatrix}1&0\\1&1\end{pmatrix}
+ \label{eq:finite-hessian}
+\end{equation}
+in $(d_Y,d_L)$ and shape block $2\xi\,1$ in orthonormal zero-sum
+coordinates. Both are positive. Multiplication by the length
+Jacobian for logarithmic coordinates preserves positivity. This
+includes all internal length fluctuations of the finite action.
+The path in its proper coordinate is intrinsically flat. All edge
+lengths are bounded below at equilibrium by $\min_i d_i/N$.
+There is no warp singularity or sequence of collapsing cells at
+fixed $N$.
+
+\subsection{Gauge fields, the vacuum and matter}
+\label{sec:finite-gauges}
+
+Number sites $j=0,\ldots,N$ outward from the junction in each
+gauge factor. Write $a_{i,j}$ for the physical length from $j$ to
+$j+1$ and put nonexistent endpoint edges equal to zero in sums.
+Use connection variables, so a charged field couples through its
+generator with no additional site coupling in the derivative. The
+kinetic coefficient of $-F_{\mu\nu}^2/4$ per generator and the
+coefficient of the link mass term $(A_{j+1}-A_j)^2/2$ are
+\begin{equation}
+ K_{ij}=\frac{a_{i,j-1}+a_{i,j}}{2G_i},\qquad
+ k_{ij}=\frac{1}{G_i a_{i,j}},\quad G_i>0 .
+ \label{eq:finite-gauge-weights}
+\end{equation}
+Both $G_i$ have units of length. These are the trapezoidal norm
+and the exact gradient energy for piecewise linear interpolation.
+The formulas define the finite theory. At the minimum
+\begin{equation}
+ K_{ij}=p_j/g_i^2,\quad
+ p_j=\frac{1}{N}\begin{cases}
+  1/2,& j=0,N,\\
+  1,&0<j<N .
+ \end{cases}
+ \label{eq:finite-site}
+\end{equation}
+Here $g_i^2=G_i/d_i$, $g=g_L$ and $g'=g_Y$.
+With a common trace coefficient
+$G_L=G_Y=G$, the fraction $g^2/(g^2+g'^2)$ equals the last
+fraction in Eq.~\eqref{eq:finite-fraction}. As a normalization
+example, in the fundamental of $SU(4)$ take
+\begin{equation}
+ T_3=\tfrac12\operatorname{diag}(0,0,1,-1),\qquad
+ Y=\tfrac16\operatorname{diag}(3,1,-2,-2).
+\end{equation}
+The last two entries carry the weak group, $6Y$ is primitive,
+and both traces of the squares are $1/2$. This gives the same
+quadratic convention for the two restrictions of a trace.
+A projection to different gauge groups on different portions
+allows independent threshold corrections. We keep equality of
+$G_i$ as a matching hypothesis.
+
+An explicit realization of Eq.~\eqref{eq:finite-gauge-weights}
+uses a quaternionic link $\rho_{Lj}U_j$, $U_j\in SU(2)$, with
+kinetic term $\operatorname{tr}|D(\rho_{Lj}U_j)|^2/4$ and an
+Abelian link $\rho_{Yj}V_j/\sqrt2$, $|V_j|=1$, of endpoint charges
+$(1,-1)/6$. Both transport from $j+1$ to $j$. For each radial
+mode use the potential
+\begin{equation}
+ \frac{\lambda_{ij}}{4}(\rho_{ij}^2-f_{ij}^2)^2,\quad
+ f_{Lj}^2=4 k_{Lj},\qquad f_{Yj}^2=36 k_{Yj},
+\end{equation}
+with $\lambda_{ij}>0$. The radial Hessian adds the nonnegative
+forms $2\lambda_{ij} f_{ij}^2(\delta\rho_{ij}-\delta f_{ij})^2$.
+Thus the link variation preserves the length minimum and the full
+Hessian remains positive in these coordinates.
+
+At each pair of corresponding sites introduce one doublet $H_j$
+of $Y_j=1/2$. Here $Y_j$ denotes the hypercharge at site $j$.
+Take $\sum_j p_j|D H_j|^2$ and the potential
+\begin{align}
+ V_H={}&\lambda_H\sum_j p_j(H_j^\dagger H_j-v^2/2)^2
+ \nonumber\\
+ &+\sigma\sum_{j=0}^{N-1}
+ \|H_j-U_j V_j^3 H_{j+1}\|^2,\qquad \lambda_H,\sigma>0 .
+ \label{eq:finite-higgs}
+\end{align}
+The cube of the primitive Abelian transporter has the required
+charge. This polar description is local in field space about
+nonzero link radii. It is an effective interaction between points
+on the two gauge paths. Both paths are trees. Fixing their link
+phases to unity leaves diagonal $SU(2)\times U(1)$. The minimum
+then has $H_j=(0,v/\sqrt2)^T$ at every site. The second variation
+of the last term is $2\sigma\sum\|\delta H_j-\delta H_{j+1}\|^2$.
+The common radial fluctuation has mass squared $2\lambda_H v^2$,
+and the only other common null directions for $v>0$ are the three
+gauge rotations. The potential fixes the relative doublets and
+leaves $\lambda_H$ free. Decreasing $v$ to zero restores the weak
+group at fixed internal metric.
+
+Place the ordinary chiral families at the junction, with
+$Q_L,L_L$ of hypercharge $1/6,-1/2$ and $u_R,d_R,e_R$ of
+hypercharge $2/3,-1/3,-1$. Each family has four weak doublets
+counting colour. The weak mixed anomaly is proportional to
+$3/6-1/2$, the colour mixed anomaly to $2/6-2/3+1/3$, and the
+left minus right sums of $Y$ and $Y^3$ both vanish. The ordinary
+Yukawa interactions use $H_0$. Their matrices are independent inputs.
+We work with minimal gauge vertices and the vector part of the
+low-energy four-lepton amplitude in the massless lepton limit.
+No loop correction is inferred from this matter assignment.
+
+\subsection{The complete vector spectrum}
+\label{sec:finite-vector-spectrum}
+
+The two mass forms are the link gradients supplemented by
+$D\sum p_j |W_j|^2$ per real charged generator and
+$D\sum p_j(L_j-B_j)^2$ in the neutral sector. Here
+$D=v^2/4$, $L_j$ is the third weak connection and $B_j$ the
+hypercharge connection. These squared forms carry the usual
+factor $1/2$ in the action. Define
+\begin{align}
+ s_n&=4N^2\sin^2\!\frac{n\pi}{2N},\qquad
+ A=d_L^{-2},\qquad B=d_Y^{-2},\nonumber\\
+ C_{nj}&=\kappa_n\cos(n\pi j/N).
+\end{align}
+Use $\kappa_0=\kappa_N=1$ and $\kappa_n=\sqrt2$ for $0<n<N$.
+The cosine addition formula gives the second difference at each
+interior node. The same relation at an endpoint follows from even
+reflection and the half weight in Eq.~\eqref{eq:finite-site}.
+The functions $C_n$ are orthonormal in $\sum p_j$ by summing
+the geometric series on the doubled path. Thus $g_i C_n$ are
+orthonormal in the gauge kinetic form on side $i$ and the gradient
+eigenvalues are $\Omega_{Ln}^2=s_n A$, $\Omega_{Yn}^2=s_n B$.
+The common scalar weight makes the mass insertion diagonal in $n$.
+
+Set
+\begin{equation}
+ w=Dg^2,\qquad z=D(g^2+g'^2),\qquad c_0=w/z.
+\end{equation}
+For $v>0$ the charged squared masses $y_n$ and the neutral
+squared-mass matrices $\mathcal H_n$ in canonical fields are exactly
+\begin{equation}
+ \begin{split}
+ y_n &= w+s_n A,\\
+ {\cal H}_n &=
+ \begin{pmatrix}
+ y_n&-\sqrt{w(z-w)}\\
+ -\sqrt{w(z-w)}& z-w+s_n B
+ \end{pmatrix}.
+ \end{split}
+ \label{eq:finite-pairs}
+\end{equation}
+The zero level gives one photon, $M_W^2=w$ and $M_Z^2=z$.
+We assume $s_1\min(A,B)>z$ to isolate the light group.
+The heavier levels give $N$ additional charged pairs and $2N$
+additional neutral vectors. For $n>0$ both neutral eigenvalues
+lie between $s_n\min(A,B)$ and $s_n\max(A,B)+z$ by the Rayleigh
+quotient. Every squared mass is bounded by
+$4N^2\max(A,B)+z$. No infinite angular tower is present.
+
+Let $U_{ni}$ be the real unit eigenvector of $\mathcal H_n$
+for eigenvalue $\lambda_{ni}$, $i=-,+$. Choose the light $Z$
+to have positive weak component. At the junction the two neutral
+couplings to $(T_3,Y)$ are
+\begin{equation}
+ \boldsymbol g_{ni}=\kappa_n(g U_{ni,L},g' U_{ni,Y}).
+ \label{eq:finite-matter}
+\end{equation}
+The charged coupling to $T_\pm$ is $\kappa_n g/\sqrt2$.
+Writing $Q=T_3+Y$, the massless vector has coupling $eQ$ with
+$e^{-2}=g^{-2}+g'^{-2}$, and the light neutral massive vector
+couples to $\sqrt{g^2+g'^2}[T_3-(1-c_0)Q]$. Hence
+\begin{equation}
+ \frac{M_W^2}{M_Z^2}=c_0
+ =\frac{d_Y/G_Y}{d_L/G_L+d_Y/G_Y}
+ \ \xrightarrow[\delta=2b]{G_L=G_Y}\ C_* .
+ \label{eq:finite-tree}
+\end{equation}
+The arrow denotes specialization of two inputs at finite $N$.
+Equivalently the squared masses are $\mu^2x_+(3/4),\mu^2x_+(2)$
+on that branch with $\mu^2=z/x_+(2)$. This last change of units
+adds no mass prediction.
+
+The inverse kinetic coefficients and the junction matter couplings
+also give a static test. Define $G_F^{(V)}$ from the charged vector
+exchange after the usual current factors are stripped. Then
+\begin{equation}
+ 4\sqrt2\,G_F^{(V)}
+ =\frac1D+\sum_{n=1}^N\frac{\kappa_n^2 g^2}{s_n A+w}.
+ \label{eq:finite-muon}
+\end{equation}
+For given lengths and $g$ the right side is strictly decreasing
+from infinity to zero as $D$ increases. A tree calibration can
+therefore use the measured electric charge to fix $G$ on the
+equal-coefficient branch and the muon rate to fix $D$. This
+calibration uses neither vector mass. Treating the measured lifetime
+as a vector exchange requires matching of radiative corrections
+and of any scalar exchange. In particular $v^2$ need not equal
+$1/(\sqrt2 G_F)$ in this theory.
+
+\subsection{Vertices and the condition for alignment}
+\label{sec:finite-overlaps}
+
+The product of two normalized charged profiles and a neutral
+profile, summed with $K_{Lj}$, gives their cubic coefficient.
+Since $C_0=1$, the complete set with one light charged vector is
+\begin{equation}
+ g_{W_0 W_m V_{ni}}
+   = g U_{ni,L}\,\delta_{mn}.
+ \label{eq:finite-diagonal-cubic}
+\end{equation}
+In particular the two couplings tested in
+Eq.~\eqref{eq:lens-vertices} now satisfy
+\begin{equation}
+ \begin{gathered}
+ g_{WWZ}/e=\sqrt{c_0/(1-c_0)},\qquad g_{W_1 W Z}=0,\\
+ g_{WWWW}/e^2=1/(1-c_0),\quad g_{WWZZ}/e^2=c_0/(1-c_0).
+ \end{gathered}
+ \label{eq:finite-light-cubic}
+\end{equation}
+The higher charged vector does couple to fermions and to the
+corresponding neutral pair. For every $m,n$ the photon coupling is
+$e\delta_{mn}$. Dynamical lengths also give scalar exchange in
+photon fusion. Section~\ref{sec:finite-range} gives a polarization
+test for equal-level charged vector pairs. The number of
+such channels at invariant energy $\sqrt S$ is exactly
+$\sum_{n=0}^N {\bf1}_{4y_n<S}$. This count concerns vectors.
+The effective action also contains charged scalars.
+
+For the projected transverse amplitude
+\eqref{eq:lens-transverse} the additional tree contribution vanishes.
+The massive neutral modes with $n>0$ have zero overlap with $W_0W_0$.
+A scalar coupling through the covariant kinetic term contracts the
+two polarizations. A coupling from varying a kinetic weight
+contracts two field strengths. For the crossed $xy$ choice the
+latter also vanishes since the $y$ polarization is orthogonal to
+all external momenta. In annihilation both scalar contractions
+are angle independent. The changed gauge embedding therefore
+alters the scattering test even at the same light pole ratio.
+
+There is a converse that allows arbitrary positive site and
+nearest-neighbour weights. Use site connection profiles $u_j>0$
+for the lightest charged mode and $(l_j,b_j)$ for the $Z$.
+Positivity of $u$ follows by minimizing the charged quotient
+on absolute values and using connectedness at a possible zero.
+The photon has profile $(e,e)$ at every site. With canonical
+Yang--Mills vertices, completeness gives
+\begin{align}
+ \sum_{m>0}g_{W_m W Z}^2 &=g_{WWZZ}-g_{WWZ}^2,\nonumber\\
+ \sum_{V\ne\gamma,Z}g_{WWV}^2&=g_{WWWW}-e^2-g_{WWZ}^2.
+ \label{eq:finite-nulls}
+\end{align}
+These are squared projection norms of $u l$ in the charged space
+and $(u^2,0)$ in the neutral space. If both sums vanish, the first
+implies $u l\propto u$, hence $l$ constant. The second puts
+$(u^2,0)$ in the span of the photon and the $Z$. Its $Z$ coefficient
+must be nonzero, so $b$ and $u$ are constant as well.
+Write $D_j$ for the local doublet mass coefficient. The charged
+equation then gives $D_j/K_{Lj}=M_W^2$. The neutral hypercharge
+equation gives $D_j/K_{Yj}=M_Z^2-M_W^2$.
+Conversely these two constant ratios give constant light profiles
+and both null sums, provided the uniform massive neutral mode
+is the one identified as $Z$. This characterization requires no
+uniform link lengths. A single vanishing $W_1 W Z$ coupling tests
+only one projection.
+
+\subsection{Two heavy pairs predict the light poles}
+\label{sec:finite-blind}
+
+We next remove both assumptions above the arrow in
+Eq.~\eqref{eq:finite-tree}. Keep the common fractional profiles and
+the uniform paths. Inspired by the determinant and trace tests of
+Refs.~\cite{KKSubdivision,FiveEndpointTraces}, take two heavy
+neutral pairs with distinct, independently assigned level numbers.
+Assume $N$ known. For each pair form
+\begin{align}
+ t_n&=\lambda_{n-}+\lambda_{n+},&
+ p_n^{\rm mass}&=\lambda_{n-}\lambda_{n+}/s_n .
+\end{align}
+The $\lambda$'s are squared masses. Equation~\eqref{eq:finite-pairs}
+implies two affine laws with the same abscissa $s_n$,
+\begin{align}
+ t_n&=z+P s_n,\qquad P=A+B,\nonumber\\
+ p_n^{\rm mass}&=L+R s_n,\qquad R=AB,\nonumber\\
+ L&=A(z-w)+Bw .
+ \label{eq:finite-traces}
+\end{align}
+Each line is fixed by the two observations. On the branch
+$d_Y>d_L$ the inverse is
+\begin{equation}
+ \begin{split}
+ A,B&=\tfrac12\left(P\pm\sqrt{P^2-4R}\right),\\
+ M_Z^2&=z,\qquad M_W^2=\frac{Az-L}{A-B},\\
+ M_{W_1}^2&=M_W^2+s_1 A .
+ \end{split}
+ \label{eq:finite-blind}
+\end{equation}
+The assignment $A>B$ holds for the proposed end law.
+If it is unknown the masses allow
+$(A,B,w)\leftrightarrow(B,A,z-w)$. The coupling to the calibrated
+third weak current resolves the interchange. Equal lengths erase
+the information on $w$ in the two lines. Require $A,B>0$,
+$0<w<z$, the assumed ordering and a resolved discriminant.
+Levels can interlace. The two members of a pair need not be
+consecutive resonances. Their junction coupling vectors obey
+\begin{equation}
+ \sum_{i=\pm}\boldsymbol g_{ni}\boldsymbol g_{ni}^{T}
+ =\kappa_n^2\operatorname{diag}(g^2,g'^2).
+ \label{eq:finite-pair-id}
+\end{equation}
+This supplies a pairing test. Unknown pairings or unknown $N$
+define distinct hypotheses to be checked on additional levels.
+
+A third pair must lie on both lines. The equal-trace and end-law
+tests are now separate,
+\begin{equation}
+ \frac{w}{z}\ \stackrel{G_L=G_Y}{=}\ \frac{\sqrt A}{\sqrt A+\sqrt B}
+ \ \stackrel{\delta=2b}{=}\ C_* .
+ % These are two separately testable restrictions.
+ \label{eq:finite-chain-of-tests}
+\end{equation}
+In fact $G_L/G_Y=[w/(z-w)]\sqrt{B/A}$. The distance ratio
+decreases from $1$ to $\sqrt{3/8}$ as the relative displacement
+increases from zero to infinity. To see this, rationalize
+Eq.~\eqref{eq:finite-lengths}.
+For $r=\delta/b$ the fraction is
+\begin{equation}
+ \frac{x_{3/4}}{x_2}=
+ \frac{1+\sqrt{1+r^2/2}}{1+\sqrt{1+4r^2/3}} .
+ \label{eq:finite-bias}
+\end{equation}
+The logarithmic derivative with respect to $r$ is
+$(1+4r^2/3)^{-1/2}-(1+r^2/2)^{-1/2}<0$.
+Thus the two lengths determine $r$ and the scale $b\ell$
+separately. No light pole, cubic vertex or charged level enters
+the inverse in Eq.~\eqref{eq:finite-blind}. Experimental errors
+in the two heavy pairs can dominate the small intercepts. For
+example the trace intercept is
+$(s_m t_n-s_n t_m)/(s_m-s_n)$ and the error on $w$ has a further
+amplification by $1/|A-B|$. The construction makes no assumption
+that two such pairs have been observed.
+
+A second inversion uses the neutral residues within any one pair.
+Normalize their $T_3$ strengths to unit sum, giving
+$\pi_{ni}=U_{ni,L}^2$. The first two moments are matrix elements
+of $\mathcal H_n$ and $\mathcal H_n^2$,
+\begin{align}
+ \sum_i\pi_{ni}\lambda_{ni}&=y_n,\nonumber\\
+ \sum_i\pi_{ni}(\lambda_{ni}-y_n)^2&=w(z-w).
+ \label{eq:finite-variance}
+\end{align}
+Thus the charged squared mass lies strictly between the two
+neutral squared masses. Every pair predicts the same variance.
+The weights also fix the squared cubic overlaps in
+Eq.~\eqref{eq:finite-diagonal-cubic} in units of $g^2$.
+A scalar variation provides another test, following the distinction
+between a mass and its derivative in Ref.~\cite{FiveEndpointTraces}.
+For the canonically normalized common radial field at fixed lengths,
+\begin{equation}
+ v\partial_v y_n=2w,\qquad v\partial_v t_n=2z,\qquad
+ v\partial_v p_n^{\rm mass}=2L .
+\end{equation}
+These are soft vertices. A physical scalar with metric admixture
+requires the kinetic derivative of Eq.~\eqref{eq:moving-metric}.
+
+\subsection{Neutral information without resolved pairs}
+\label{sec:finite-neutral-contact}
+
+Let $q\ge0$ denote Euclidean momentum squared. Let
+$\mathsf G_n(q)$ be the sum of the two outer products of
+Eq.~\eqref{eq:finite-matter} divided by $q+\lambda_{ni}$.
+The charged exchange in generator units is
+$\mathsf C_n(q)=\kappa_n^2g^2/(q+y_n)$. For $n>0$ the two by two
+inverse in Eq.~\eqref{eq:finite-pairs} gives
+\begin{align}
+ \mathsf C_n
+ &=\mathsf G_{LL,n}-\mathsf G_{LY,n}^2/\mathsf G_{YY,n},\nonumber\\
+ b_n=\frac{\mathsf G_{LY,n}}{\mathsf G_{YY,n}}
+ &=\frac{w}{q+s_n B+z-w}.
+\end{align}
+Sum the heavy levels to get $\mathsf G$ and $\mathsf C$. Completing
+the square with $\bar b=\mathsf G_{LY}/\mathsf G_{YY}$ gives
+\begin{equation}
+ \mathsf G_{LL}-\frac{\mathsf G_{LY}^2}{\mathsf G_{YY}}
+ -\mathsf C
+ =\sum_{n>0}\mathsf G_{YY,n}(b_n-\bar b)^2>0 .
+ \label{eq:finite-schur}
+\end{equation}
+The inequality is strict since at least two distinct $s_n$ have
+positive weights. At $q=0$ the measured neutral contact after light
+pole removal thus bounds the extra term in Eq.~\eqref{eq:finite-muon}.
+Replacing a sum of Schur complements by the Schur complement of
+the sum would overestimate that contribution.
+
+There is an exact reconstruction for general positive weights in
+the same two-derivative action. Allow arbitrary site-diagonal
+kinetic coefficients, link strengths and local doublet entries
+$D_j$. Assume both legs have the same finite depth, positive
+links, minimal vertices and two calibrated sources at the junction.
+Use the full matrix of neutral pole residues, including the photon.
+In canonical variables the mass matrix is block tridiagonal with
+diagonal blocks $A_j$ and off-diagonal blocks $-T_j$, where
+\begin{equation}
+ T_j=\operatorname{diag}_{i=L,Y}
+ \left(\frac{k_{ij}}{\sqrt{K_{ij}K_{i,j+1}}}\right)>0 .
+\end{equation}
+Let $R_j(q)$ be the first block of the resolvent of the principal
+tail starting at $j$. For $P_0=\operatorname{diag}_i K_{i0}^{-1/2}$
+the measured exchange is $P_0 R_0 P_0$. Its leading coefficient
+at large $q$ is $P_0^2/q$. Here the expansion is algebra on the
+given finite rational function. It requires the complete pole part,
+with any polynomial source contacts removed.
+
+Starting from $R_0$, take the Schur complement at each step,
+\begin{align}
+ R_j^{-1}
+ &=q1_2+A_j-T_j R_{j+1} T_j\nonumber\\
+ &=q1_2+A_j-q^{-1}T_j^2+O(q^{-2}).
+ \label{eq:finite-recursion}
+\end{align}
+The constant and inverse-power terms determine $A_j$ and the
+unique positive diagonal $T_j$. The first line then gives $R_{j+1}$.
+At $j=N$ the tail term is zero. This derivation also gives
+consistency conditions on the input moments. The normalized photon
+null vector in canonical variables is $e(\sqrt{K_{ij}})_{ij}$.
+Its measured charge therefore restores each $K_{ij}$. The weak
+principal submatrix, retaining the $L$ coordinate at every site,
+is the charged mass matrix. Diagonalizing it and using the site
+weights in the Yang--Mills vertices predicts all the charged
+poles and both sets of cubic overlaps.
+
+In particular, changing a local diagonal kinetic term while holding
+this complete neutral response fixed cannot change the charged
+prediction in this class. This is a conditional uniqueness statement.
+An independent nonminimal cubic interaction can change an overlap
+without changing the quadratic response. A general Abelian kinetic
+matrix also changes the recursion. Neither effect is tested by
+inverting the leading two by two block alone.
+
+\subsection{A junction Higgs with the same lengths}
+\label{sec:finite-junction}
+
+A second scalar placement gives a nonzero higher charged coupling.
+Keep Eq.~\eqref{eq:finite-gauge-weights} and use just one canonical
+doublet at $j=0$ with the same $v$. The vacuum and Hessian of
+the length sector are unchanged. The charged and neutral mass
+updates now have rank one. Write
+\begin{equation}
+ F_i(t)=g_i^2\sum_{n=0}^N\frac{\kappa_n^2}{t-\Omega_{in}^2}.
+\end{equation}
+The determinant lemma gives the two light poles from
+\begin{equation}
+ 1=D F_L(M_W^2),\qquad
+ 1=D(F_L+F_Y)(M_Z^2).
+ \label{eq:finite-local-poles}
+\end{equation}
+For higher levels any degenerate subspace orthogonal to the update
+retains its unperturbed eigenvalue. The static charged exchange
+is exactly $1/D$ in generator units, since a constant profile
+minimizes the gradient energy at fixed boundary value.
+
+For clarity let $m_{I0}^2=D\sum_{i\in I}g_i^2$, with $I=\{L\}$
+or $\{L,Y\}$. Define $\omega_I^2=\min_{i\in I}\Omega_{i1}^2$ and
+\begin{equation}
+ h_N=\sum_{n=1}^N\frac{\kappa_n^2}{s_n}
+ =\frac13-\frac{1}{12N^2},\qquad
+ \eta_I=h_N D\sum_{i\in I}G_i d_i .
+\end{equation}
+The sum follows by taking two logarithmic derivatives of the
+product for $\sin(2Nx)$ in shifted sines and removing the zero at
+$x=0$. Each light equation reads $t=m_{I0}^2/[1+B_I(t)]$ with
+$B_I(t)=D\sum_{i\in I,n>0}g_i^2\kappa_n^2/(\Omega_{in}^2-t)$.
+For $m_{I0}^2<\omega_I^2$ this gives explicit error bounds,
+\begin{equation}
+ \frac{m_{I0}^2}{1+\eta_I/(1-m_{I0}^2/\omega_I^2)}
+ \le t\le \frac{m_{I0}^2}{1+\eta_I}.
+ \label{eq:finite-bracket}
+\end{equation}
+Take $z$ below the first positive zero of the free $Y$ response
+and below both first excited poles. Then $F_Y(M_W^2)>0$.
+Monotonic decrease of $F_L+F_Y$ gives $M_Z^2>M_W^2$.
+Consequently $B_{\{L,Y\}}(M_Z^2)>B_{\{L\}}(M_W^2)$ and
+$c=M_W^2/M_Z^2>c_0$.
+
+For $G_L=G_Y=G$ put $u=DG(d_L+d_Y)$. Keep $N$, $c_0$ and both
+lengths fixed in the small-$u$ expansion, with $c_0$ interior to
+$(0,1)$. Now $w,z$ denote the unperturbed light estimates. One gets
+\begin{align}
+ c&=c_0+h_N u c_0^2+O(u^2),\nonumber\\
+ g_{WWZ}/e&=\sqrt{c_0/(1-c_0)}+O(u^2),\nonumber\\
+ \frac{g_{W_1 W Z}}{g_{WWZ}}
+ &=-\frac{\sqrt2\, z}{\Omega_{L1}^2}+O(u^2).
+ \label{eq:finite-local-cubic}
+\end{align}
+The heavy charged phase is chosen positive at the junction.
+To first order the charged ground state in canonical cosine
+coordinates acquires components $-\kappa_n w/\Omega_{Ln}^2$.
+The neutral light direction has zero-level entries
+$(\sqrt{c_0},-\sqrt{1-c_0})$ up to second order by photon
+orthogonality. Its higher entries on each leg equal the corresponding
+zero-level entry times $-\kappa_n z/\Omega_{in}^2$ to first order.
+These components follow by projecting the rank-one update
+onto each free level. All single higher harmonics have zero average,
+so the light cubic has no linear correction. In $W_1 W Z$ the
+constant part of the $Z$ gives zero by charged orthogonality.
+The first weak harmonic of the $Z$ gives the last line of
+Eq.~\eqref{eq:finite-local-cubic}.
+
+There are two ways to test these shifts without the continuous
+length scale. Write the junction $Z$ current as proportional to
+$T_3-s_{\rm eff}^2 Q$, and set $r=g_{WWZ}/e$,
+$\Delta=c-r^2/(1+r^2)$. In units of $\sqrt{g^2+g'^2}$ the
+coefficients of $T_3,Y$ are $c_0-h_N DGd_L$ and
+$-(1-c_0)+h_N DGd_Y$, respectively, to first order. Consequently
+\begin{equation}
+ s_{\rm eff}^2-(1-c)=\left(\frac{1-c}{c}\right)^2\Delta+O(u^2).
+ \label{eq:finite-angle-test}
+\end{equation}
+The second test is the transverse projection of
+Eq.~\eqref{eq:lens-transverse}. Its heavy neutral couplings in
+the free basis, projected onto the perturbed heavy subspace, have
+leading entries $-g_i\kappa_n w/\Omega_{in}^2$. For the weak leg
+the squared charged profile contributes twice the first-order
+charged correction. The weak constant component of the heavy
+eigenvector restores one copy. For the hypercharge leg only its
+admixture of the constant weak mode contributes. At degeneracy
+the entries must be rotated together, preserving their squared sum.
+For bounded $S/M_W^2>4$ well below every heavy pole, differentiation
+therefore gives
+\begin{align}
+ {\cal D}'(S)
+ &=w^2\sum_{i,n>0}
+   \frac{g_i^2\kappa_n^2}{\Omega_{in}^8}\,[1+O(u)],\nonumber\\
+ \frac{M_W^4}{e^2}{\cal D}'(S)
+ &=\frac{j_N}{h_N^4}\,
+ \frac{c^7+(1-c)^7}{c^8(1-c)^4}\Delta^4+O(u^5),
+ \label{eq:finite-local-slope}\\
+ j_N&=\sum_{n>0}\frac{\kappa_n^2}{s_n^4}.\nonumber
+\end{align}
+For the second line use $e^2=G/(d_L+d_Y)$ and
+$\Delta=h_N u c_0^2+O(u^2)$. The lens bound,
+the aligned zero and the junction law are three different
+predictions for the same projection.
+
+\subsection{Separating local kinetic terms from the lengths}
+\label{sec:finite-moments}
+
+With a junction Higgs one can test the choice of common
+normalization using only low-momentum neutral data.
+Consider the inverse $\mathsf K(q)$ of the junction exchange
+in unit-current coordinates. Allow a local quadratic kinetic
+correction $q B_0$ at the junction, with the full kinetic form
+positive. The two free paths and the mass term give
+\begin{align}
+ \mathsf K(q)&=D\,v_0 v_0^T+qB_0+
+  \operatorname{diag}_i\frac{q d_i}{G_i}P_N(q d_i^2),\nonumber\\
+ v_0&=(1,-1)^T,\qquad
+ P_N(x)=\left(1+\sum_{n>0}\frac{\kappa_n^2 x}{x+s_n}\right)^{-1}.
+ \label{eq:finite-inverse}
+\end{align}
+This follows by inverting $-F_i(-q)$ before adding the junction
+action. In the continuum at fixed $q$ the function becomes
+$\tanh(\sqrt x)/\sqrt x$, as also follows by solving the Neumann
+problem on a flat segment. Denote the coefficients of $q^j$ by
+$K_j$. Write $P_N=1-\alpha x+\beta x^2-\gamma x^3+\cdots$.
+In terms of $H_m=\sum_{n>0}\kappa_n^2/s_n^m$,
+$\alpha=H_1$, $\beta=H_1^2+H_2$,
+$\gamma=H_1^3+2H_1 H_2+H_3$.
+
+An unknown constant invertible change of the two source coordinates
+acts by congruence on every $K_j$. The following tests survive
+that change and the whole local $qB_0$ term,
+\begin{align}
+ \operatorname{spec}\big[(-K_2)^{-1}K_3\big]
+  &=\{\beta d_i^2/\alpha\}_{i=L,Y},\nonumber\\
+ K_4&=\frac{\alpha\gamma}{\beta^2} K_3 K_2^{-1}K_3 .
+ \label{eq:finite-pencil}
+\end{align}
+Both follow in the diagonal basis by expanding
+Eq.~\eqref{eq:finite-inverse}. For distinct lengths take
+generalized eigenvectors $v_i$ of $(K_3,-K_2)$ orthonormal in
+$-K_2$. In the physical basis they are the coordinate vectors
+times $\sqrt{G_i/(\alpha d_i^3)}$ up to sign. Hence
+\begin{align}
+ d_i^3 v_i^T K_0 v_i&= D G_i/\alpha,\nonumber\\
+ B_0&=K_1+\frac{\beta}{\alpha^2} K_2[(-K_2)^{-1}K_3]^{-1}.
+ \label{eq:finite-contact-test}
+\end{align}
+The first equality tests $G_L=G_Y$ for $D>0$ without measuring
+a charged pole. The second determines the local term in the
+chosen basis. The matrix moment strategy follows
+Ref.~\cite{KKCurrentInverse}. Here it separates two vector lengths
+from an unknown local kinetic matrix. Far-end terms, higher
+derivatives, momentum-dependent source maps and nonanalytic light
+loops require their own measurements or subtractions.
+
+\subsection{A charged mass in three neutral rates}
+\label{sec:finite-interference}
+
+Take $e^-_R e^+_L$ annihilation at one invariant squared energy
+$S$, with lepton masses neglected. Let $\mathsf G(S)$ now be the
+timelike transverse current exchange in the $(T_3,Y)$ basis,
+using inverse denominators $m^2-S$. Factor out the known spin
+and angle dependence for each final chirality. For the $\mu_R$,
+$\mu_L$ and $\nu_{\mu L}$ channels the reduced amplitudes are
+\begin{equation}
+ A_R=\mathsf G_{YY},\qquad
+ A_{\ell,\nu}=\tfrac12(\mathsf G_{YY}\pm\mathsf G_{LY}).
+\end{equation}
+The right-handed electron has no charged weak transfer vertex
+in this limit. With $I_i=|A_i|^2$ the polarization identity gives
+\begin{equation}
+ \mathcal I(S)=
+ \frac{I_\ell-I_\nu}{2(I_\ell+I_\nu)-I_R}
+ =\operatorname{Re}\frac{\mathsf G_{YY}}{\mathsf G_{LY}} .
+ \label{eq:finite-three-rates}
+\end{equation}
+This use of different charge rows to measure a real cross term
+follows the method of Ref.~\cite{ThreeScalarSources}, Sec.~3.
+The denominator is $|\mathsf G_{LY}|^2$. The measurement becomes
+ill conditioned near its zeros. It requires helicity information,
+common flux normalization and removal of backgrounds outside the
+two-current amplitude. An inclusive invisible channel requires a
+recoil tag, a multiplicity correction and unfolding to the same $S$.
+
+For an isolated aligned pair use the propagator
+\begin{equation}
+ \mathsf G_n(S)=\kappa_n^2 g_d
+ (\mathcal H_n-S1_2-i\Gamma_n)^{-1}g_d,\qquad
+ g_d=\operatorname{diag}(g,g').
+\end{equation}
+Here $\Gamma_n$ is a real symmetric absorptive matrix in
+squared-mass units. With diagonal absorption in the weak and
+hypercharge basis the common denominator cancels,
+\begin{equation}
+ \frac{\mathsf G_{YY,n}}{\mathsf G_{LY,n}}
+ =\frac{y_n-S-i\Gamma_{LL,n}}{w},\qquad
+ \mathcal I_n(S)=\frac{y_n-S}{w}.
+ \label{eq:finite-interference-zero}
+\end{equation}
+The zero marks the charged squared mass between the two neutral
+poles. For a nonzero mixed absorptive entry, the first fraction
+acquires a factor
+$[1+i\Gamma_{LY,n}/\sqrt{w(z-w)}]^{-1}$.
+Widths diagonal in the mass basis can produce this mixing.
+Dispersive real parts can also move the zero. Junction fermions
+couple different levels. In the aligned theory one needs either
+isolation of a pair or a coherent determination of the other
+amplitudes and the self-energy matrix. Subtraction of their event
+counts would omit interference.
+
+There is a second use of Eq.~\eqref{eq:finite-three-rates} for
+which all levels contribute at once. In the junction theory,
+take $B_0=0$ and continue Eq.~\eqref{eq:finite-inverse} to
+$q=-S-i0$. Include only transverse polarizations of complete,
+mass-degenerate, minimally coupled junction fermion multiplets,
+with common weak subtractions. The mixed entry vanishes for this
+correction because $\operatorname{tr} T_3Y=0$ within each multiplet.
+The charged and third weak polarizations agree in generator units
+by $\operatorname{tr} T_aT_b\propto\delta_{ab}$. Consequently
+the dressed inverse has entries $K_{LY}=-D$ and
+$K_{LL}=K_{\rm charged}$, including the entire path response.
+Inverting this two by two matrix gives
+\begin{equation}
+ \frac{\mathsf G_{YY}}{\mathsf G_{LY}}=
+ \frac{K_{\rm charged}(S)}{D}.
+ \label{eq:finite-all-levels}
+\end{equation}
+The real zero tests the charged inverse even with mixing among
+levels through this common polarization.
+
+A pole requires continuation to a complex zero. For example let
+$K_{\rm charged}=R(S)-i\epsilon I(S)$ on a smooth local branch,
+$R(S_0)=0$ and $R'(S_0)\ne0$, with real $R,I$ on the real axis.
+The nearby zero is
+$S_0+i\epsilon I(S_0)/R'(S_0)+O(\epsilon^2)$.
+Thus the real part agrees to first order in small absorption.
+Near thresholds or overlapping poles this expansion may fail.
+A physical comparison uses $W^2,Z^2=\operatorname{Re}s_p$ with
+the self-energies and vertices of the full model. Neither of the
+width prescriptions above calculates those corrections.
+
+\subsection{The charged line shape with junction absorption}
+\label{sec:finite-dirichlet}
+
+For the aligned model one can retain all levels and still account
+for a class of width effects. Let $\mathsf K=\mathsf G^{-1}$
+be the full neutral junction inverse and $K_C$ the charged inverse
+in the same generator units. Allow additive diagonal functions
+$\Sigma_L(q),\Sigma_Y(q)$ in $\mathsf K$ and the identical
+$\Sigma_L(q)$ in $K_C$. They can include local kinetic terms and
+absorptive parts. Keep the interior action of
+Eq.~\eqref{eq:finite-pairs} real and unmodified. Two quantities
+are independent of these functions,
+\begin{equation}
+ \mathcal B(q)=\mathsf K_{LY}(q),\qquad
+ \mathcal E(q)=K_C(q)-\mathsf K_{LL}(q).
+ \label{eq:finite-protected}
+\end{equation}
+The first is measurable by inverting a calibrated two-current
+neutral response. The first determines the second given a leg
+assignment and two identified pairs in its pole expansion.
+
+To show this, hold the junction fields fixed and take the
+Schur complement of sites $1,\ldots,N$. Fluctuations on that
+subpath have Dirichlet data at the junction and a free exterior
+end. The sine solutions with vanishing value at $j=0$ obey
+$\cos(N\theta_n)=0$. With $n=1,\ldots,N$ set
+\begin{align}
+ \theta_n&=(n-\tfrac12)\pi/N,\qquad
+ \widehat s_n=4N^2\sin^2(\theta_n/2),\nonumber\\
+ r_n^2&=2\sin^2(\theta_n)/N,\qquad m=\sqrt{w(z-w)} .
+\end{align}
+The normalized canonical-site eigenvectors for the free gradients
+are $\sqrt{2p_j}\sin(j\theta_n)$ by the finite sine sum.
+Thus $r_n^2$ is the squared component at $j=1$ for $N\ge2$.
+Use hats on $\mathcal H_n,y_n,\lambda_{ni}$ for the substitution
+$s_n\to\widehat s_n$ in Eq.~\eqref{eq:finite-pairs}, and write
+\begin{equation}
+ U_n(q)=\det(q1_2+\widehat{\mathcal H}_n)
+       =(q+\widehat\lambda_{n-})(q+\widehat\lambda_{n+}).
+\end{equation}
+The canonical off-diagonal block from site zero to one is
+$-\sqrt2 N^2\operatorname{diag}(A,B)$. The mixed entry of the
+neutral resolvent on a Dirichlet pair is $m/U_n$. Its weak diagonal
+entry exceeds the charged resolvent on that pair by
+$m^2/[(q+\widehat y_n)U_n]$ in the Euclidean region.
+Converting the junction Schur complement back to connections
+therefore gives
+\begin{align}
+ {\cal B}(q)&=-p_0 D\left[1+2N^4 AB\sum_n\frac{r_n^2}{U_n(q)}\right],
+ \nonumber\\
+ {\cal E}(q)&=\frac{2p_0 N^4 A^2m^2}{g^2}
+ \sum_n\frac{r_n^2}{(q+\widehat y_n)U_n(q)} .
+ \label{eq:finite-tail}
+\end{align}
+
+The poles of $\mathcal B$ are poles of the \emph{inverse} neutral
+response. They need not be particle poles. The two residues from
+each distinct pair are equal and opposite. For two identifiable
+pairs the trace and product inversion
+\eqref{eq:finite-traces}--\eqref{eq:finite-blind} with
+$\widehat s_n$ determines $A,B,w,z$, subject to the same leg
+assignment. The constant term at infinity is $-p_0D$. Equivalently
+one mixed residue fixes $D$ once the geometry is known. Thus
+$g^2=w/D$ and the second line of Eq.~\eqref{eq:finite-tail}
+is fixed. Coincident poles can combine or cancel residues.
+The inference requires two resolved pairs, or independent data
+on the interior. Here $w,z$ are bulk parameters. The junction
+functions can shift the physical light poles.
+
+At real $S$ away from the subpath singularities evaluate
+$\mathcal B,\mathcal E$ at $q=-S$. They are real under the
+interior assumption. Matrix inversion gives the complex identity
+\begin{equation}
+ K_C=\mathcal E-\mathcal B\frac{\mathsf G_{YY}}{\mathsf G_{LY}} .
+\end{equation}
+In addition to $\mathcal I$ of Eq.~\eqref{eq:finite-three-rates},
+the same rates give the squared modulus of this ratio as $I_R/P_I$
+with $P_I=2(I_\ell+I_\nu)-I_R$. Hence
+\begin{align}
+ \operatorname{Re}K_C&=\mathcal E-\mathcal B\mathcal I,\nonumber\\
+ |K_C|^2&=\mathcal B^2 I_R/P_I
+          -2\mathcal E\mathcal B\mathcal I+\mathcal E^2 .
+ \label{eq:finite-lineshape}
+\end{align}
+This predicts the reduced charged line shape $1/|K_C|^2$ including
+junction widths. It requires the independent neutral calibration
+in Eq.~\eqref{eq:finite-tail} and $P_I>0$. No narrow-width expansion
+or separation of overlapping particle resonances enters this step.
+Below the first neutral Dirichlet pole,
+$\mathcal E>0$ and $\mathcal B<0$. A crossing of
+$\operatorname{Re}K_C=0$ in this interval requires
+$\mathcal I=\mathcal E/\mathcal B<0$. For a junction Higgs the
+corresponding value is zero by Eq.~\eqref{eq:finite-all-levels}.
+If both junction corrections vanish at zero momentum, the static
+inverse is $K_C(0)=\mathcal E(0)-\mathcal B(0)$ since the photon
+direction makes the neutral row sum zero there.
+
+The cancellation applies to diagonal junction corrections common
+to the two weak channels. Bulk absorption, unequal charged and
+neutral weak functions, mixed self-energies or additional vertices
+need further data. The algebra protects a relation among responses.
+In particular an independent change of $\Sigma_Y$ can move the
+neutral pole without changing the charged inverse.
+
+\subsection{A calculable change of the cubic vertices}
+\label{sec:finite-log}
+
+Consider a small change of the aligned action by local covariant
+gauge kinetic terms $\epsilon_L,\epsilon_Y$ at the junction.
+Keep the lengths, bulk coefficients and Higgs profile fixed.
+Write $t_L=g^2\epsilon_L$, $t_Y=g'^2\epsilon_Y$. Work at fixed
+$N$ with perturbations small compared with the relevant level
+separations. Contracting the kinetic perturbation with the
+unperturbed light modes gives the linear changes
+\begin{align}
+ \delta M_W^2&=-w t_L,\nonumber\\
+ \delta M_Z^2&=-z[c_0t_L+(1-c_0)t_Y],\nonumber\\
+ \delta c&=c_0(1-c_0)(t_Y-t_L).
+ \label{eq:finite-log-poles}
+\end{align}
+The constant projections of the light eigenvectors have the
+normalization of the zero-level theory with
+$g_i^{-2}\to g_i^{-2}+\epsilon_i$. A single higher cosine
+has zero average in the unperturbed vertex, so to this order
+$\delta\ln(g_{WWZ}/e)=(t_Y-t_L)/2$.
+
+The heavy overlap measures a different combination. In the
+generalized eigenvalue equation, the source for the change of
+the $Z$ eigenvector on level $n>0$ is
+$z\kappa_n(t_L\sqrt{c_0},-t_Y\sqrt{1-c_0})^T$.
+Apply $(\mathcal H_n-z1_2)^{-1}$ and take the weak component.
+The constant part of the $Z$ cancels by charged orthogonality
+in the \emph{perturbed} kinetic metric, which also multiplies
+the covariant cubic. With a positive charged wave function at
+the junction the result is
+\begin{align}
+ \frac{g_{W_n W Z}}{g_{WWZ}}
+ &=\frac{z\kappa_n}{\det(\mathcal H_n-z1_2)}
+ \left[(\Omega_{Yn}^2-w)t_L-(z-w)t_Y\right]\nonumber\\
+ &\quad +O(\|t\|^2).
+ \label{eq:finite-log-vertex}
+\end{align}
+Even $t_L=t_Y\ne0$ leaves a term proportional to
+$(\Omega_{Yn}^2-z)t_L$ while preserving the light ratio and
+the normalized light cubic to first order. The interference
+signal can be linear. The isolated squared coupling starts at
+second order.
+
+One contribution has a fixed direction. Take three complete
+massless junction families and neglect their Yukawa couplings.
+Each Weyl component contributes $2T(R)/3$ to the one-loop
+gauge coefficient \cite{LuoWangXiao2003}. One family gives
+weak index $4/2$ and hypercharge index
+$6/36+3(4+1)/9+2/4+1=10/3$. With a common subtraction at
+$\Lambda_{\rm match}$ the local fermion logarithms at $\mu_{\rm ren}$ are
+\begin{align}
+ (\epsilon_L,\epsilon_Y)&=
+ \frac{\ln(\Lambda_{\rm match}/\mu_{\rm ren})}{8\pi^2}(4,20/3),\nonumber\\
+ \delta c_{\rm f}
+ &= e^2(\epsilon_L+\epsilon_Y)(5/8-c_0).
+ \label{eq:finite-log-shift}
+\end{align}
+These same terms shift $e^{-2}$ by $\epsilon_L+\epsilon_Y$
+and vanish in the static charged inverse. For a positive logarithm,
+$c_0>5/8$ and $\min(A,B)s_1>z$, one has $t_L>t_Y>0$.
+The mass fraction decreases and the heavy cubic in
+Eq.~\eqref{eq:finite-log-vertex} is positive in the stated phase
+convention. This calculation isolates the local ultraviolet
+logarithm. Finite matching coefficients, mass splittings,
+momentum dependence and the gauge and scalar loops enter a
+physical pole and rate prediction.
+
+\subsection{Resolution, a perturbative ceiling and free inputs}
+\label{sec:finite-range}
+
+Consider $\gamma\gamma\to W_n^+W_n^-$ at tree level, with the
+positive vector exactly forward along the first photon direction.
+Choose a common transverse Cartesian basis and polarizations
+$xy\to xy$. The $xx\to yy$ amplitude used on the fixed background
+in Appendix~\ref{app:lens-poles} could now receive a scalar
+annihilation contribution from varying a kinetic coefficient.
+Orthogonal photons remove this contribution for the parity-even
+kinetic terms here. A pseudoscalar coupling to $F\widetilde F$
+would change the test. The kinetic coefficients depend only on
+singlets. In the covariant scalar terms the $\gamma W_n$ source
+for a charged scalar is proportional to
+$\{Q,T_{W_n}\}\langle H_{\rm all}\rangle
+ =[Q,T_{W_n}]\langle H_{\rm all}\rangle$
+since the full vacuum, including the links, is neutral.
+This vector lies in the gauge orbit. Physical charged scalars
+are orthogonal to it.
+
+Write $E=\sqrt S/2$, $\beta_n=\sqrt{1-4y_n/S}$. The crossed vector
+exchange vanishes by transverse orthogonality. In the direct
+transfer diagram let $p_1,p_2$ be the incoming momenta and $k_3,k_4$
+the outgoing ones. In mostly minus scattering conventions the
+currents $p_1+k_3$ and $p_2+k_4$ contract with $p_1-k_3$ to give
+$-y_n$ and $+y_n$. The unitary-gauge numerator is therefore
+$(p_1+k_3)\cdot(p_2+k_4)+y_n=2E^2(3+\beta_n)$.
+The denominator is $-2E^2(1-\beta_n)$. Adding the contact
+vertex with the same amplitude sign gives
+\begin{equation}
+ |\mathcal M_{xy\to xy}(0)|
+ =e^2\left(\frac{3+\beta_n}{1-\beta_n}+1\right)
+ =\frac{4e^2}{1-\beta_n}.
+ \label{eq:finite-photon-pair}
+\end{equation}
+Above threshold each open channel has nonzero weight on an angular
+neighbourhood by continuity. The forward value alone does not give
+the integrated rate.
+
+The internal dispersion has a finite band. At a proposed cutoff
+$\Lambda$ the complete number of vector species counting both
+charges is
+\begin{equation}
+ 2\sum_{n=0}^N{\bf1}_{y_n<\Lambda^2}
+ +\sum_{n=0}^N\sum_{i=\pm}{\bf1}_{\lambda_{ni}<\Lambda^2}.
+ \label{eq:finite-count}
+\end{equation}
+The first term includes both charged states of each pair. The
+second includes one photon. An interpretation as a discretized
+interval also has a resolution error. Relative to $(n\pi/d_i)^2$
+the free dispersion is multiplied by $(\sin x/x)^2$,
+$x=n\pi/(2N)$. Its fractional deficit is bounded by $x^2/3$
+from $\sin x\ge x-x^3/6$. The exact finite graph uses the displayed
+$s_n$ throughout.
+
+A separate four-dimensional scale follows from the metric
+dependence of the kinetic terms. Write the scalar couplings to
+two canonical photons as $-\sum_r C_r\varphi_r F^2/4$, in a
+canonical real mass basis. Since the uniform photon has inverse
+norm $d_L/G_L+d_Y/G_Y$, variation of the two logarithmic lengths
+gives
+\begin{equation}
+ \sum_r C_r^2=\frac{(1-c_0)^2+c_0^2}{f_d^2}.
+ \label{eq:finite-radion-photon}
+\end{equation}
+The sum is invariant under the orthogonal scalar rotation. Shape
+variations have zero integrated weight at fixed lengths. There
+are no extra scalar-dependent photon operators in the action.
+
+For helicity-preserving $++\to++$ photon scattering the scalar
+exchange is purely in annihilation. In an all-outgoing convention
+the two incident helicities reverse, so each crossed vertex
+would join opposite helicities. The two-field-strength contraction
+at either surviving vertex has magnitude $|C_r| S/2$.
+The angle-independent amplitude divided by $16\pi$ and by a further
+factor two for normalized identical initial and final states gives,
+above all coupled scalar poles,
+\begin{equation}
+ |a_0|=\frac{S^2}{128\pi}\sum_r\frac{C_r^2}{S-m_r^2}
+ \ \ge\ \frac{S}{128\pi}\sum_r C_r^2 .
+\end{equation}
+The tree condition $|\operatorname{Re}a_0|\le1/2$ therefore gives
+a perturbative ceiling in this channel,
+\begin{equation}
+ \Lambda_\gamma=
+ \frac{8\sqrt\pi\, f_d}{\sqrt{c_0^2+(1-c_0)^2}} .
+ \label{eq:finite-ceiling}
+\end{equation}
+This test presumes that the action applies above the scalar poles.
+If the ceiling lies below the largest coupled scalar mass there
+is no perturbative window of this type above the full spectrum.
+One can place the finite vector band below the ceiling by taking
+$4N^2\max(A,B)+z<\Lambda_\gamma^2$. Other channels can fail earlier.
+In particular the endpoint site couplings squared are $2N g_i^2$.
+Increasing $N$ at fixed charge is not a uniform weak-coupling limit.
+A complete strong-coupling scale or ultraviolet completion would
+require more than the photon bound.
+
+The assumptions can be tested independently. The heavy neutral
+pairs measure the inverse lengths and their ratio. The normalization
+test in Eq.~\eqref{eq:finite-chain-of-tests} compares the two
+kinetic coefficients. The charge fixes their absolute scale once
+the lengths and ratio are known. With $D$ determined by the
+vector pole data the lifetime tests Eq.~\eqref{eq:finite-muon}.
+Alternatively the lifetime can serve as the input in the tree
+calibration given there. The common Higgs mass measures $\lambda_H$.
+The remaining scalar masses and their overlaps test the strain
+energy density, its kinetic coefficients, $\xi$, $\sigma$ and the
+link quartics. The photon sum measures $f_d$. Varying the common
+end compliance at fixed $\delta/b$ and $b\ell$ leaves the vector
+spectrum unchanged.
+
+Gauge invariance protects the photon and fixes its diagonal
+coupling. At tree level Eq.~\eqref{eq:finite-recursion} controls
+the ambiguity from separate local gauge weights when complete
+neutral data are available. The relation $\delta=2b$, the
+equal-trace matching condition and the common fractional Higgs
+weights have no demonstrated quantum protection. Localized
+kinetic terms are a known issue in continuum gauge theories
+\cite{OpaqueBranes2002}. Here the charged matter singles out
+site zero, Abelian link matter permits kinetic mixing, and
+different local Higgs coefficients are gauge invariant.
+The pole and overlap tests thus distinguish a particular finite
+vacuum from a family with more parameters. Extending the result
+to pole precision requires a microscopic matching law or
+independent measurements of those parameters.

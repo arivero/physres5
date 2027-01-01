@@ -2,6 +2,35 @@
 
 This repository develops the DeVries String manuscript. Start with the [main PDF](manuscript/main.pdf), [open questions](OPEN_ISSUES.md) and [family index](family/README.md). The [GPT-6 model assignments](AGENTS.md#agent-models) cover analytical calculations, source audits, manuscript expansion, LaTeX compilation, independent referees, conceptual review and editing.
 
+## Predicting a charged spectrum from neutral data
+
+In the finite model of [Appendix F](manuscript/sections/G_finite_currents.tex),
+**two identified heavy neutral pairs predict the light W, the light Z
+and the next charged mass**. The [inverse](manuscript/sections/G_finite_currents.tex#L392)
+uses the traces and products of the squared masses at two known levels.
+It requires the subdivision and a choice of which gauge path is longer.
+Neither measured light mass enters. A third pair and the current
+residues test the construction. No such heavy pairs are assumed observed.
+
+The paths have a stable minimum including their length fluctuations.
+The boundary condition $\delta=2b$ and equal gauge coefficients give
+the proposed mass ratio. Aligned Higgs doublets give the usual light
+tree vertices and $g_{W_1 WZ}=0$. A Higgs confined to the junction
+gives a different [pole shift and higher coupling](manuscript/sections/G_finite_currents.tex#L565).
+
+With a calibrated neutral inverse, [three neutral rates](manuscript/sections/G_finite_currents.tex#L722)
+determine the charged line shape even with junction absorption.
+This cancellation requires a real interior and the same diagonal
+weak correction in the charged and neutral channels. The
+[fermion logarithm](manuscript/sections/G_finite_currents.tex#L912)
+illustrates how individual poles and vertices can move.
+[Issue 24](https://github.com/arivero/physres5/issues/24) remains open
+for the microscopic matching and ultraviolet dynamics.
+
+The [source map](context/source_inventory.md#calculations-transferred-from-the-neighbouring-projects)
+traces the length, current, determinant and interference tests to
+recent work in ConnesKK, QCDString and PhysRes2.
+
 ## Which vector gets which mass?
 
 [Appendix E](manuscript/sections/F_lens_poles.tex) gives a geometric
@@ -23,8 +52,8 @@ The [transverse scattering test](manuscript/sections/F_lens_poles.tex#L318)
 uses the energy dependence of a polarized WW amplitude and requires
 no couplings to fermions. It needs the relative phase between the
 forward and backward amplitudes.
-[Issue 24](https://github.com/arivero/physres5/issues/24)
-asks for a stabilized background that predicts both masses and currents.
+The aligned graph has a vanishing extra tree contribution in this
+projection. The difference follows from the gauge profiles.
 
 Two independent tests use different geometries. On the [flag manifold](family/kkorchestra/out/D6_FERMION_BRIDGE.md#three-equal-equivariant-contributions-from-a-root-orbit)
 three line bundles give three colour singlets, with the weak action

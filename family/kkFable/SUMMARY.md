@@ -54,8 +54,8 @@ $J=j(j+1)$ for the secular invariant.
 **Triality convention.** The updated [matter calculation](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md)
 uses $6Y\equiv 2t(\lambda)+3(2I_w)\pmod 6$ with its choice of colour
 triplet. In this convention the negative triality sign in the archived
-option B verdicts, line 28, must be reversed. The unchanged historical
-N5 pointer to T5 refers to [this calculation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md).
+option B verdicts, line 28, must be reversed. The [archived assignment](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkFable/notes/2026-06-11-option-b-devries-assignment.md)
+pointer to T5 refers to [this calculation](https://github.com/arivero/physres5/blob/f1d01bcd78cd8940423328b3ba73e29a1851de4e/family/kkorchestra/archive/verification_20260531/T5.md).
 
 **Scope.** The isometry algebra has rank three. The isotropy circle has
 zero right Killing field. The elementary function and Dirac tests cover
@@ -80,7 +80,7 @@ For the original N0–N12 numbering see the [June note index](https://github.com
    3/4; the swapped order gives cos²θ = 1.287.
    *Why:* A3's ordering needs no extra input. The open parts are the pair
    itself and the channel identification.
-   *Bears on:* A3. N5 §3
+   *Bears on:* A3. [Assignment](../IDEAS.md#4-assignment-and-the-electroweak-ray-a3-d-assign)
 
 3. **Electroweak alternation along the ladder.** The rungs D5 = S⁵/Z_n,
    D6 = SU(3)/T² and D7 = X_{1,1} (total dimension 9/10/11) have gauge
@@ -168,6 +168,6 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 5. Determine whether simultaneous transverse and axial scaling can yield a light tower including the base contribution. [D-filter]
 6. The strong-coupling fate of the surviving U(1) at the collapse endpoint.
 7. A composite (quark-bilinear) Higgs with its own custodial symmetry under
-   Option B. N4 §6
+   Option B. See the [quark bilinear](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#7-loopholes-and-repair-paths-named-bounded).
 8. The postulates c = 1 and D†D = j(j+1): unchanged from kkorchestra and
-   still open. N5 §4 [A1]
+   still open for a physical source. See [the doublet block](notes/2026-06-11-option-b-hypercharge-locus-and-matter.md#which-current-acts).

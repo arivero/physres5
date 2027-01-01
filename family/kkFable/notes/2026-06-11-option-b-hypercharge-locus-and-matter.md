@@ -23,7 +23,7 @@ Expansion block.
   SU(2)-multiplet inside V_λ ⊗ W obeying the charge-balance condition
   q8(V_λ-weight) + q8(W-component) + m = 0.
 - The fibre (weak) isospin I_w of the mode is the combined SU(2) spin of
-  that multiplet (T4's rule, re-derived structurally in N2 §3).
+  that multiplet (see [the lifted rotations](#lift-isometries-and-scalar-harmonics)).
 - Branching data (T4, verified twice there, plus check A here):
   3 = 2_{+1} ⊕ 1_{−2}; 3̄ = 2_{−1} ⊕ 1_{+2}; 1 = 1_0.
   Spinor module: Δ₇ = 2_{+3} ⊕ 2_{−3} ⊕ 3_0 ⊕ 1_0 (hand derivation in
@@ -88,13 +88,13 @@ uses $\lambda$ for the representation in the charge balance. Its dual
 is the physical colour representation. The conjugate modes are present
 as well. Selecting chiral modes requires additional input.
 
-## 5. The Z₆ charge correlation — enforced by the geometry
+## 5. The Z₆ charge correlation with the chosen lepton normalization
 
 Expansion block.
 - Triality: every weight of V_λ has q8 ≡ t(λ) (mod 3) (t(3) = 1, t(3̄) = 2,
   t(1) = 0; check on 3: {1,1,−2} ≡ 1; on 8: {±3,0} ≡ 0). Every Δ₇ component
   has q8 ≡ 0 (mod 3). Hence 6Y = m = −q8(λ) − q8(W) ≡ −t(λ) (mod 3).
-- Parity: q8 ≡ 2I (mod 2) on V_λ (N2 §3b) and on Δ₇ (inspection: 2_{±3}
+- Parity: q8 ≡ 2I (mod 2) on V_λ by the [central element](#lift-isometries-and-scalar-harmonics) and on Δ₇ (inspection: 2_{±3}
   odd-odd, 3_0/1_0 even-even); tensor products add both sides mod 2, so
   6Y = m ≡ 2I_w (mod 2).
 - Combined (sign corrected after adversarial review, 2026-06-11; the CRT
@@ -109,9 +109,7 @@ Expansion block.
   choice is pure convention.
 - e_R's residue (6Y ≡ 0) is arithmetically allowed by the congruence; its
   absence (§3) is a finer selection rule, beyond the Z₆ arithmetic.
-- Status: derived; this matches check B's form verbatim (the note's first
-  printing had the sign of the 2t term wrong; caught by the 2026-06-11
-  adversarial review against the slot table and corrected).
+- Status: derived; this matches check B's form verbatim.
 
 ## 6. Index of the base Dirac operator
 
@@ -141,7 +139,7 @@ Expansion block.
    quark slots exist group-theoretically (3̄⊗3 ⊃ 1 with 2⊗1 ⊃ 2, e.g.
    ⟨q̄_{I_w=0} q_{I_w=1/2}⟩ at Y = ±1/2). Whether X_{1,1} dynamics condenses
    them is a strong-coupling question. Status: target for future derivation
-   (same path as N4 §6, N5 §5.2).
+   (see the [open composite question](../SUMMARY.md#open-threads)).
 3. **Higher line twists / other λ** cannot evade Theorems 1–2: both proofs
    quantify over all integer m and use only the I_w-selection rule, which is
    λ-independent for λ = 1.
@@ -211,6 +209,99 @@ vector-spinors of gravity plus flux. The presence of these representations
 leaves the gauge projection, masses, chirality and survival of the triplet,
 isospin-three-halves states and neutral quintet undetermined. A physical
 construction must impose the same twisting rule on every field.
+
+## Lift, isometries and scalar harmonics
+
+Let $H=U(1)_{1,1}$. A connected normalizer acts trivially on the
+character lattice of $H$, so it centralizes $H$. Its two distinct
+eigenspaces have dimensions two and one. Consequently
+$N_{SU(3)}(H)^0=S(U(2)\times U(1))=U(2)$ and $H=Z(U(2))$.
+The right action on $X$ has connected group $U(2)/H=SO(3)$.
+Together with the left colour action this gives rank three. Their
+joint Lie algebra has zero centre. A separate commuting custodial
+$SU(2)$ would need another source. With the electroweak group entirely
+in the left factor, the right factor would instead be a spectator.
+
+On $L_m=SU(3)\times_H\mathbb C_m$ use
+$[gh,v]=[g,z^m v]$ for $h=\mathrm{diag}(z,z,z^{-2})$.
+Right translation $[g,v]\mapsto[gu,v]$ is well defined for $u\in U(2)$
+because $u$ commutes with $H$. The centre now acts on the fibre by
+$z^m$ even though it fixes every point of the base $X$. Pullback of
+sections by the inverse action reverses the character. In either
+convention the lift charge is the character of the chosen line. The
+identity
+$$
+ \exp(i\pi H_8)=\mathrm{diag}(-1,-1,1)
+  =\mathrm{diag}(-{\bf1}_2,1)
+$$
+gives $(-1)^{q_8}=(-1)^{2I}$ on every weight space. This also proves
+the parity rule of §5 without a branching table. The homotopy sequence
+of $H\to SU(3)\to X$ gives $\pi_1(X)=0,\ \pi_2(X)=\mathbb Z$.
+Hurewicz gives $b_2=1$. The unit circle of the primitive associated
+line is $SU(3)$ itself. The pullback from the projective plane has
+even character, as derived in the two-link test below. A choice of
+lift alone creates no new Killing vector.
+
+### The homogeneous bundle test
+
+For $G/H$ the multiplicity of a physical $G$-module $V$ in the
+sections with fibre $W\otimes L_m$ is
+$\dim\mathrm{Hom}_H(V,W\otimes L_m)$ by Frobenius reciprocity.
+Evaluation at the identity coset gives the intertwiner, and
+$g\mapsto T(g^{-1}v)$ reconstructs the section from it. For scalar
+functions a one-dimensional character must restrict trivially to $H$.
+A scalar line twist replaces the trivial character by its own restriction.
+Tensor fields require the full $W$.
+
+On $S^5/\mathbb Z_n=U(3)/(U(2)\times\mathbb Z_n)$ a colour-singlet
+character $\det^k$ restricts to $(\det A)^k$ on the connected $U(2)$.
+This forces $k=0$ for scalar functions. A flat twist on the discrete
+factor alone leaves this constraint unchanged. An equivariant line
+with the matching continuous character changes it. Adding $S^2$
+with lowest monopole degree $|r|=1$ gives a weak doublet. Under the
+function assumption on the first factor its Hopf charge is still zero.
+
+For round $S^5$ spinors, take the spin cover of $U(3)$ and no extra
+continuous Hopf twist. At the reference point the real tangent
+representation is $\mathbb C^2\oplus\mathbb R$. Its complex spin
+module restricts to
+$\Lambda^\bullet\mathbb C^2\otimes\det^{-1/2}$ under the lifted $U(2)$.
+Thus the two singlets transform by $\det^{\pm1/2}$ and the doublet
+by $\mathbf2\otimes\det^{-1/2}$. An ambient colour singlet
+$\det^\ell$ requires $\ell=\pm1/2$, of Hopf charge $c=3\ell$.
+A triplet $\mathbf3\otimes\det^\ell$ restricts to
+$(\mathbf2\oplus1)\otimes\det^\ell$. It requires $\ell=\pm1/2$
+and has $c=1+3\ell\in\{-1/2,5/2\}$, up to conjugation.
+A lens projection with a specified lift can further restrict these sets.
+
+With $Y=-c/3$ the quark and lepton doublets use $c=-1/2,3/2$ and
+an appropriate weak spin on the sphere. The singlets $u_R,d_R,\nu_R,e_R$
+would require $c=-2,1,0,3$, respectively. These statements use the
+Dirac module on the first factor and concern allowed representations.
+They leave the four-dimensional Dirac equation and chirality open.
+
+### The ordinary supergravity spectrum on the canonical circle
+
+The following are agent-read transcriptions from the rendered
+[Fabbri et al. spectrum](https://arxiv.org/pdf/hep-th/9903036#page=15)
+on $M^{1,1,1}$. In their ordinary KK sector Eq. (3.1) gives
+$M_2-M_1\in3\mathbb Z$ and integral weak spin. Their charge $Y$
+denotes the geometric R generator. The zero-form harmonic has
+$Y_R=2(M_2-M_1)/3$ by [§6.1 before Eq. (6.10)](https://arxiv.org/pdf/hep-th/9903036#page=34).
+Other families include bosonic shifts $\pm2$ and fermionic shifts
+$\pm1$ in [Eq. (5.13)](https://arxiv.org/pdf/hep-th/9903036#page=26).
+The short hypermultiplets in [Eqs. (3.36)–(3.37)](https://arxiv.org/pdf/hep-th/9903036#page=19)
+have $(M_2,M_1)=(3k,0)$, weak spin $k$ and $E_0=|y_0|=2k$ for
+positive integral $k$, together with the conjugate representation.
+
+The massless graviton multiplet is a singlet of the semisimple group.
+Its two spin-$3/2$ gravitini have $E=5/2$, $Y_R=\pm1$ in
+[Table 8](https://arxiv.org/pdf/hep-th/9903036#page=12). The isometry
+algebra has rank four, and the Betti vector is additional.
+[Eqs. (3.38)–(3.44) and the text following](https://arxiv.org/pdf/hep-th/9903036#page=20)
+separate R charge from Betti charge, which vanishes for ordinary KK
+states. The independent lines in the comparison below enlarge that
+field content.
 
 ## A common representation test on two links
 

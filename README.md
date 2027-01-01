@@ -19,6 +19,10 @@ cubic at $C_*=x_+(3/4)/x_+(2)$ requires another neutral vector coupled
 to WW within about 7% of the Z mass if Z is the lightest massive
 neutral vector. The radial metric alone cannot match both canonical
 vertices before the extra modes are integrated out.
+The [transverse scattering test](manuscript/sections/F_lens_poles.tex#L318)
+uses the energy dependence of a polarized WW amplitude and requires
+no couplings to fermions. It needs the relative phase between the
+forward and backward amplitudes.
 [Issue 24](https://github.com/arivero/physres5/issues/24)
 asks for a stabilized background that predicts both masses and currents.
 

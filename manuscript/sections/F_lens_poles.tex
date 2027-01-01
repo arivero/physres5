@@ -315,6 +315,98 @@ by Cauchy--Schwarz. This is a coefficient of the $J=0$ vector
 propagator. A scattering observable also requires the other angular
 channels, the contact term and the scalar exchanges.
 
+\subsection{A transverse scattering test}
+\label{sec:lens-transverse}
+
+The forward minus backward difference of the following tree amplitude
+removes the angle-independent scalar and contact terms. Treat the
+external vectors as stable and keep the metric
+fixed. In the center of mass of $W^+W^-\to W^+W^-$ put
+$S=s_{\rm cm}=4(M_W^2+p_{\rm cm}^2)$. Take the incoming $W^+$
+along the $z$ axis and the outgoing $W^+$ at angle $\theta$ in the
+$xz$ plane. Use the same real Cartesian polarization $\hat x$ for
+both incoming particles and $\hat y$ for both outgoing particles.
+At $0<\theta<\pi$ subtract the full photon and $Z$ exchanges
+in the annihilation and transfer channels, using their actual cubic
+couplings. Call the
+resulting invariant amplitude $\mathcal M_{\rm sub}(\theta)$.
+The $Z$ subtraction refers only to the specified $Yh_Z$ mode, even
+in a degenerate eigenspace.
+
+The gauge cubic gives a transfer current along $\hat y$ of magnitude
+$2p_{\rm cm}\sin\theta$ in units of its coupling. It is transverse to
+the transfer momentum. Each massive exchange in that channel vanishes
+at both angular endpoints. For the photon one must first divide by
+$-t=2p_{\rm cm}^2(1-\cos\theta)$, leaving a term proportional to
+$2(1+\cos\theta)$. This explains the order of subtraction and limits.
+There is no doubly charged exchange in the adjoint. The two-vector
+coupling to an internal scalar contracts the polarizations with
+$\eta_{\mu\nu}$ by the mixed field strength in the action. Its
+transfer vertex vanishes. Scalar annihilation and the gauge contact
+are angle independent for these polarizations.
+
+The annihilation currents of a vector are the two momentum differences
+within the incoming and outgoing pairs. They are conserved and contract
+to $(S-4M_W^2)\cos\theta$ up to the overall amplitude sign. Choose
+that sign so a unit vector exchange contributes $1/(m^2-S)$ after
+the following projection. Let $h_n$ be the orthonormal $J=2$ radial
+modes, with eigenvalues $\sigma_n$, $h_0=h_Z$, and set
+$b_n=\langle f^2h_n\rangle/\sqrt3$. Equation~\eqref{eq:lens-product}
+then gives
+\begin{align}
+ \mathcal D(S)&=
+ \frac{\mathcal M_{\rm sub}(0)-\mathcal M_{\rm sub}(\pi)}
+ {2(S-4M_W^2)}\nonumber\\
+ &=e^2\sum_{n>0}\left(
+ \frac{a_n^2}{\mu^2\nu_n-S}+
+ \frac{b_n^2}{\mu^2\sigma_n-S}\right).
+ \label{eq:lens-transverse}
+\end{align}
+The endpoints denote limits. Parseval gives
+$\sum_{n\ge0}b_n^2=R/3$. Together with
+Eq.~\eqref{eq:lens-radial-moments} and the finite mass gap this
+justifies taking the massive transfer limits and differentiating
+the annihilation sum locally away from its poles.
+An independent normalization check uses the direct sum $\mathcal L$
+of the two dimensionless radial operators at $J=0,2$. Remove
+$(1,0)$ and $(0,h_Z)$ by the orthogonal projection $P$ onto their
+complement. The analytic continuation of Eq.~\eqref{eq:lens-transverse}
+to zero is
+\begin{equation}
+ \mathcal D(0)=\frac{e^2}{\mu^2}
+ \langle P v,(\mathcal L|_{\mathrm{ran}\,P})^{-1} P v\rangle,
+ \qquad v=(f^2,f^2/\sqrt3).
+\end{equation}
+Here the inner product uses the same weighted average on each
+summand. The source $v$ is the product of two vector profiles.
+
+Suppose the cubic is matched and $Z$ is the first massive neutral
+vector, so every coupled positive $\nu_n\ge\lambda_Z$. Define
+$B_{\rm low} = \sum_{0<\nu_n<4\lambda_W}a_n^2$. The shifted first moment
+obeys
+\begin{align}
+ &(4\lambda_W-\lambda_Z)(R-1-B_{\rm low})\nonumber\\
+ &\quad\le\sum_{n>0}(\nu_n-\lambda_Z)a_n^2
+ <\tfrac43\lambda_W R-\lambda_Z(R-1).
+\end{align}
+Using $R\ge3c/(1-c)$ gives
+\begin{equation}
+ B_{\rm low} > \frac{4c}{4c-1}\left(\frac{2R}{3}-1\right)
+ \ge \frac{4c(3c-1)}{(4c-1)(1-c)} .
+\end{equation}
+Each subthreshold term in the derivative has
+$0<S-\mu^2\nu_n\le S-M_Z^2$ above threshold. All other terms
+contribute nonnegatively. Hence for real $S>4M_W^2$ away from poles,
+\begin{equation}
+ \frac{(S-M_Z^2)^2}{e^2}\frac{d\mathcal D}{dS}
+ > \frac{4c(3c-1)}{(4c-1)(1-c)} .
+ \label{eq:lens-transverse-bound}
+\end{equation}
+The bound tests energy dependence independently of fermion couplings.
+It requires the relative phase of two amplitudes. Forward and
+backward rates alone do not supply it. Widths, loops and dynamical
+metric fluctuations are outside this calculation.
+
 \subsection{Surviving states and the regime of validity}
 
 The radial gap leaves an infinite sequence of charged harmonics.

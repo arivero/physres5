@@ -185,6 +185,8 @@ make test
 
 Then run the Codex task sequence in `codex_tasks/T00_bootstrap_repo.md` through `T09_50_page_expand_compile.md`.
 
+Source records are listed in [the reference catalogue](references/README.md).
+
 ## License
 
 Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
@@ -195,6 +197,9 @@ and link the commit used.
 For CC BY 4.0, citing this repository alone is sufficient attribution to
 Alejandro Rivero. A separate name credit and commit link are optional.
 
-The third-party material exclusion covers `references/pdfs/` (including
-all 47 reference PDFs), `context/source_fragments/` and text extracted
-from those sources. These materials retain their original terms.
+The third-party material exclusion covers externally authored PDFs in
+`references/pdfs/` and their extracts in `context/source_fragments/`.
+Seven PDFs remain tracked; the six externally authored retained copies are
+available under CC BY 4.0 as detailed in [their record](references/pdfs/README.md).
+Other reference copies and extracts remain local. The Rivero paper and its
+extract are retained separately.

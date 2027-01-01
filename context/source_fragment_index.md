@@ -1,5 +1,9 @@
 # Source fragment index
 
+This historical index records the private full corpus. External extracts are
+local-only; see the [public source catalogue](../references/README.md) for
+originals and retained copies. Entries below do not imply an extract is tracked.
+
 Generated from `references/pdfs/` by `scripts/fragment_pdfs.py`.
 Fragments use 10-page ranges where possible and preserve PDF page numbers.
 

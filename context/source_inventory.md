@@ -498,7 +498,7 @@ is stored in `references/pdfs/`; the identity itself is rederived in the note.
 
 ## Diagonal gauge current on the chain
 
-- Craig, Garcia Garcia and Sutherland, JHEP 10 (2017) 018, arXiv:1704.07831v2. [Local primary PDF](../references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.pdf) and [reading record](../references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.md). Sec. 2.3, Eqs. (2.11)–(2.12), supplies the diagonal-coupling sum rule and universality for site probes. The two-end selector in Appendix D adds the finite-chain transfer profile and a bound on the growth of endpoint couplings.
+- Craig, Garcia Garcia and Sutherland, JHEP 10 (2017) 018, arXiv:1704.07831v2. [Original arXiv article](https://arxiv.org/abs/1704.07831) and [reading record](../references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.md). Sec. 2.3, Eqs. (2.11)–(2.12), supplies the diagonal-coupling sum rule and universality for site probes. The two-end selector in Appendix D adds the finite-chain transfer profile and a bound on the growth of endpoint couplings.
 
 ## Leptonic angle, charge-three scalar and Higgs coupling -- added 2026-12-22 for issue #5
 

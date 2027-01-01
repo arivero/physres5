@@ -159,11 +159,17 @@ def main() -> None:
         if not shutil.which(required):
             raise SystemExit(f"Missing required command: {required}")
 
-    if OUT_DIR.exists():
-        shutil.rmtree(OUT_DIR)
+    if OUT_DIR.exists() or INDEX.exists():
+        raise SystemExit(
+            "Refusing to overwrite the existing source fragments or index. "
+            "Use a separate checkout with a complete private source corpus."
+        )
+    pdfs = sorted(PDF_DIR.glob("*.pdf"))
+    if len(pdfs) != 47:
+        raise SystemExit("The complete 47-PDF private corpus is required to generate the index.")
     OUT_DIR.mkdir(parents=True)
 
-    metas = [convert_pdf(pdf) for pdf in sorted(PDF_DIR.glob("*.pdf"))]
+    metas = [convert_pdf(pdf) for pdf in pdfs]
     write_index(metas)
     print(f"Converted {len(metas)} PDFs into {OUT_DIR.relative_to(ROOT)}")
 

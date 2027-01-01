@@ -13,3 +13,15 @@ __pycache__/
 *.lof
 *.lot
 context/context_pack.md
+
+# Local third-party literature and generated extracts
+/references/pdfs/*.pdf
+!/references/pdfs/01_Rivero_deVries_Casimir_mass_operator_hep-ph-0606171.pdf
+!/references/pdfs/08_AlvarezGaume_VazquezMozo_Field_Theory_and_Standard_Model_2306.08097.pdf
+!/references/pdfs/10_Duff_Nilsson_Pope_Kaluza_Klein_Supergravity_2502.07710.pdf
+!/references/pdfs/17_Britto_E6_GUT_2102.13465.pdf
+!/references/pdfs/27_DaSilva_Spectrum_Laplacian_Lens_Spaces_2411.03525.pdf
+!/references/pdfs/35_CDFII_W_boson_mass_Science_2022.pdf
+!/references/pdfs/51_Craig_GarciaGarcia_Sutherland_Disassembling_Clockwork_1704.07831.pdf
+/context/source_fragments/*/pages_*.md
+!/context/source_fragments/01_rivero_devries_casimir_mass_operator_hep_ph_0606171/pages_001-006.md

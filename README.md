@@ -184,3 +184,17 @@ make test
 ```
 
 Then run the Codex task sequence in `codex_tasks/T00_bootstrap_repo.md` through `T09_50_page_expand_compile.md`.
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
+
+The third-party material exclusion covers `references/pdfs/` (including
+all 47 reference PDFs), `context/source_fragments/` and text extracted
+from those sources. These materials retain their original terms.

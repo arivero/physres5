@@ -245,24 +245,9 @@ See the [closed routes](../IDEAS.md#3-closed-routes) for the calculation and sco
 
 ## Hopf correspondence
 
-The product $S^2\times S^1$ and the Hopf bundle over $S^2$ have different
-Chern classes. The diagram $S^1\leftarrow S^2\rightarrow S^3$ records a
-boundary phase, an even-dimensional monopole problem and the total space.
-It compares bundle data. A continuous metric on a single bundle would
-preserve its topology. Over the common base CP² the corresponding spaces are
-
-| Low-dimensional transition | CP2-suspended transition |
-|---|---|
-| base point | `CP^2` |
-| `S^1` phase circle | `M_5(n)=S(O(n)) -> CP^2` |
-| `S^2=CP^1` monopole/projective phase | `Y_6=SU(3)/T^2`, an `S^2` bundle over `CP^2` |
-| `S^3=SU(2)` Hopf total space | `X_{1,1}`, an `SO(3)=S^3/Z_2` bundle over `CP^2` |
-| first Chern class of Hopf circle | `c_1(O(n))=nH` |
-| monopole harmonics on `S^2` | vertical `S^2=SO(3)/SO(2)` harmonics on `Y_6` |
-| even-dimensional index/monopole data on `S^2` | spin^c index and branch-defect data on `Y_6` |
-| restoring the Hopf circle | restoring `S^1=T^2/U(1)_{1,1}` to recover `X_{1,1}` |
-| circle boundary of a disk | `S(O(n))` as boundary of `D(O(n))` |
-
+The [correspondence table](out/D6_FERMION_BRIDGE.md#hopf-correspondence)
+relates the circle, monopole sphere and Hopf total space to the
+three bundles over the same projective plane.
 The [smooth flag calculation](out/D6_FERMION_BRIDGE.md#fermions-and-the-colour-index)
 distinguishes components from multiplicities. At $n=5$ the base index
 gives one triplet when the base group is gauged. A cyclic root orbit
